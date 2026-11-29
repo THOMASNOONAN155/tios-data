@@ -170,9 +170,9 @@
 "tip": "BUF"
 },
 "12|LV|CLE": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "LV",
+"tip": "CLE"
 },
 "12|NE|LAC": {
 "ou": "Under",
@@ -210,9 +210,9 @@
 "tip": "JAX"
 },
 "12|WSH|ARI": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "ARI",
+"tip": "WSH"
 },
 "13|BUF|NE": {
 "ou": null,

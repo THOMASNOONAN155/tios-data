@@ -137,7 +137,7 @@
 "12|ATL|MIN": {
 "ou": null,
 "spread": null,
-"tip": null
+"tip": "MIN"
 },
 "12|BAL|HOU": {
 "ou": "Under",
@@ -180,7 +180,7 @@
 "tip": null
 },
 "12|NO|CIN": {
-"ou": null,
+"ou": "Under",
 "spread": "CIN",
 "tip": "CIN"
 },

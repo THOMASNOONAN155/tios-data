@@ -175,9 +175,9 @@
 "tip": null
 },
 "12|NE|LAC": {
-"ou": null,
+"ou": "Under",
 "spread": null,
-"tip": null
+"tip": "NE"
 },
 "12|NO|CIN": {
 "ou": "Under",
@@ -200,9 +200,9 @@
 "tip": "DAL"
 },
 "12|SEA|SF": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "SF",
+"tip": "SF"
 },
 "12|TEN|JAX": {
 "ou": "Over",

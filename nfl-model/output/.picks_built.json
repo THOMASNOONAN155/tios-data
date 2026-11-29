@@ -140,9 +140,9 @@
 "tip": null
 },
 "12|BAL|HOU": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "HOU",
+"tip": "HOU"
 },
 "12|CAR|TB": {
 "ou": null,
@@ -181,8 +181,8 @@
 },
 "12|NO|CIN": {
 "ou": null,
-"spread": null,
-"tip": null
+"spread": "CIN",
+"tip": "CIN"
 },
 "12|NYG|IND": {
 "ou": null,
@@ -190,9 +190,9 @@
 "tip": null
 },
 "12|NYJ|MIA": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "MIA",
+"tip": "MIA"
 },
 "12|PHI|DAL": {
 "ou": "Under",
@@ -206,8 +206,8 @@
 },
 "12|TEN|JAX": {
 "ou": null,
-"spread": null,
-"tip": null
+"spread": "JAX",
+"tip": "JAX"
 },
 "12|WSH|ARI": {
 "ou": null,

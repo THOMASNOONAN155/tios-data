@@ -185,9 +185,9 @@
 "tip": "CIN"
 },
 "12|NYG|IND": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "NYG",
+"tip": "NYG"
 },
 "12|NYJ|MIA": {
 "ou": "Under",

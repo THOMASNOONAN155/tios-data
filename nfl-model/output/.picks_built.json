@@ -145,9 +145,9 @@
 "tip": "HOU"
 },
 "12|CAR|TB": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "TB",
+"tip": "TB"
 },
 "12|CHI|DET": {
 "ou": "Over",
@@ -176,7 +176,7 @@
 },
 "12|NE|LAC": {
 "ou": "Under",
-"spread": null,
+"spread": "NE",
 "tip": "NE"
 },
 "12|NO|CIN": {
@@ -1377,7 +1377,7 @@
 "lock|12": {
 "ou": null,
 "spread": null,
-"tip": null
+"tip": "JAX"
 },
 "lock|13": {
 "ou": null,

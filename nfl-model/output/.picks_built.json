@@ -135,8 +135,8 @@
 "tip": "DAL"
 },
 "12|ATL|MIN": {
-"ou": null,
-"spread": null,
+"ou": "Under",
+"spread": "MIN",
 "tip": "MIN"
 },
 "12|BAL|HOU": {

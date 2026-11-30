@@ -1,7 +1,7 @@
 {
- "generated": "2026-11-29T01:01Z",
+ "generated": "2026-11-30T01:46Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 47,
+ "count": 51,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,10 +10,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "South Korea and Japan expand semiconductor and AI ties - Digital Watch Observatory",
-   "source": "Digital Watch Observatory",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBka3dGYWJZeHpsdFlCUHZxM3NPZm9kNzJkM3lsbENLOHU2WUhEb2hobDVfTWxOUGZpRG93b3I0S0VzVUhCTl96QUQ2dnowM3hjZmh3VlF4UmFhU1YyTDZSckRENFExT0g1QUtxUTZNQjdIU2hiWkE5bGhMM1U?oc=5",
-   "published": "2026-11-28",
+   "title": "Philadelphia Semiconductor Index Jumps 4.7%\u2026 Samsung Electronics Up 3%, SK Hynix Up 7% - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZWnM3cENZNkpqVzRjb3ZUUER6QVZVRkZhQm1fSl91NWhXRldaSWMwbVM2cFVUTXlGWmlyRWQzSzZyLVItUmVLSVpSWnhWeW9vUUh2NE5lT0l6aVl6YncyeHNsTUoyZFA0S0F3ckZjQU8yMTdRTXc?oc=5",
+   "published": "2026-11-30",
    "trust": "C",
    "flag": "context-only"
   },
@@ -24,9 +24,144 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "South Korea\u2019s semiconductor boom is not a guarantee of long-term prosperity - Tomorrow's Affairs",
-   "source": "Tomorrow's Affairs",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOc05NcHBTOGJOdzhpejZjaklGdzJqSjRTVHRpZlRPNDd4UkNsNDdpRnhXeW9OUk94T0FCU0stT0pETVczQ3oyYjFGRlhDRHR1c1JneEpQQ0pCcnpHd20tOHhvVE80N00zZGN3RnY4RlpvU1M2eXIyVHdTZUVXTjJodFBueXd3X1ZqaG9xbTFHZFVkWkNrYjF0OXE3RVR4bTJWTk5FUW53?oc=5",
+   "title": "ON Semiconductor: 3 Key Takeaways for Long-Term Investors - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNVJWZVlsNEh4eV8wZzUyMkRmSGtVSEdHNmZ1NU1ZbTRkckhUQkhkRTdzVkZmQmpKcnl5Umk2RjlmNTJhd24tYkgxM2lTai1RaUpTdlhaaFMwamprV1NRSFNLQmg1NGI1TDJkNy1IV2JRS2drRHFfTUZCSldRRWt3clZxWmdGejR0eGRNZ3VQMmZ5eHR2eU1ueXFfNGZIX2hP?oc=5",
+   "published": "2026-11-29",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Global Top 10 Semiconductor Players: Intense Q3 2024 Market Rivalry Kicks Off - eu.36kr.com",
+   "source": "eu.36kr.com",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OVk9UTXR6aVFOVVpzNEtBbzRYbHBtOEpVWXdFbkxKWHBhd1BSdEliNFdFbUNFNkdidDlRcGF5ZGZuZm44VlNTUmJoRVN3Y29kWFYw?oc=5",
+   "published": "2026-11-29",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I\u2019ve been married for 58 years. It\u2019s \u2018our\u2019 money, not \u2018his\u2019 and \u2018hers.\u2019 Why do so many couples keep their finances separate?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it\u2019s done for my 401(k). Am I a hypocrite?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I\u2019m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+   "published": "2026-11-29",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Rio Tinto ships first Simandou iron ore cargo to Europe - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamt0dzU2cFFSakJ1b2pwUHZiZXBSTWxodmxheUExZTBoaThnTmRGajBGWFNlcDFiNTdqWXFwcXpkMnJ4S2llOXpjUUdPa0NuMlJrZDlZODVkdHN1YzJFbFliZ0REYTFlTXQtWFZ3cldXT1AwdnJKaFRTUmhid2p1YjA5bGdhdw?oc=5",
    "published": "2026-11-28",
    "trust": "C",
    "flag": "context-only"
@@ -57,54 +192,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Bybit\u2019s $1.4 billion hack postmortem is ready. You won\u2019t get to see it.",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
    "driver": "Europe",
    "holdings": [
     "HEUR"
@@ -117,63 +204,30 @@
    "flag": "context-only"
   },
   {
-   "driver": "Cross-market",
+   "driver": "Semis / Taiwan",
    "holdings": [
-    "whole book"
+    "ASIA",
+    "EMKT",
+    "NDQ"
    ],
-   "title": "\u2018I\u2019ve been a stay-at-home mom\u2019: I\u2019m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-   "published": "2026-11-28",
-   "trust": "B",
+   "title": "How Does Global X Semiconductor ETF (ASX:SEMI) Invest Across the Chip Industry? - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUtFa1dTYWc4Z21WU051bE5jeG9waE5zTDNKSk9sSXFpSDh1WGgyV3FXVlRlZVlPNVZOYkZKSDYyby14eDVDWG9wRm4xakYzY0s2NFlxM0xzUi1QejlDV1J0blBjZzRNdjJyZ3ZmallPeExiUjlGU0M1T1NIcS1Yc3dnYXA4Ni1YaUpsbTk4R2djX2FFRFpzcW1NVTE5X09pZlJkbWg0RmQzZHp0NGliSGEteWVWMUREaVdoR0VB?oc=5",
+   "published": "2026-11-27",
+   "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Cross-market",
+   "driver": "China + iron ore",
    "holdings": [
-    "whole book"
+    "VAS",
+    "VHY"
    ],
-   "title": "I\u2019m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who\u2019s right?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who\u2019s to blame?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "published": "2026-11-28",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-   "published": "2026-11-28",
-   "trust": "B",
+   "title": "Planet One to invest $933m in Senegalese iron-ore project - Mining Weekly",
+   "source": "Mining Weekly",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEM2RWY4RXBDcjNuOHUzV0ZsSlh4bDJEXzJTekNlZGxadnVqdkljWDJYMVRDN1BiU1l5WWozdWtLR0FDZzAwS2VZcnJnOTZiRW1XeVl1eDhhcUNYNFVuR2FYcDZ6amh5eVMwQ1BvczFfWXYzdWV4WWlHRFRJVDRwd3NQaXBublprTU9hSGZzQVVwdU9kQXFlRjg4TF9USlRhdkladG9PUQ?oc=5",
+   "published": "2026-11-27",
+   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -187,6 +241,19 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
    "published": "2026-11-27",
    "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Brent Boehringer Career Stats - NCAAF - ESPN India",
+   "source": "ESPN India",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNR0pQeHlhM254OE5sM3Bwc3ZYZXdKMlBNYjlhZGdtTWJVODRIc2E4Q0dxbXE3MkktZzdUc2t5NWRKb0Rudi03aUVxSy01TExlQXE1SGFEZlRRVk82Mkl5RjVOXzVZdTc1WHhUTDhiR2JCM1NtSFRvVGFjV2s4QzlVQU9LRVI?oc=5",
+   "published": "2026-11-27",
+   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -288,41 +355,27 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "China + iron ore",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "VAS",
+    "VHY"
    ],
-   "title": "How Semiconductor Exposure and AUD Hedging Work in the VanEck Global Semiconductor (AUD Hedged) ETF (ASX:SMHG)? - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTlRRZlFsMTYycll3Mk93OE1oMGJUYTE1RUs0VHBTS25fT0tDbHhfX2Jtem40U3I5R1g3bFNsbWJhTGpJYVZIc3dqelVLQ2dGSlpHcFBDblVVRlpzRFUtbXZ1bnR4ajBIX0g0NnhfNk5xQ1RXZk54OUd5VGdKUUZZUjVBY0RfdWZMSGV0RldLeGtjSkZqTTRQaERTcXY3bl9jZFJVOEJIV3dzdlZTR0ZIQlNhMjRjRzBFZXVpX2Q2Y0JxbTBuOG1JOXRPX2pZX2pQdlktZGNZV1ZMWFJnZW51SmVPLWgwQQ?oc=5",
+   "title": "Iron ore price gains on expectations of winter restocking at Chinese mills - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm9VWmtIQVM3M0RHUEd4aXptVmNTV3ZQNjA2c2hnMTJ0UGNMMXpRa3pZR1I5R3VFa00yTVZHR3I1LUg3WTItSTZkRnFnS1pqUlQxQUFsNWV1ZEp1U1BTQVFmV0Vjb3VtMHlDMFdnWHA1WGJHQ1o4dy1sc3FTeVJ3cUVTczNGMFhpbC1DN3VBY3RFLWhKUmJhZzl6QlhycDkyWUxacQ?oc=5",
    "published": "2026-11-26",
    "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "China + iron ore",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "VAS",
+    "VHY"
    ],
-   "title": "Semiconductor Breakthrough Cracks a Longstanding Solar Energy Problem - SciTechDaily",
-   "source": "SciTechDaily",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQU0pqcUFwVV9EYkl6dkd3WGI4aDh0aUpUVE9Yb2NfT0R1TXlRN3RDeFNHeWtRRTVmOWNRODF3SEpaOXE3S2NTdzhJNkZ1MVE1RXN0cFJVV3FzSHhnT0ZaY0dxWU8zcFphbjFScEg3QlZvQnJlbUJJQ1J4S1NhMzRlaDkzRU0xMGVXbzJDMy1aeHE3d2xzdnpMbmpmWQ?oc=5",
-   "published": "2026-11-26",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "\u2018Disgrace\u2019: Mining veteran blasts Canberra\u2019s tax changes - The West Australian",
-   "source": "The West Australian",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnExanlQdHQ0SkZ4cUYtaXM2Q3VLVkFVdEtMRGlsYmVuSTF1M09VdENlMTVyWEJNdEFQRERCekVLaURObXVLYURyUWx5bHYwb3d0N3VXcFBRU0x1VTNaLV8tbGVzcTkyQTk5OEttUGd6RktGSUU2TUlITzZ1ZjlMNXFHRDZ0ZHgtcDY5LXpjNW9oRVFlTDFmZjBIZXA3YzV5UVJub0FyMV90UU1zZG1MclFTUmRaS1NpRlE?oc=5",
+   "title": "Planet One leads $933M plan for Senegal iron ore - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Kb2dub1R0bGVwS2JUUjhxWDlYcHJ1WUpJbk0zQU9rOXlIUXQ0bDdfRE1SMTcyRWhDU2dILWoyOXFFbDBocUhKOUM4T2Y5NUlBTU1yVTZJakRCOWdTQXA5UURwQ1R4SUxpWUMzQXBWRUR3N195TWNRTkhLMA?oc=5",
    "published": "2026-11-26",
    "trust": "C",
    "flag": "context-only"
@@ -360,9 +413,9 @@
     "VAS",
     "VHY"
    ],
-   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
-   "source": "CME Group",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
+   "title": "Iron ore futures in China hit a four-year low - GMK Center",
+   "source": "GMK Center",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5cDZ0bm1zdFdXTVRWQ2dBXzNHV3loN1dXckl6Z3VhOHFIUFZtdUVUY29ITHZQTEJXTGxETkVzb3h4RjRjUWllTDlmSkZvVEprck1iVDFFWDlEczdRWFJRcUdDbzZTR21kTjQtTnNFaTJzaU9yU0xCUjJYb29OZ9IBgwFBVV95cUxPNmFHRFVTbnMxMjhYUE9RVUhRNkVYVEJjdWZKMkw5MGhIa2E4M1pFdFhKV3JtcEhtNENCZ3d2c0hKQ1hUUE5DVi1jUzBvTnptNDFfbXRVTGoxZEVQZUJmcGNYV191ejFDVW9SMXdTUE5OUzRJMXJBVmhGcHlvN2RndzVSVQ?oc=5",
    "published": "2026-11-25",
    "trust": "C",
    "flag": "context-only"
@@ -381,14 +434,13 @@
    "flag": "context-only"
   },
   {
-   "driver": "Energy / oil",
+   "driver": "AU tax / reg",
    "holdings": [
-    "VHY",
-    "VAS"
+    "ALL (disposal gate)"
    ],
-   "title": "Iraq Rebuffs OPEC Assessment of Output Capacity - Rigzone",
-   "source": "Rigzone",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMXhzQ21YbkdJeXU3N2JPRnRVcVhQakRaZlhXZE5zSVdNUVRLTl8yd3JGaVJYQVQxN0MzLUE5c0VIQ1ViNjdwdlJqR25ybEhCNks5RXpnUlg5WmNtOEtLUHhhN1lPQmhSNjVhcS1uNGxxRE5Ob1Ntazd3NTE3NDdVT2hkTDFJNlhIUTNZRDVfaW82TG4yeV9GM3M4SzJIeldsc2kwR3BUQVJIYTY1Nnc?oc=5",
+   "title": "Two in three Australians want negative gearing and capital gains tax changes reversed. Could this decide the next election? - Property Update",
+   "source": "Property Update",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNkZOZnV1dHhPTnhxWFhmTktnQUxsci1HVy16RDZPd0ZudlFnSTMzSUZBQWR4S29yZVRsa1dPeVVaeGhzZ1NKYWE4aFpYdXBSVk5sTVlmYVZWWG9Ba2dtVVNtSXJoQjQyNDZtSndvTjd6cUNjU3pXWU5nQWppYTVuUU1veXBiNE5EcVhTQXBkZUdQUXFCQi1mMzNuVElWb0Z6OVRnZDdMRFJXb0hwMm4zLXd4Wk5CNTdDNkhIOWVSeUk0RU5JNlpCX3VTcU1rZ3puNDVnb3QzN2NsaWdISFgtVkFHOVRvQkk?oc=5",
    "published": "2026-11-25",
    "trust": "C",
    "flag": "context-only"
@@ -434,18 +486,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Capital gains tax and trust changes: what should you consider? - kpmg.com",
-   "source": "kpmg.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeHVFX1ZtQUxPLWExSU9CeENSVGtZUjlVU1RPczh6RF9SODI5bVVDbTM0WXFvVzJuTnZvZnNiSW9OVVo2Vmc0Znp2dEVyc1Vwb3QtXzc0T1dWYUxDMUdqQ0hsRTZoWDU3NEZyR1kwWE5VdE5UWDZZdEhBUDltWDE0aGtUMVpXZUtJdU4tY0FuV1N0T3BaYVE?oc=5",
-   "published": "2026-11-24",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -454,6 +494,18 @@
    "title": "Sources: Yankees agree to 1-year, $4M deal with reliever Suter - ESPN",
    "source": "ESPN",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQektPeXB4dWxQcnVlQ0F4WXRlVlVSS0VlTlRkM2dTVnhFUFVVMWt3ZVYxdU12ci03aFhmaXNyd183cTBua0U2a0t4X055OENUcUpvRUktUHg1cXJTdFByNVQ3ODNyTlFQNzl0X3RSXzlvazQ0cjhIYm9nTTk3VzhUX0NFN21GNXhJWGxDZjRINjdJUQ?oc=5",
+   "published": "2026-11-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "AU tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Reserve Bank of Australia (RBA) capital gains tax modelling warns Labor's reforms could fuel inflation - Beinsure",
+   "source": "Beinsure",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aX25DOXlQcG1ldm5SS3NxWXpWODFsNkdJeVRqYzNuUDlfR2k0Z29MU1dwbmlUTWRkNDdCUjd3TGp1QUU0TER5NXQ3TjBKUUFwcUVMVDBmT05KSTdDVW1ydGFJV2wzbXM3S1g2UmhkVDN0QQ?oc=5",
    "published": "2026-11-23",
    "trust": "C",
    "flag": "context-only"
@@ -591,10 +643,10 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Preparing for Australia's Proposed Capital Gains Tax Changes | AU - Cushman & Wakefield",
-   "source": "Cushman & Wakefield",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTR0cG51cmNhVnJZaEFGVUdteldKQ20yVWJrMUszc0NMMWlsbkFkUFIzei1lNkdWaVk1M05GVU9EOUtuQVdhX0h2cHFETFRWaXhjSFp6Q2xXNms3S2l1MEQzeVJndHFzOXA4VGhUUmxMQy1tLWV1RE80MmExbnVzdUU3QkYyeGs?oc=5",
-   "published": "2026-11-16",
+   "title": "Australia capital gains tax changes: Centrelink exemption could save retirees thousands - Beinsure",
+   "source": "Beinsure",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MemRBZHZSVjYwUnZkVTkyZDNVUkFmOFdkRF9jcnBxNFRlWjdTT3JqQ2FrNk1oYVgwSTdJaVdfYWw1STFCVzNua2ROLTBHRDBLYUYxV2FzYUM4aUtoVDNUM0lDaVRiejlPVFRoUjJCVQ?oc=5",
+   "published": "2026-11-18",
    "trust": "C",
    "flag": "context-only"
   },
@@ -603,9 +655,9 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Greens offer government a path to pass trusts and capital gains tax changes - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRnhRUkhUQUliYTF6VmphV085VlRLc25neWpCNHk4TWsxUWptRjhhZElGb0FfZEtYZ3ZiRFdxeFpfYnJFbERLSW9uYWFDQmgydmZIeUtpdGJvaHhhaG1GY3hGc05MLXhXcFZyWXdpTnlUNnF1UVVWWWx2My0yRkEwYlJ2ZUpfeG5feW42dkY2T18tb2Z6clF2cy1BM0E?oc=5",
+   "title": "Preparing for Australia's Proposed Capital Gains Tax Changes | AU - Cushman & Wakefield",
+   "source": "Cushman & Wakefield",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTR0cG51cmNhVnJZaEFGVUdteldKQ20yVWJrMUszc0NMMWlsbkFkUFIzei1lNkdWaVk1M05GVU9EOUtuQVdhX0h2cHFETFRWaXhjSFp6Q2xXNms3S2l1MEQzeVJndHFzOXA4VGhUUmxMQy1tLWV1RE80MmExbnVzdUU3QkYyeGs?oc=5",
    "published": "2026-11-16",
    "trust": "C",
    "flag": "context-only"

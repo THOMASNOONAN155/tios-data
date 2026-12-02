@@ -1,19 +1,62 @@
 {
- "generated": "2026-12-01T09:14Z",
+ "generated": "2026-12-02T15:55Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 47,
+ "count": 44,
  "items": [
   {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Major Economic Indicators Latest Numbers",
+   "source": "BLS",
+   "url": "https://www.bls.gov/bls/",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
    "driver": "Semis / Taiwan",
    "holdings": [
     "ASIA",
     "EMKT",
     "NDQ"
    ],
-   "title": "Adisyn Limited (ASX:AI1): From Graphene Deposition to Semiconductor Integration - Kalkine",
+   "title": "Fluorinated semiconductor tackles air instability in organic electronics - Phys.org",
+   "source": "Phys.org",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSm8wXzBVbmstZ3E2MnN4aVczdjd5Umxzbl9UWXByZ1VwakVrVnFaUXMySjZLUkFQV01BeDZqRmFzZGRWWE5YSzgxbkk0WkdJdnhjZThBa2V6bTR3aDVEZFY3dTI5TlFXbHhqSmZ6azN0OW81SEFEMG9FUTI2Q3RrcXRWWjlrbWpmbXdSdg?oc=5",
+   "published": "2026-12-02",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "How Process Instrumentation Supports Semiconductor Manufacturing - Tech Briefs",
+   "source": "Tech Briefs",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVy1lQjdITURfWWptSlFHdHpGS1VVbzBXemQ2VVVUeFVOd0FuaGRxVUVhWVRyMGg0bDFDbVJ2Z3FjYlB0NU9xSThyS3U2cGtHSFVET0NMQ1NrMFNWYkNtT21WV1RYb0ZxN01oeDRZdUhpd0xKcGgxeG40bkRFbW52eUMzMzZsSGVkVmNiMjB5ZUhXUTJ1X010NFpZMVZXZlk0azV4Mk10V1p3MVkwYXBfaEt4b0d3c1dDNllwUDR6LVQ?oc=5",
+   "published": "2026-12-02",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "How Is Semiconductor Demand Reshaping the High Purity Alumina Market for Advanced Engineered Materials (ASX:AEM)? - Kalkine",
    "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRTBTZERRd0U2cEVZU3JTZ0NnRUpWRUVBZWFyY196NmMyWTZZbjdkUVNKMWJNa2M5YlNIWEN4WHMwdFdZRGVEVXZwUDk1WGVoNlZOWU5zSzh6NEhWcVhkRGJfWUdNMTRrOGN2Z1QxdC1sQzFKSnpleWNXaWxtMTJNN1FNTUc0NWtpOHRDdWh4TS1OcUc0OGdFTWN5Nk5KaXJHd2NZam1lOXFEZTNyMWtSeEJROFg?oc=5",
-   "published": "2026-12-01",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbGJIRkE4NkVLYjk4QUpEZ1pJallNYWFhYzJVX3Y4Ym1KeG9QU0pMSUxIM0dUdkZKY1NoQ3I0amN1RVVYaEsxeWZlLThsQjNsUk15eW9mNUdXZXZmejhicXhoZU11RVd5Zk1DeU9td3ZHV3I2WFFPT0pDU1AxLWlvRHptSjZuUGVBVFZoLUxGUzV3U2N5RnNvNTd3YnNobmZJXzg2a05HSERjSndDNjF0ZThIYWVFUU5NWTlGMDI5cExLX3EtS21uYzdVbXpfS1FGUWR1RGxxYTlVVTc5bUdhM013?oc=5",
+   "published": "2026-12-02",
    "trust": "C",
    "flag": "context-only"
   },
@@ -24,10 +67,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Your Morning And Australia's Future Start With Chip - Mirage News",
-   "source": "Mirage News",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZmJ4Y1I1SDBTa1BhQjhZRlZhd3RfOXJEZTN6NFdZZGVpZWZTSmJyOWFoRHFwMTRTRmR6Nkx4VkpxQ00tVTZEbWlyNDFWR2RIc1pIXzQzZDdmLVJ0TVpXTk80WG5QSW53SWU3WjZyZkpiOXA0bmtqanF6R2tGODdMTDIwdXplM3Jr?oc=5",
-   "published": "2026-12-01",
+   "title": "Japan's Semiconductor Equipment Industry: Trends, Challenges, and Declining Trajectory - 36\u6c2a",
+   "source": "36\u6c2a",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LZEJnWEtfZ0ZVMUhCcDFacEtFX2pXRVFEWWEtZ2piS0dfUVhXTmphUS16cXY3TkdrbHBmS3BsNERMRm4wZUI0SS1wWW9KME1MbDJz?oc=5",
+   "published": "2026-12-02",
    "trust": "C",
    "flag": "context-only"
   },
@@ -38,109 +81,277 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Air Freight for Semiconductor: When Speed Protects Value - Maersk",
-   "source": "Maersk",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTW01aFItRVBETnRRRTllZU14cnZoWjQxNzZtMnBiVEE5eGRISDJMazJNMnAyeG9YazdPSmduYl8zZ3hPRGRWaWFxYlE2N0xaS3JUWEM0UElpanVCZ0V3VmFuN3FqX3gzNTEtTGhlRUJDX0MxOFYzTmF0SkNUVHBYNGhCekJLNm1iYW40d3I0VzY5REFhaGg0?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "South Korea's November exports up 100.2% YoY to a record high, semiconductor exports at $62.98 billion, up 264.9% - Shanghai Metals Market",
-   "source": "Shanghai Metals Market",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOENjRklSbnk0dDRLcHdxSzBRVzdEVm81T0ljUU5vNHRQUkl6Q2txOWJsSXE0aFZnOXVNbGxPT3RxUmw4cC1uRjZqYngweEwyVlN6RHZKdzJhYlVURUNZcFJnY3U2ZXk2Z1RMT0JJbzVJY0Y4N01YZ29RdHdhOFg5TDAxbWlXSnJwTzdISFM1QWpFLWM3cE9aS3AzcjFPSEw1UE5ieER3UXh4RmJCdFBfS2ZVU3Z1b1dNUG0zUTEzNmJia1JFblVTaXlqMXVFUld0bndLRnRxOXpPaUtsWGljRkIzeDNDX0gzMTNMd2FVMmpsRXhtUldzMFF4bWFuZ29MN0tidzJHOGwzcE0?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "China's semiconductor ETFs surge for second day, several products up over 30% in span - BigGo Finance",
+   "title": "Taiwan Semiconductor Bull Chang Hsi Sets NT$3,750 Target for Next Year, NT$5,000 the Year After; Sees Taiwan Weighted Index at 60,000 in 2027 - BigGo Finance",
    "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYUzZEWWJWaVRwWHZhSVVNbm9aLU5zY3QySnFOaWFpZnNwSjFvbDZ2ZXgzUEM1UU0tOHpHZmtQMmNPSjN6TmM5N2FqZUFXY09ydXYxMHgyN0NZOWV4WTRMU0hLVW9hMGtENkw1N0QwU0tIcndNZ2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBPOC1EaF9YcGtybm5VaVJHUmVHc0R0R3RraURSZkZ4TGxJc0lpQzdiblE2YjJaTjFlSWNJcDRaRVdmRXJqdkpyTGNzWVpZRjVKRVM0UG1CX25Fa2dMRjZ2N2Nmd2dBTTYycVA3a2ZTREJBUXJFVHc?oc=5",
+   "published": "2026-12-02",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Nevada relies on neighboring states for its transport fuels",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "SBI-backed B2C2 wins New York crypto license as it expands on Wall Street",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/policy/2026/12/02/sbi-backed-b2c2-wins-new-york-crypto-license-as-it-expands-on-wall-street",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Why crypto companies are rushing to get national bank status",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Alpaca's FINRA approval could bring tokenized stocks to hundreds of brokers and fintechs",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Crypto",
+   "holdings": [
+    "CRYP"
+   ],
+   "title": "Trump-linked USD1\u2019s administrator moves $28 million out of Binance hacker\u2019s wallet",
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Insolvency practitioner bulletin 4 (2026): tell HMRC about tax due in a personal or individual insolvency",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/insolvency-practitioner-bulletin-4-2026-tell-hmrc-about-tax-due-in-a-personal-or-individual-insolvency",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "15. Partial exemption",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/15-partial-exemption",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "32. Reporting tax in individual insolvency estates",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/32-reporting-tax-in-individual-insolvency-estates",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "7. Post VAT registration cancellation",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/7-post-vat-registration-cancellation",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "5. VAT Returns",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/insolvency-practitioner-s-handbook/5-vat-returns",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "ECB publishes new digital euro progress report",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+   "published": "2026-12-02",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Berkshire Hathaway\u2019s stock falls \u2014 why Buffett thought it would rise after his passing",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018The casino has gotten very attractive to people\u2019: Warren Buffett has died at a pivotal moment for the stock market",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+   "published": "2026-12-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Vale trims iron ore outlook as copper ambitions grow - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWktQZlBrazdnN3RhdlVpbHgxY3l6bzc5N2d3eDhlb2R6TktIYzhNWG8wb3lRcER2YUc4R3FEU0J4V0ozcXY3VHlMdk9jaXRDd282RUJkZzU1dkExZ1p3ZEJPRnVWZUpKRGVMc3BOZDU3emotWVRMRGhMVzJ0OWhMVU5B?oc=5",
    "published": "2026-12-01",
    "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Crypto",
+   "driver": "China + iron ore",
    "holdings": [
-    "CRYP"
+    "VAS",
+    "VHY"
    ],
-   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "title": "Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSV9VbWZrbThnQ0VqYlhXcHF6YzB6M2xwbzZpaHZvcEpxV3dlcU1CaXJLek1IQjFma3JpV3c1cVlmQUZNcGlEcHdNMUdGYm5IbkVmMU5VZWQwb1RrWjhaY3gyN3JqYTVRa20wS1dqa29JY2YwUUV4NHRabm84SzVNLVd2c0RRaTNKOHZVcmNIYmYwYmpoX1lKcWpkWnAtR1J0Y3RtOG1wRFRlZ2xaN2EzS0tER1E?oc=5",
    "published": "2026-12-01",
-   "trust": "B",
+   "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Crypto",
+   "driver": "Energy / oil",
    "holdings": [
-    "CRYP"
+    "VHY",
+    "VAS"
    ],
-   "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first",
-   "published": "2026-12-01",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-   "published": "2026-12-01",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: List of Individual Savings Account (ISA) managers approved by HMRC",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/list-of-individual-savings-account-isa-managers-approved-by-hmrc",
-   "published": "2026-12-01",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Intrastat: service availability and issues",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/intrastat-is2-service-availability-and-issues",
-   "published": "2026-12-01",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Map: Map of Inverness and Cromarty Firth Green Freeport customs site",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/map-of-inverness-and-cromarty-firth-green-freeport-customs-site",
+   "title": "Hawaii imports fuel to supplement its lone oil refinery",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
    "published": "2026-12-01",
    "trust": "A",
    "flag": "context-only"
@@ -184,54 +395,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "U.S. Senate committee advances CFTC nominees to final vote",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Register to declare goods moving to or from Northern Ireland using the Trader Support Service (TSS)",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/trader-support-service",
-   "published": "2026-11-30",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Declare goods that you're moving to or from Northern Ireland using the Trader Support Service (TSS)",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/declare-goods-that-youre-moving-to-or-from-northern-ireland-using-the-trader-support-service-tss",
-   "published": "2026-11-30",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "Europe",
    "holdings": [
     "HEUR"
@@ -241,91 +404,6 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
    "published": "2026-11-30",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Piero Cipollone: Interview with The Asian Banker",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-   "published": "2026-11-30",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "These were the worst-performing stocks during a November marked by market mood swings",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-   "published": "2026-11-30",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Rio Tinto ships first Simandou iron ore cargo to Europe - Mining.com",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamt0dzU2cFFSakJ1b2pwUHZiZXBSTWxodmxheUExZTBoaThnTmRGajBGWFNlcDFiNTdqWXFwcXpkMnJ4S2llOXpjUUdPa0NuMlJrZDlZODVkdHN1YzJFbFliZ0REYTFlTXQtWFZ3cldXT1AwdnJKaFRTUmhid2p1YjA5bGdhdw?oc=5",
-   "published": "2026-11-28",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -342,57 +420,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Boris Vuj\u010di\u0107: Interview with Kurier",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-   "published": "2026-11-28",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Planet One to invest $933m in Senegalese iron-ore project - Mining Weekly",
-   "source": "Mining Weekly",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSEM2RWY4RXBDcjNuOHUzV0ZsSlh4bDJEXzJTekNlZGxadnVqdkljWDJYMVRDN1BiU1l5WWozdWtLR0FDZzAwS2VZcnJnOTZiRW1XeVl1eDhhcUNYNFVuR2FYcDZ6amh5eVMwQ1BvczFfWXYzdWV4WWlHRFRJVDRwd3NQaXBublprTU9hSGZzQVVwdU9kQXFlRjg4TF9USlRhdkladG9PUQ?oc=5",
-   "published": "2026-11-27",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Rio Tinto ships first Simandou iron ore cargo to Europe - The Northern Miner",
-   "source": "The Northern Miner",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUMxOERVbU5mVlpqYUMwNE1JZXpLZU16YXFvNFUwa3J3dTFHYkcyclNYanFyaUxidk5lNTVhQjN5X1pUMFpMNGRYZVdtWFV0Y0QzWk9TUndNOGFBX2k3bUkySnJxU0xDS1ZBLVZBUUFhQzk3Nlp5U0tFMjJwcFpNUm1mSkdrcmZRVWJJTGkzaEE3dlRKb0NtQ29VelJaSlhKMFVRRg?oc=5",
-   "published": "2026-11-27",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "PBOC Warns of Rising Uncertainty, Pledges Ample Liquidity - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObTVoQktnMG55S1JDWHJ5aV82eTdYLU52aFV0Y3JoYmJaQkFmcnpITktaRkNlYVRLVGhWdlM3aVVqZTR4YktHTFA2ZnRGZFU2dngza3dIMUNkb2NsWGIzcjY5djNvTW5YYWhERk96U25OWXFac25uU2swZm1GWWt3XzlBWmNzWGxMR0FzMW8yeVVZdm1yLWdEaThNZnlPSk5LNUpDU1Y1NVZfRzg?oc=5",
-   "published": "2026-11-27",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -401,18 +428,6 @@
    "title": "Global electricity generation more than doubled from 2000 to 2025",
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
-   "published": "2026-11-27",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
    "published": "2026-11-27",
    "trust": "A",
    "flag": "context-only"
@@ -473,19 +488,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "How does EIA compare different types of energy?",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-   "published": "2026-11-24",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "AU tax / reg",
    "holdings": [
     "ALL (disposal gate)"
@@ -535,37 +537,9 @@
     "NDQ",
     "GGUS"
    ],
-   "title": "Major Economic Indicators Latest Numbers",
-   "source": "BLS",
-   "url": "https://www.bls.gov/bls/",
-   "published": "2026-11-20",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
    "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
    "source": "Fed speeches",
    "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
-   "published": "2026-11-19",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Oil flows through Middle East chokepoints increased in the third quarter",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=",
    "published": "2026-11-19",
    "trust": "A",
    "flag": "context-only"
@@ -598,18 +572,6 @@
    "url": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
    "published": "2026-11-18",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Australia capital gains tax changes: Centrelink exemption could save retirees thousands - Beinsure",
-   "source": "Beinsure",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MemRBZHZSVjYwUnZkVTkyZDNVUkFmOFdkRF9jcnBxNFRlWjdTT3JqQ2FrNk1oYVgwSTdJaVdfYWw1STFCVzNua2ROLTBHRDBLYUYxV2FzYUM4aUtoVDNUM0lDaVRiejlPVFRoUjJCVQ?oc=5",
-   "published": "2026-11-18",
-   "trust": "C",
    "flag": "context-only"
   }
  ]

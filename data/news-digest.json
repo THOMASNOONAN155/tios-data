@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-03T20:24Z",
+ "generated": "2026-12-05T02:14Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 43,
+ "count": 33,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,211 +10,22 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Lattice Semiconductor (NASDAQ:LSCC) Stock: Shares Surge 19% on Record Quarter and Post-Quantum Security Spotlight - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQd2drWTFxZE1DYk5qTGR6QnNtcFFJbXR2N2lad1djbERtX1FNdEtjVnZ5R2xhSXgyN2VHUndZeEhqQnFOaUFhNGkxYUlnUl9wMVB2RmYzQ0NmTjhkNDNqOWtoZk9XdVhGUVRvUXFIcDVibm02QzVhU084SUFDa1lYaDV2VUJWRjZCUmRlRnFKQVVUWmUwRTRwVHhVcXlPZHoxZzU5QlFOM3k3RFZYR2RoMmZKeVkxWktveWhiQkQtWDZGTHk1aU1weWcxWFhseU9WYU9hdVR5eURRbXdyVUJWSQ?oc=5",
-   "published": "2026-12-03",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "The Next Chip Race: Why America Must Look Beyond Silicon - Council on Foreign Relations",
-   "source": "Council on Foreign Relations",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGFFTWFWUHF2ZV9MNEFrZXc3UTh4S21fY0cwT2pvNzhnMGJyb21acjFBZ3NxY2NLTFRMc0JCT2hhcFU5ZGF4TW9BYzlZMU9oYlQxQ0gwYmkzclVPQ2RhSXkySVJGeW9QWHE0TjNjcGZnR0MxT1FFNExQWVdwTnVWMlYyWlVqWk5OMWVOWA?oc=5",
-   "published": "2026-12-03",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Marvell Hosts Inaugural Vietnam Semiconductor Summit, Uniting Government, Industry and Academia to Advance Semiconductor Innovation - Marvell Technology",
-   "source": "Marvell Technology",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbXh3RTlmSzV1M2pYU3l5OWxYcmZYaEdDVGJ5NWJtUkVQd0VSWnRMTVR0WmtIRUZWanlaRG8xM1pwMWNuTTBMOFNtMDQ4NzhlUDh0QThNbXJDSmVDd0F3LXBNMzcxcUFVZkZyWUFDS1lJVTk5ODVmMXJqWE0tWjhEUW00MV9BTjBJaEVTbnBjdTRWamtKdlpGdjh6M2RQa1BFZlluUDhQRmpoMnEzZGd6R3hfZHhkM0FmMGZuTjVBSUowS3hnWDB0a3NJb25Fd2VHekU5b2c0Y3ZXRmM0ZGpiYThrLUlsYWNsX05ka293?oc=5",
-   "published": "2026-12-03",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Jordan signs South Korean deal to produce semiconductor-grade silicon - Arab News",
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd3l4aEYxdmluYjk3bFd6akR1dFlaWEx6V1BDczBsYUkxc2ZZTWFVWTdkcW1KaEQ2ei1rS2ViQW9FTVo5cXo5LWxuUG85b241VWdReVJEa2ZEejB3b1lzQThFV0tKMlI5OENDUkQtOV9wZWd2RFFmUmZYc2dUN1ZEVTV5bUE0YmtrMFVnRnU1V3lpTFJybzB6azZoVW1WTEhpUVdXZ0ZzcU16MkJ6SVN0Ug?oc=5",
-   "published": "2026-12-03",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Prediction: This Will Be Taiwan Semiconductor's Stock Price by the End of 2027 - Nasdaq",
+   "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy. - Nasdaq",
    "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMHpXY25VODZXTEt2d3FSc3ZTcHdsWExYVmhoZWEtREFhV0IwRDZwRkJmcGpSbl95UzJTelV6RF9sVVJ5S2h5aERfUEpmVkNrNVcwdTF3eTdvc0gzQUI2VG1QX1dzd0J4OVhEbEtnbWlHYllqYnZ6V2ZmNjFRdFJjZWpYRXM0dDl0MS1MUGRnVHRWX0ZzMnNJU2xzdw?oc=5",
-   "published": "2026-12-03",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHBRQXVCT1Y4WldpWnZjamhndEhhVHZOSTJGZWUzX2h3bDVwUWFPQ1ZlUHFEbDRBTS1xcm50SXBWQ3UxR2ZJU1oxY2xlU242blA4OVFzU25BVTFDekJyQ19lUVNLbkJUOVJ5MVk1YXNDT2R0a3d2clllREhpeXdsdjl2MGQ3MGVnaXF2ak0zM3NFbUVSY3VJQ2dDcUx3NDBSMW0tck1UaXJHN3JlM09aV0x3?oc=5",
+   "published": "2026-12-05",
    "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Natural gas generation set summer record as renewables gained market share",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Crypto",
-   "holdings": [
-    "CRYP"
-   ],
-   "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Transparency data: HMRC's commercial pipeline",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/hmrcs-commercial-pipeline",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Register to declare goods moving to or from Northern Ireland using the Trader Support Service (TSS)",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/trader-support-service",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "COTAX Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/cotax-manual",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Capital Gains Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/capital-gains-manual",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Fulfilment House Due Diligence Scheme registered businesses list",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/fulfilment-house-due-diligence-scheme-registered-businesses-list",
-   "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "Cross-market",
    "holdings": [
     "whole book"
    ],
-   "title": "Big Tech\u2019s encryption warning is rattling crypto markets. Here\u2019s what needs to happen before bitcoin gets back to $60,000.",
+   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-   "published": "2026-12-03",
+   "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "published": "2026-12-05",
    "trust": "B",
    "flag": "context-only"
   },
@@ -223,10 +34,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Nvidia\u2019s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here\u2019s how exposed the S&P 500 really is.",
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-   "published": "2026-12-03",
+   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "published": "2026-12-05",
    "trust": "B",
    "flag": "context-only"
   },
@@ -235,34 +46,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
+   "title": "Jensen Huang said \u2018I do not recall\u2019 more than 100 times in House testimony \u2014 and other new takeaways",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-   "published": "2026-12-03",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "published": "2026-12-03",
+   "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "published": "2026-12-05",
    "trust": "B",
    "flag": "context-only"
   },
@@ -277,21 +64,185 @@
    "title": "Major Economic Indicators Latest Numbers",
    "source": "BLS",
    "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-02",
+   "published": "2026-12-04",
    "trust": "A",
    "flag": "context-only"
   },
   {
-   "driver": "China + iron ore",
+   "driver": "Semis / Taiwan",
    "holdings": [
-    "VAS",
-    "VHY"
+    "ASIA",
+    "EMKT",
+    "NDQ"
    ],
-   "title": "Vale forecasts 3% drop in seaborne iron ore demand by 2030 - Splash247",
-   "source": "Splash247",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEU5emlVTHRscGM4aVVvTmlqZV91WlI2dC1YM2pXZnNITnhhYWNvTW1xcTVJVHRISVVPQzFrUER5Q1pPMGhSaDQxRkpuNmpBMGl4SmJ6STFtSUJZTXY3OUlPTmFYTFFNVmZ5c2h5YW1ZSkdlbHVqLW1pMm9pTXZNeFBIRU5wQ1E?oc=5",
-   "published": "2026-12-02",
+   "title": "One NASDAQ-Listed Semiconductor Equipment & Testing Company Near Resistance Level: AEHR - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3RDeFBEU1RCalpIa3VIWFJuTGhJT25HYmR5OGJic3ZJaWdkcFNUQ2dLb0NZY0c1ZEx0RGR6T3l1MzlNSlIzSkd4TVhwUkx6WU14RHFLVS1DeWFNZlg4Sk5RUnJMVW8xQXpFVjFCWklkSVJRR1lpRTRkdVRacFgwSmVNYVdQcWljU3hfYXdfTThTdW55X0ppM3NFazJWTDRBa2I5NUQ5LW5oYUZtU2hVX2VMSGN2emNpaVJOZk4zQWE?oc=5",
+   "published": "2026-12-04",
    "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Trump joins TSMC groundbreaking for Arizona chip campus - Al Jazeera",
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHltSUhrSjBMVzBMcDFHcU8wUFZTZV9YV1JrdlB6X0RKNE81RWNHMEFBVnZMSFNSU2x6dXlmMzJqQTExT3NRZnBtb01BcjhBMWJxWFVveFBraVhoSUdESDZGQ2NaS1dJVEoxX0lNWFhxTHZBZXlQdzNRSEJGOEtZdWNqWm1HdmxSNXRxME5SMXFYS3ktMUFBOUZzQ1lYdHNm0gGmAUFVX3lxTFAtQTA5ZmRfWHEwM2o3VTNPNzFONjZjQXR1UVdDbWlnY2tEOE1HdnIxOXJkLVFIaXJURnR2NFpnVUlUR20tdTQwRHV4LXo5amtBR3poSjUxWWZrclBFVVBqZlltZjBYOU5WX3V5OUkyT0FOTVBUZFhmVmRLLTdaOFkyazcwSUxwYTdVaHJtcDVXbGNLcHh1ZXU0emszY3RlQkR2d0dyeVE?oc=5",
+   "published": "2026-12-04",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Light reveals the invisible flaws in next-generation semiconductors - Science Daily",
+   "source": "Science Daily",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrQkI4c0tuV3BPQkZ0Vko5R1FDS2dUVkZTUnV2bXo3OVhwNGR3STBmeE1uZTJ2ekxVR2pDTGMtMVMwb244V25POTNuTXladHdnS1NKMmgtWEQ3REZSZmM3Z1RjZHV0elpWQWtzd1Vzbw?oc=5",
+   "published": "2026-12-04",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Nvidia Quarterly Filing Delay Rumor Triggers Selloff; Philadelphia Semiconductor Index Plunges 6.4%, TSMC ADR Falls Below $360 - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rd2RCVWRiaGhlYTFTZlM4eEYxMkZoZzNNdHU3cTMyVmhEZG5qTmNtUVFQM2p6RmdiM1JvYnBfMGczWm4tNlRoQ1laSU1fMWZCN1dVZWZ1NGhMcEdPX2l6V3hqUUN6ZW44V25DUTYxY3pNMVkzb3c?oc=5",
+   "published": "2026-12-04",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Corporate Intangibles Research and Development Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Import Control System 2: service availability and issues",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/import-control-system-2-service-availability-and-issues",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "International Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Notice: Excise duty drawback (Excise Notice 207)",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/excise-notice-207-excise-duty-drawback",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Authorised Consignee Temporary Storage (ACTS) location codes for Data Element 5/23 of the Customs Declaration Service",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/authorised-consignee-temporary-storage-acts-location-codes-for-data-element-523-of-the-customs-declaration-service",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+   "published": "2026-12-04",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "published": "2026-12-04",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2026-12-04",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Natural gas generation set summer record as renewables gained market share",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "published": "2026-12-03",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -341,82 +292,6 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
    "published": "2026-12-02",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "ECB publishes new digital euro progress report",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-   "published": "2026-12-02",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Christine Lagarde: Why financial literacy matters for Europe\u2019s future",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-   "published": "2026-12-02",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Vale trims iron ore outlook as copper ambitions grow - Mining.com",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWktQZlBrazdnN3RhdlVpbHgxY3l6bzc5N2d3eDhlb2R6TktIYzhNWG8wb3lRcER2YUc4R3FEU0J4V0ozcXY3VHlMdk9jaXRDd282RUJkZzU1dkExZ1p3ZEJPRnVWZUpKRGVMc3BOZDU3emotWVRMRGhMVzJ0OWhMVU5B?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Vale Forecasts Steady Iron Ore Output in 2027 as Market Weakens - Bloomberg",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSV9VbWZrbThnQ0VqYlhXcHF6YzB6M2xwbzZpaHZvcEpxV3dlcU1CaXJLek1IQjFma3JpV3c1cVlmQUZNcGlEcHdNMUdGYm5IbkVmMU5VZWQwb1RrWjhaY3gyN3JqYTVRa20wS1dqa29JY2YwUUV4NHRabm84SzVNLVd2c0RRaTNKOHZVcmNIYmYwYmpoX1lKcWpkWnAtR1J0Y3RtOG1wRFRlZ2xaN2EzS0tER1E?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Vale lowers iron ore outlook, lifts copper targets - The Northern Miner",
-   "source": "The Northern Miner",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLTc3Z0JxOU00OURMRUZfM0xUa2hDYkk3aEE0X0pHc2FFbEloWTRfMjJNQm9zS3EyTXFWdzQtNmpTMjI2MlNVeUxuLTg0MUJLR3RLekQxbXRvbnlyUTh3ZnF2TGMteG91WUc4V2h3bDlWZmVDTnVIT0FscHBXVm9CcS1kOC0xcVB1NURkUlR3eW9ZVlB1Z3dET2ZxRHVOcTZXdEQ0?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Brazil's Vale to produce up to 340-million tons of iron-ore in 2027 - Mining Weekly",
-   "source": "Mining Weekly",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnlzQ2FxVW9keXo2MzNKb0tDQ1ZYM2lMOFJmYjZhSWJmNU9zblp5Wi1HV01hTVAyTW81a19lN3FSNU96RmNLcHlzOXMxZnV0TVh5bklxUkhZYUo1S25sYUU0NG5tSUVNMUNLZ1R1N29Lek44bjZyY3B3UHpNcTJLZU9aVVhCMGd5THdUMEQycjE4b2tFYXpGSTJsQUxnaXVPWC1PeTlaX25YajMxY3ZLWXNYZHk?oc=5",
-   "published": "2026-12-01",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -487,6 +362,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
+   "source": "CME Group",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
+   "published": "2026-11-25",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "AU tax / reg",
    "holdings": [
     "ALL (disposal gate)"
@@ -514,6 +402,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "China\u2019s iron ore strategy tests Australia\u2019s mining giants - Australian Mining",
+   "source": "Australian Mining",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkRHbENEQnBWbGZXMXBiMXhGV2JCVnlYWlFyeDYwcTZOcEhIS0h0TXhFSnZta2hSN0lDTXNSc09lYWM5WW0xczJia3g3Q3BKcFlDMlpheVdTQm1Vem1IX3UyWmNyVW9kSTIzWTRzeTFNVW5TR0VDREVteDhzSTMtMzFxREJWeTIwX2RaWnQ3cGU3SHNhQndN?oc=5",
+   "published": "2026-11-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "AU tax / reg",
    "holdings": [
     "ALL (disposal gate)"
@@ -523,36 +424,6 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMVc3QU1zTS0tQmFDUS01YWUxb1JBRUxWeE9WcFh6SnBVclBxNXlNX3VIOUFGM1BoME50ZkxEbmMxWmFrWnhWU1N2YWt2eFp6aWdzbWY3ZjFhaUtsSzNsVjA2bkdETzJBSXFFaG5yYklnWU9DalpMSW1acWdyQjJGSENoTV96cElQLU9aVkIyOVZSU3FXTzRDR01DNHB6ZW9VY1Y3YkpwMUdWVkZEV1FsS3RKREtybEthZTByQV9GQ2VUek11cE1ocFpsWVRNMUt5aU9RTUViVGdUSlVtQkc2ajg5TkNjY0JPY184U1paMTQyYkVxTC1UVEp1dnBFQ2py?oc=5",
    "published": "2026-11-23",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Cook, The U.S. Economy in Global Context",
-   "source": "Fed speeches",
-   "url": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
-   "published": "2026-11-20",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Waller, Opening Remarks",
-   "source": "Fed speeches",
-   "url": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
-   "published": "2026-11-20",
-   "trust": "A",
    "flag": "context-only"
   }
  ]

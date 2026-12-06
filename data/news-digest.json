@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T02:14Z",
+ "generated": "2026-12-06T01:28Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
  "count": 33,
  "items": [
@@ -10,9 +10,50 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Micron vs. Taiwan Semiconductor: The Capex Supercycle Is Big Enough for Both. Here\u2019s the Better Buy. - Nasdaq",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHBRQXVCT1Y4WldpWnZjamhndEhhVHZOSTJGZWUzX2h3bDVwUWFPQ1ZlUHFEbDRBTS1xcm50SXBWQ3UxR2ZJU1oxY2xlU242blA4OVFzU25BVTFDekJyQ19lUVNLbkJUOVJ5MVk1YXNDT2R0a3d2clllREhpeXdsdjl2MGQ3MGVnaXF2ak0zM3NFbUVSY3VJQ2dDcUx3NDBSMW0tck1UaXJHN3JlM09aV0x3?oc=5",
+   "title": "Over 10 Billion Yuan Exits Via ETFs, But Chinese Sci-Tech Semiconductor Funds Draw Contrarian Buying - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwNEEwRjNfc1o5UmlvR1o5SElDaWlHTTd5R3NjNkRtWkpqVHhDUzBvMUpOVW5UVm5rVEY4NXFENFRDMy1DRnhkRjVrbS1hR25JQUZVNUdJNUVxd3QxTHNFdDUwZzExQnhKX2QxbXlUSFdBYzZ5Znc?oc=5",
+   "published": "2026-12-06",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "TSMC reiterates US$265 billion investment in US - Taipei Times",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBFTXRaaGdUemVVdENHZzhSV3BEMEdEVWYxZWVqbHlWQ1RkM0RKR3lZaUxvcElIM0IwdGJGdFdPbFNTNUxPOTdLYkNNSEhtZUYyaEdsZ013Z3E0SkRrUnZWU0s0eE1vMXdYN3drNU1TdWczMmhSUVVzQw?oc=5",
+   "published": "2026-12-05",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Taiwan Semiconductor Has No Real Rival, and That's Why It's a No-Brainer Buy - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmdLbXV2cjF6WGZndTN4Qzg2RjhZQmNXcE5kQ3NDVmpRbl8tclJHeFFpcjBVd29GLW4wX1lOa1E2bkhKYmxaMzExSTQtS2N2Q3F1a0JwX0VhemJ5NWFYNVRjWFRwS0ZIT1NKdGdGcUdEZzFPblFPckdUVVpzam5WNnRtS1VXN0xGQjdMdkNEMzVqUS1GbXp6UV84SThfeG9j?oc=5",
+   "published": "2026-12-05",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "U.S. F-16 crashes near Strait of Hormuz, pilot rescued by drone boat - CCTV.com English",
+   "source": "CCTV.com English",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Jc0RPMUFHRGptS1BoZU42bEI2X1NleVcwRWdzUktoQlJPRllldEtRSVA0THFqUmt4a3JlZ0ZUMTN5TFpYTVUzclVjOXJwZVJrMTZPNXVOS0k5TVVGempZUE5RNFBjaV94UktwRTJtZmJJWEMteloya1ZPT3E?oc=5",
    "published": "2026-12-05",
    "trust": "C",
    "flag": "context-only"
@@ -22,9 +63,9 @@
    "holdings": [
     "whole book"
    ],
-   "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+   "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
    "published": "2026-12-05",
    "trust": "B",
    "flag": "context-only"
@@ -46,9 +87,33 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Jensen Huang said \u2018I do not recall\u2019 more than 100 times in House testimony \u2014 and other new takeaways",
+   "title": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "published": "2026-12-05",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2026-12-05",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
    "published": "2026-12-05",
    "trust": "B",
    "flag": "context-only"
@@ -78,48 +143,6 @@
    "title": "One NASDAQ-Listed Semiconductor Equipment & Testing Company Near Resistance Level: AEHR - Kalkine",
    "source": "Kalkine",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ3RDeFBEU1RCalpIa3VIWFJuTGhJT25HYmR5OGJic3ZJaWdkcFNUQ2dLb0NZY0c1ZEx0RGR6T3l1MzlNSlIzSkd4TVhwUkx6WU14RHFLVS1DeWFNZlg4Sk5RUnJMVW8xQXpFVjFCWklkSVJRR1lpRTRkdVRacFgwSmVNYVdQcWljU3hfYXdfTThTdW55X0ppM3NFazJWTDRBa2I5NUQ5LW5oYUZtU2hVX2VMSGN2emNpaVJOZk4zQWE?oc=5",
-   "published": "2026-12-04",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Trump joins TSMC groundbreaking for Arizona chip campus - Al Jazeera",
-   "source": "Al Jazeera",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSHltSUhrSjBMVzBMcDFHcU8wUFZTZV9YV1JrdlB6X0RKNE81RWNHMEFBVnZMSFNSU2x6dXlmMzJqQTExT3NRZnBtb01BcjhBMWJxWFVveFBraVhoSUdESDZGQ2NaS1dJVEoxX0lNWFhxTHZBZXlQdzNRSEJGOEtZdWNqWm1HdmxSNXRxME5SMXFYS3ktMUFBOUZzQ1lYdHNm0gGmAUFVX3lxTFAtQTA5ZmRfWHEwM2o3VTNPNzFONjZjQXR1UVdDbWlnY2tEOE1HdnIxOXJkLVFIaXJURnR2NFpnVUlUR20tdTQwRHV4LXo5amtBR3poSjUxWWZrclBFVVBqZlltZjBYOU5WX3V5OUkyT0FOTVBUZFhmVmRLLTdaOFkyazcwSUxwYTdVaHJtcDVXbGNLcHh1ZXU0emszY3RlQkR2d0dyeVE?oc=5",
-   "published": "2026-12-04",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Light reveals the invisible flaws in next-generation semiconductors - Science Daily",
-   "source": "Science Daily",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrQkI4c0tuV3BPQkZ0Vko5R1FDS2dUVkZTUnV2bXo3OVhwNGR3STBmeE1uZTJ2ekxVR2pDTGMtMVMwb244V25POTNuTXladHdnS1NKMmgtWEQ3REZSZmM3Z1RjZHV0elpWQWtzd1Vzbw?oc=5",
-   "published": "2026-12-04",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Nvidia Quarterly Filing Delay Rumor Triggers Selloff; Philadelphia Semiconductor Index Plunges 6.4%, TSMC ADR Falls Below $360 - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rd2RCVWRiaGhlYTFTZlM4eEYxMkZoZzNNdHU3cTMyVmhEZG5qTmNtUVFQM2p6RmdiM1JvYnBfMGczWm4tNlRoQ1laSU1fMWZCN1dVZWZ1NGhMcEdPX2l6V3hqUUN6ZW44V25DUTYxY3pNMVkzb3c?oc=5",
    "published": "2026-12-04",
    "trust": "C",
    "flag": "context-only"
@@ -206,30 +229,6 @@
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
    "published": "2026-12-04",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
-   "published": "2026-12-04",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "published": "2026-12-04",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -326,24 +325,25 @@
     "VHY",
     "VAS"
    ],
-   "title": "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz - Breitbart",
-   "source": "Breitbart",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM01kakZ5T1UzSkF2UTFRSW9BazdBSUxyb0pIcEt0UlYwWWc5VVFkOW5VdEVPWWpNRWU2SzE4VDNqMnNCQTRUQjZES1h3ZU92MFQ0QVJPWWUtektpYVdZNTJrM2YxXzRiQ0c2Nm1wZzFfRHJROWQ0bVo1ZjgtS09xRnVhMTh4NmFhQ0R6alVVWXE0S05qWEhJeHViMVRSQUNfUE1uU3VxQTEySmpCaU05d2FsQWtWODNDaE41M0RmcFhyeFA1d1RBLXhtcElfUndVZkxIR2k2T3pvZXlNSXhsc2dscHMxMnVITzNydmtn?oc=5",
-   "published": "2026-11-28",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
    "title": "Global electricity generation more than doubled from 2000 to 2025",
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
    "published": "2026-11-27",
    "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Semiconductor chips are the new oil. Here's why - CNBC",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWJNUmR4b0VWNEhyVVRaQkNHWmZBMDhHYm9qUjRaMHdTVmgtWHZZOFlNdzN3eklwM29DN2NUWGxMVFdCd1I3TlJ4dGoydVJNRmI4WHJWZlhzNFBmOUp4MUhuVjBiU0l4MjdVNkRVS2lIQjFic3BlRl90enRxQmRqdzhJMnkxbkNMN1HSAY8BQVVfeXFMTTh1ZHNGeGg5dVAtMHlRYkxlYnlfWHI0T1ZleEJZNlByLWl3c0VKODlUekhuRzd0R2F0TzVoTXA1SkFmam1KRXBGS090bHpuVVh5RmFCQmQ2ZjdrV1RETFQzeThQUUg0bDE5dXkyN0dzdTVqLVNtNmVRRWdKQ2JPSmM0azYxT3JFTW1zXzZWNVk?oc=5",
+   "published": "2026-11-26",
+   "trust": "C",
    "flag": "context-only"
   },
   {

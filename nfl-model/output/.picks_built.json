@@ -265,9 +265,9 @@
 "tip": "LAC"
 },
 "13|MIA|DEN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "MIA",
+"tip": "DEN"
 },
 "13|PHI|ARI": {
 "ou": null,

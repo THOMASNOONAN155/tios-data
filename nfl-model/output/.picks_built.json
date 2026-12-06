@@ -240,9 +240,9 @@
 "tip": "DET"
 },
 "13|GB|NO": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "GB",
+"tip": "GB"
 },
 "13|HOU|PIT": {
 "ou": null,

@@ -235,9 +235,9 @@
 "tip": null
 },
 "13|DET|ATL": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "DET",
+"tip": "DET"
 },
 "13|GB|NO": {
 "ou": null,

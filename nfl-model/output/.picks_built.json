@@ -225,9 +225,9 @@
 "tip": null
 },
 "13|CIN|CLE": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "CLE",
+"tip": "CIN"
 },
 "13|DAL|SEA": {
 "ou": null,

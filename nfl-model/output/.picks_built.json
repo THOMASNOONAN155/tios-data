@@ -252,7 +252,7 @@
 "13|JAX|CHI": {
 "ou": "Under",
 "spread": "JAX",
-"tip": "JAX"
+"tip": "CHI"
 },
 "13|KC|LAR": {
 "ou": "Under",
@@ -1382,7 +1382,7 @@
 "lock|13": {
 "ou": null,
 "spread": null,
-"tip": null
+"tip": "BUF"
 },
 "lock|14": {
 "ou": null,

@@ -215,9 +215,9 @@
 "tip": "WSH"
 },
 "13|BUF|NE": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "BUF",
+"tip": "BUF"
 },
 "13|CAR|MIN": {
 "ou": "Under",

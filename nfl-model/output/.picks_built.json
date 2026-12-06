@@ -220,9 +220,9 @@
 "tip": null
 },
 "13|CAR|MIN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "MIN",
+"tip": "MIN"
 },
 "13|CIN|CLE": {
 "ou": "Under",

@@ -245,9 +245,9 @@
 "tip": "GB"
 },
 "13|HOU|PIT": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "PIT",
+"tip": "PIT"
 },
 "13|JAX|CHI": {
 "ou": "Under",

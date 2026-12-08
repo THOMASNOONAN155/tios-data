@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-07T01:44Z",
+ "generated": "2026-12-08T06:38Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 34,
+ "count": 37,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,39 +10,24 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Odds of conflict in Taiwan Strait low but present - Taipei Times",
-   "source": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZWWRLNmhhRzRGWjBaRXNxYlMyRHdSU0VYbHJOQmdST0dqSzdxMTlCd1QyTS0xdHgyZVpfcHdUeWZEQ2IyUDVoZFdLcjgyeWdmVjhyczJUREdIYkFramJyazAxWFFqdDZZVVVHVDhkY3VKTUpMNGR3bXRR?oc=5",
-   "published": "2026-12-06",
+   "title": "Bismuth sulfide: Semiconductor delays charge loss - Denkstrom",
+   "source": "Denkstrom",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQko2TzBnQUlCclUzZGxpTjFMelBvOFZEZHRNQjd1WjZsS3dDQ2FNSkxONzlWLTBLQXVid1hWTFdXQnF2c0JFVVdnQTE2bk01QlBsbUFTZUZoYVVWV213T1dmcTB2ZEJWN2VtdnZIYXJGWUx0ZDdjZGdnR2dnWWh4RWk3bjZfVTcyckpR?oc=5",
+   "published": "2026-12-08",
    "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "AU rates (RBA)",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "VAS",
+    "VHY"
    ],
-   "title": "This Semiconductor Stock Is a Silent AI Winner That's Crushing the S&P 500 - Nasdaq",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzJHVmNqelJYSmpFV1o0VVExSnJmVW11dXdNaC0yQXpMQnUtNEcwYjRSZEhjbi1QMENUM2lZendsNklMMmIzd0luanFkby1fVkRLaDBZOWk0MjRBWUN3Q1U4WEdtcWVTVE1YYjMzdHVpRVFjT2hvb2JuZWtpbDZwZE42Qkx4b2xDVzIzY1lQWHNBenF5?oc=5",
-   "published": "2026-12-06",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Taiwan Semiconductor Manufacturing Company Limited (TSM): Profit Is Soaring While the Stock Falls - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOalJLbmJFcER5eFdJdDM0c0dLNlhlOHNpeEIyZlAyZVFCZ0xaY3JMVllpT3Etd2J6cEV2b2M1bW5SbXI4SUVuSnpCZlA2bkpYNWVIbXNZMEJWeHU0VURuZ1UzTEM1dmxyeUxNMW53eWhNWl92WXdTMmpwdG51bExvMlV0R0NvTzI2Ykw4bC05ZGo2RU9iQm9jdmVXYXNCZFpNaGkwbk1OQmxTMWxNQlRZSEVTa1Zhdw?oc=5",
-   "published": "2026-12-06",
-   "trust": "C",
+   "title": "Statement by the Monetary Policy Board: Monetary Policy Decision",
+   "source": "RBA",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+   "published": "2026-12-08",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -50,10 +35,189 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+   "title": "How Apple\u2019s stock earned the title of \u2018super\u2019 staple within your portfolio, according to an analyst",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "published": "2026-12-06",
+   "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+   "published": "2026-12-08",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+   "published": "2026-12-08",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US mega-cap / AI capex",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Amazon expected to build UK data center, ITV News reports - marketscreener.com",
+   "source": "marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWDd4UTJVTUw5d1hkVVZQbGFvREEyNVcxZVNkcWNQNzNMdWhWY0theDFqNkYyelNNOF81MzlUTHoweDVXVHRmNGNFZzdqQVZSWldnMFNacGRKZ0RPaTJ1U3NhcHNjalBTcDEyQ01mMmVlam1JVkE4UHZESEJ2R2ZCaTVWTERMTFpxanlrZGJCMDVCVHlxc2hRMThDSGQzYXZSenYtbTRuWVRSa2U1WUE?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Would Japan Fight in a Taiwan Strait War? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+   "source": "The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZMTNWcXlQelZOeE9Odkk4cmlpcVQ4dkZhRkNBVmxvWjRabUcwcTlJeEgzU1pSVXpIRzkwSnhISVdVOGVTWXZTUGJQdXZyNEpIRTV3Mk9MQ3lMTThFMkNZWE9rUEhENFlEQmZ0M3pLb0pSMWRQT0d2ZzBJaF9yZw?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Extreme Ultraviolet, Fully Hedged: VanEck Global Semiconductor (AUD Hedged) ETF (ASX:SMHG) - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUhncllGZ2FLRXVySUNPM0pHSFdRS0dSRERYTGlGSm9HUzkzYUd6RzJOM2VxRm1veUNGWGJJTzNtU2NEZHdxZzB1TEdDWUJQME9Dek4xMnRxR0ZWWk11bXRJX3NHaU03TzRNSEpTM09aazlkMG1MTDVab2JKLUlfRG5aaDdGOWxuR3dDUXRWT3Jjb3luamZGakRjZlNJNkZDU3NqY1pvdW5wMUFHc1BMOENxNHducGttUEd6MFU4dw?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Nvidia, Tesla Double Whammy Drags New York Markets Lower; Philadelphia Semiconductor Index Plunges 4% - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xNEN1cTlhaU40b0VyTWJqT1RMYzVMaW1qRC1HYkFqZVZFZ2lOMERsZnRPcXNndnVYVzd0XzdTZXRCSXB4TkFMNFBqUFpiQzluMXBrTnJGWl9wQmlVYnkySHBWMW81dlRHa0FOaTNrQWtINWhQMVE?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "US F-16 mistakenly downed by US aircraft near Strait of Hormuz - CCTV.com English",
+   "source": "CCTV.com English",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TWTdRRWxIdldibVNmRDdvc2g0STNwa3djSjVUZ1JUeFlDREQyb3k0dUZMc3d5RHZrNjlQZ1RwUXdwdVpsVVEwd05IWjR5T1QtRkl4cWRYWVdNZFlQSE5KUWNGTGFxd2hVVVhIM0ZNekQtTEloYUxUb1psZU4?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Self Assessment Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Rent Officer Functions privacy notice",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/rent-officer-functions-privacy-notice",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Employment Income Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/employment-income-manual",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Change in bonus rates for Save As You Earn (SAYE) share option schemes",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/change-in-bonus-rates-for-save-as-you-earn-saye-share-option-schemes",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Research: Local reference rents, listed by BRMA and property size (November 2026)",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/local-reference-rents-listed-by-brma-and-property-size-november-2026",
+   "published": "2026-12-07",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "published": "2026-12-07",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Bitcoin\u2019s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+   "published": "2026-12-07",
    "trust": "B",
    "flag": "context-only"
   },
@@ -65,43 +229,7 @@
    "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "published": "2026-12-06",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "published": "2026-12-06",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-   "published": "2026-12-06",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-   "published": "2026-12-06",
+   "published": "2026-12-07",
    "trust": "B",
    "flag": "context-only"
   },
@@ -134,77 +262,16 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "China + iron ore",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "VAS",
+    "VHY"
    ],
-   "title": "Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link - Nature",
-   "source": "Nature",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wbXNtbU1PVjVaLU5HVFNsWV8wZXZFeG56alpzcVc5VHdELVZ6OHhHREMxU2k5a0kxU1BXS1FBUUlsUDZPUEVfR3dycVBWZTFEWVl2WF9zc09TSjFUWTl3?oc=5",
+   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
+   "source": "CME Group",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
    "published": "2026-12-04",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Corporate Intangibles Research and Development Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual",
-   "published": "2026-12-04",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Import Control System 2: service availability and issues",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/import-control-system-2-service-availability-and-issues",
-   "published": "2026-12-04",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "International Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-   "published": "2026-12-04",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Notice: Excise duty drawback (Excise Notice 207)",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/excise-notice-207-excise-duty-drawback",
-   "published": "2026-12-04",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Authorised Consignee Temporary Storage (ACTS) location codes for Data Element 5/23 of the Customs Declaration Service",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/authorised-consignee-temporary-storage-acts-location-codes-for-data-element-523-of-the-customs-declaration-service",
-   "published": "2026-12-04",
-   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -325,24 +392,24 @@
     "VHY",
     "VAS"
    ],
-   "title": "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz - Breitbart",
-   "source": "Breitbart",
+   "title": "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz - Breitbart News",
+   "source": "Breitbart News",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM01kakZ5T1UzSkF2UTFRSW9BazdBSUxyb0pIcEt0UlYwWWc5VVFkOW5VdEVPWWpNRWU2SzE4VDNqMnNCQTRUQjZES1h3ZU92MFQ0QVJPWWUtektpYVdZNTJrM2YxXzRiQ0c2Nm1wZzFfRHJROWQ0bVo1ZjgtS09xRnVhMTh4NmFhQ0R6alVVWXE0S05qWEhJeHViMVRSQUNfUE1uU3VxQTEySmpCaU05d2FsQWtWODNDaE41M0RmcFhyeFA1d1RBLXhtcElfUndVZkxIR2k2T3pvZXlNSXhsc2dscHMxMnVITzNydmtn?oc=5",
    "published": "2026-11-28",
    "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Energy / oil",
+   "driver": "China + iron ore",
    "holdings": [
-    "VHY",
-    "VAS"
+    "VAS",
+    "VHY"
    ],
-   "title": "Global electricity generation more than doubled from 2000 to 2025",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+   "title": "Africa\u2019s largest mining project breaks China\u2019s grip with first iron ore shipment to Europe - Business Insider Africa",
+   "source": "Business Insider Africa",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzZ0NkVwaG53d3NkZ0FhcGhtT3UwT1V4Z0JxdlZRR0lfekdTRmZrSHFwLXRmQ0FYMU5HTjZzRGpJWnZFM0hsN1psSWdaVmM0NkJ6QWQ4SjNqTU9oNkpXTTEwX3p6VVZza0E3d2tLNFhvWnNjUm9CaGFHRnZaeWFCMHZ4MU80YkpBUXpsbF9Ja00ydXVwd2VfRldZVTR3Nk41VW8xOTFkWEhtRk8wNGFyNFJmTDlVVHh6MWJKLUROZjNVUWg3UExZSDBMcV9wakM4SXYzXw?oc=5",
    "published": "2026-11-27",
-   "trust": "A",
+   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -360,6 +427,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Iron ore price gains on expectations of winter restocking at Chinese mills - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm9VWmtIQVM3M0RHUEd4aXptVmNTV3ZQNjA2c2hnMTJ0UGNMMXpRa3pZR1I5R3VFa00yTVZHR3I1LUg3WTItSTZkRnFnS1pqUlQxQUFsNWV1ZEp1U1BTQVFmV0Vjb3VtMHlDMFdnWHA1WGJHQ1o4dy1sc3FTeVJ3cUVTczNGMFhpbC1DN3VBY3RFLWhKUmJhZzl6QlhycDkyWUxacQ?oc=5",
+   "published": "2026-11-26",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "US rates / Fed",
    "holdings": [
     "IVV",
@@ -372,19 +452,6 @@
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
    "published": "2026-11-25",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
-   "source": "CME Group",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
-   "published": "2026-11-25",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -412,31 +479,6 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "published": "2026-11-24",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "China\u2019s iron ore strategy tests Australia\u2019s mining giants - Australian Mining",
-   "source": "Australian Mining",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkRHbENEQnBWbGZXMXBiMXhGV2JCVnlYWlFyeDYwcTZOcEhIS0h0TXhFSnZta2hSN0lDTXNSc09lYWM5WW0xczJia3g3Q3BKcFlDMlpheVdTQm1Vem1IX3UyWmNyVW9kSTIzWTRzeTFNVW5TR0VDREVteDhzSTMtMzFxREJWeTIwX2RaWnQ3cGU3SHNhQndN?oc=5",
-   "published": "2026-11-23",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "How the new super tax is changing inheritance behaviour - The Australian",
-   "source": "The Australian",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMVc3QU1zTS0tQmFDUS01YWUxb1JBRUxWeE9WcFh6SnBVclBxNXlNX3VIOUFGM1BoME50ZkxEbmMxWmFrWnhWU1N2YWt2eFp6aWdzbWY3ZjFhaUtsSzNsVjA2bkdETzJBSXFFaG5yYklnWU9DalpMSW1acWdyQjJGSENoTV96cElQLU9aVkIyOVZSU3FXTzRDR01DNHB6ZW9VY1Y3YkpwMUdWVkZEV1FsS3RKREtybEthZTByQV9GQ2VUek11cE1ocFpsWVRNMUt5aU9RTUViVGdUSlVtQkc2ajg5TkNjY0JPY184U1paMTQyYkVxTC1UVEp1dnBFQ2py?oc=5",
-   "published": "2026-11-23",
-   "trust": "C",
    "flag": "context-only"
   }
  ]

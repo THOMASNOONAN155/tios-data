@@ -230,9 +230,9 @@
 "tip": "CIN"
 },
 "13|DAL|SEA": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "DAL",
+"tip": "DAL"
 },
 "13|DET|ATL": {
 "ou": "Over",

@@ -1,18 +1,110 @@
 {
- "generated": "2026-12-09T04:31Z",
+ "generated": "2026-12-10T08:42Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 37,
+ "count": 33,
  "items": [
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Why WCM Quality Global Growth Fund - Active ETF (ASX:WCMQ) combines semiconductor exposure with global industrial businesses? - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUTlFNWZXUjNhY2N5Z1BsUDJWdVdfWElSXzNOT1JidTdzYTRTYU9mTjdHYWRucDdRNFB3TDhKbFVOTXlNN21UTTZFMW5HMzl0OU96MFJWZ1N2TENQWDNZSkxfMVkwZTN6MjdQckRwN0ExelBqOFdJdzlLWXVURnZUQVFabW9UOVYxQlFTV3RwbnVMZlFYV2l1NWtINVd6TEQxUjRYajdSZ2Q3UG4xSno1WlVtQUJXX01MblVYNFA0T1JhTGdBSUE4M1lkNERyM2tEaHJJbHhHY3FtNUhpajdYZ1M5eFdrb2VhRmFoc0Q0c1p0b18xRjctVA?oc=5",
+   "published": "2026-12-10",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Australian researchers report bismuth semiconductor materials breakthrough - pv magazine Global",
+   "source": "pv magazine Global",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONGpZLXJ5RWhsTUw3a3djTjlVMEVBOG1qRW83Q1VNR1M3VUwyVjVsYzIyZ1dlU3dkTlNCVGJBaUJJTU8yVjlnV3l0QW9xNFNZWUtaWkxiRmRLS2c3a3MteWI4eUpJMWJabTlOd3FIVEluTW1Mb054UXlqel8wQk9nNm1SdXlON3owQUExeTlpNGU0LXkzMHJjenNRbnpFZkFoWEhxU3pXcGR4Y3Vm?oc=5",
+   "published": "2026-12-10",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x - TIKR.com",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVW1YMXlZcmozdV9GRzlKY0FZOHVvRnRnMkN3Mmd3TTBNV2N6eXJVTUxCMnZqYlpRSFdTUkdlVzNQSWRTU2lHR25BbWJsUm5jajJZZTRTd1FWUFRYR3pfbnZaU04ydFdxNEl1Mk1UUkh5SFU3V3dqeHFDRGN5eDNyVGdEbDVDa2pyLXRtUG1wemx1QjhUMUk3QW92ZlBEQTkwX2l0cE5IZGd5ZTZxY0lIaXN6eU95WGpMOWxGS3hraGlkdGlu?oc=5",
+   "published": "2026-12-10",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Underfill takes on a bigger role as semiconductor packaging shrinks - News-Medical",
+   "source": "News-Medical",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcDNzZ2YxQ25BeFZnVTdfbC1CSlBQTTIwQmFvbUp3ZWtrN1hFcnp5X1NZcUNrMVpLSnprZkZKNGYydUNMX2RBLW4wWFVpUXcyLVpnc1VOTnNFTmlXVXhwOWl6MVRPSGN2UlBCNEE0R21maVdDdUprZWRLaGxmREgzUTVXQXJuWGZsWUJiZFFtQjFWYTBaQ041RllBbTdpOU1lMzNSeE5hY3d0Y1VHUWt3ZFZiR3NEdw?oc=5",
+   "published": "2026-12-10",
+   "trust": "C",
+   "flag": "context-only"
+  },
   {
    "driver": "AU rates (RBA)",
    "holdings": [
     "VAS",
     "VHY"
    ],
-   "title": "Review of Payments System Regulation \u2013 Issues Prioritisation Paper",
+   "title": "Appointments to the Payments System Board",
    "source": "RBA",
-   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
-   "published": "2026-12-09",
+   "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+   "published": "2026-12-10",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Cross-border arrangement reporting: service availability and issues",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/cross-border-arrangement-reporting-service-availability-and-issues",
+   "published": "2026-12-10",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Country-by-country: service availability and issues",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/country-by-country-service-availability-and-issues",
+   "published": "2026-12-10",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Frank Elderson: Interview with Milano Finanza",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+   "published": "2026-12-10",
    "trust": "A",
    "flag": "context-only"
   },
@@ -21,10 +113,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "How to stop money anxiety from ruining your holidays",
+   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
-   "published": "2026-12-09",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-10",
    "trust": "B",
    "flag": "context-only"
   },
@@ -33,10 +125,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+   "title": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-   "published": "2026-12-09",
+   "url": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "published": "2026-12-10",
    "trust": "B",
    "flag": "context-only"
   },
@@ -45,10 +137,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "published": "2026-12-09",
+   "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "published": "2026-12-10",
    "trust": "B",
    "flag": "context-only"
   },
@@ -57,10 +149,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+   "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "published": "2026-12-09",
+   "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "published": "2026-12-10",
    "trust": "B",
    "flag": "context-only"
   },
@@ -69,11 +161,116 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+   "title": "Adobe\u2019s stock falls as weak outlook adds to the software sector\u2019s gloom",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "published": "2026-12-09",
+   "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
+   "published": "2026-12-10",
    "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Federal Reserve issues FOMC statement",
+   "source": "Fed monetary",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "source": "Fed monetary",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Semiconductor sell-off looks overdone as earnings estimates keep rising - InvestorDaily",
+   "source": "InvestorDaily",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY0hkcHhmVmtRdUlla1BKM19jYlo4YUh2T0lXVHdMNmlmMlpnV3dVZFZYc2JfSXNTajgwR1VwZHV6dEV6ZG05VzkteWUzX3dKMWR5VnQyQ0wzNHRDN3Z5MFVTSW4yYnVtelF1WGVOaHhmZlZ5aXpWTm1NeUdnLS1ITzlSZGlJYjFoX0Y3YVl1Y011MkkyWm4yaEl4T0tUazk3QVY1b0RzQkc?oc=5",
+   "published": "2026-12-09",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Accredited official statistics: UK regional trade in goods statistics, third quarter, July to September 2026",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/statistics/announcements/uk-regional-trade-in-goods-statistics-third-quarter-july-to-september-2026",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "HMRC email updates, videos and webinars for Self Assessment",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-self-assessment",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Business Income Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/business-income-manual",
+   "published": "2026-12-09",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+   "published": "2026-12-09",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -92,62 +289,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Korea\u2019s chip boom carries an oil-state warning - Korea JoongAng Daily",
-   "source": "Korea JoongAng Daily",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQlBHR0M3a1BGR3lHNkh3N0paTU1lQ3F3VENCTlVLTFVBT3NQVGNTVVlDalFWQk1YdUt2UG1MMUJYLXdOLWktM3pyWEk5dGw5RTN5X3dZRDhrT2Nhd3NLNnZrYTFlVzI4Y0tEX2x2bzB3WERqdTBjM0h2a0lXbzN4TmtZOUhzUHBsMUFVamhxMTAtSURrOUhkMFV3?oc=5",
-   "published": "2026-12-08",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Like a Modest Bargain on Cash Flow - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcXJ6NFliZ1dVbEdLXzY3NERBT1E4bnpjeGNvSWx5QnFkbmVVWjUzOEJpU2RXUHU4eWZ2bkRhQm8tZXphSmdrVzl6RjFSb3h6NTBsQVQtdWpCQnpxSWdhZ1A0TXNjbTBDQ1VBaVMzaExJazZFNXlQN1JOVzBnQ2FEdzdVdEV1R005Zkt4aHBlMVl1Q1hVcmhBeTFWOGRQSlBldmIzUXhvTDVLaUFrcWc?oc=5",
-   "published": "2026-12-08",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Philadelphia Semiconductor Index Falls Below 9,000 Mark; Taiwan Stocks Plunge More Than 600 Points at Open, TSMC Spot Shares Drop NT$20 - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hWlFsWktNYXFwNloxZ09zZkxqWjFMMGdoSW5OMHgyVVZLYnNvZjU4NEhTUEZVMEdNdFR2NWR3WEdqYVBHbXdOOGh1T3Z6UG5waXFpaTU1enJ3Ym1wSUU1dGZyWEl3TnRwZC1XbmY5dnIxT05pdFE?oc=5",
-   "published": "2026-12-08",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - The Motley Fool",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS2w3V3Vta184X0g4SlVkbGNLdUpCTlNrSjN5eDh3SnlKeS1CUERpdll5bzVNVTdjTUxnZ04wTDhZX3dvRXZGY0dBaHZvLTdvbW5ac0FhTzFPemplOHdmbFo2aUdmV2YweEl1ckY2NEluNjdiMDZKb2NaVlRQSXduYnRxc1dmMUJ6T3RxSzhSQUZpbG1kMUdQaWF0azZVS3dOcF9kNi1YNmdDRVhnWEVjSm5ScmtQaVNrNzlmWVdlSVlaTmZoUURrb05UbmhvT1JZS3c?oc=5",
-   "published": "2026-12-08",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -155,7 +296,7 @@
    ],
    "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
    "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
    "published": "2026-12-08",
    "trust": "A",
    "flag": "context-only"
@@ -174,66 +315,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "VAT Registration",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/vat-registration-manual",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "HMRC email updates, videos and webinars for money laundering supervision",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-for-money-laundering-supervision",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Alcohol Wholesaler Registration Scheme: register as an alcohol wholesaler or producer",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/alcohol-wholesaler-registration-scheme-awrs-apply-to-register",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Notice: Excise Notice 2002: Alcohol Wholesaler Registration Scheme",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/excise-notice-2002-alcohol-wholesaler-registration-scheme",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Statutory guidance: Reference Document for The Customs Tariff (Establishment) (EU Exit) Regulations 2020",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/reference-document-for-the-customs-tariff-establishment-eu-exit-regulations-2020",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "Europe",
    "holdings": [
     "HEUR"
@@ -243,20 +324,6 @@
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
    "published": "2026-12-08",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Would Japan Fight in a Taiwan Strait War? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-   "source": "The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZMTNWcXlQelZOeE9Odkk4cmlpcVQ4dkZhRkNBVmxvWjRabUcwcTlJeEgzU1pSVXpIRzkwSnhISVdVOGVTWXZTUGJQdXZyNEpIRTV3Mk9MQ3lMTThFMkNZWE9rUEhENFlEQmZ0M3pLb0pSMWRQT0d2ZzBJaF9yZw?oc=5",
-   "published": "2026-12-07",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -283,32 +350,6 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
    "published": "2026-12-07",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "US F-16 mistakenly downed by US aircraft near Strait of Hormuz - CCTV.com English",
-   "source": "CCTV.com English",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TWTdRRWxIdldibVNmRDdvc2g0STNwa3djSjVUZ1JUeFlDREQyb3k0dUZMc3d5RHZrNjlQZ1RwUXdwdVpsVVEwd05IWjR5T1QtRkl4cWRYWVdNZFlQSE5KUWNGTGFxd2hVVVhIM0ZNekQtTEloYUxUb1psZU4?oc=5",
-   "published": "2026-12-07",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Brent Burns scores goal for Avalanche - ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVlRGQnlhMEREQ2pkbWpESFVRLVhudVdNQWItUWdKSDFfbmFhdmZMN29zTUZoa1FmOWhwS2RnUnFhRVA3NWNoNzVCeGJfVXJpOU9fMFZnWWNXbjR4Sk0xdGtqXzJvdHVaRERCVmxMRXJMZjVRbXBuZzZ6UC1UaEVSOEhZdXQ?oc=5",
-   "published": "2026-12-06",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -375,56 +416,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Boris Vuj\u010di\u0107: Effective macroprudential policy in an uncertain world",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-   "published": "2026-12-02",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Philip R. Lane: Interview with Die Zeit",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-   "published": "2026-12-02",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Hawaii imports fuel to supplement its lone oil refinery",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-   "published": "2026-12-01",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "WATCH: U.S. Military Strikes Commercial Ship that 'Refused to Comply' with Naval Blockade Near Strait of Hormuz - Breitbart News",
-   "source": "Breitbart News",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM01kakZ5T1UzSkF2UTFRSW9BazdBSUxyb0pIcEt0UlYwWWc5VVFkOW5VdEVPWWpNRWU2SzE4VDNqMnNCQTRUQjZES1h3ZU92MFQ0QVJPWWUtektpYVdZNTJrM2YxXzRiQ0c2Nm1wZzFfRHJROWQ0bVo1ZjgtS09xRnVhMTh4NmFhQ0R6alVVWXE0S05qWEhJeHViMVRSQUNfUE1uU3VxQTEySmpCaU05d2FsQWtWODNDaE41M0RmcFhyeFA1d1RBLXhtcElfUndVZkxIR2k2T3pvZXlNSXhsc2dscHMxMnVITzNydmtn?oc=5",
-   "published": "2026-11-28",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "China + iron ore",
    "holdings": [
     "VAS",
@@ -434,46 +425,6 @@
    "source": "Business Insider Africa",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQXzZ0NkVwaG53d3NkZ0FhcGhtT3UwT1V4Z0JxdlZRR0lfekdTRmZrSHFwLXRmQ0FYMU5HTjZzRGpJWnZFM0hsN1psSWdaVmM0NkJ6QWQ4SjNqTU9oNkpXTTEwX3p6VVZza0E3d2tLNFhvWnNjUm9CaGFHRnZaeWFCMHZ4MU80YkpBUXpsbF9Ja00ydXVwd2VfRldZVTR3Nk41VW8xOTFkWEhtRk8wNGFyNFJmTDlVVHh6MWJKLUROZjNVUWg3UExZSDBMcV9wakM4SXYzXw?oc=5",
    "published": "2026-11-27",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron ore price gains on expectations of winter restocking at Chinese mills - Mining.com",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm9VWmtIQVM3M0RHUEd4aXptVmNTV3ZQNjA2c2hnMTJ0UGNMMXpRa3pZR1I5R3VFa00yTVZHR3I1LUg3WTItSTZkRnFnS1pqUlQxQUFsNWV1ZEp1U1BTQVFmV0Vjb3VtMHlDMFdnWHA1WGJHQ1o4dy1sc3FTeVJ3cUVTczNGMFhpbC1DN3VBY3RFLWhKUmJhZzl6QlhycDkyWUxacQ?oc=5",
-   "published": "2026-11-26",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
-   "source": "Fed speeches",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
-   "published": "2026-11-25",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Two in three Australians want negative gearing and capital gains tax changes reversed. Could this decide the next election? - Property Update",
-   "source": "Property Update",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNkZOZnV1dHhPTnhxWFhmTktnQUxsci1HVy16RDZPd0ZudlFnSTMzSUZBQWR4S29yZVRsa1dPeVVaeGhzZ1NKYWE4aFpYdXBSVk5sTVlmYVZWWG9Ba2dtVVNtSXJoQjQyNDZtSndvTjd6cUNjU3pXWU5nQWppYTVuUU1veXBiNE5EcVhTQXBkZUdQUXFCQi1mMzNuVElWb0Z6OVRnZDdMRFJXb0hwMm4zLXd4Wk5CNTdDNkhIOWVSeUk0RU5JNlpCX3VTcU1rZ3puNDVnb3QzN2NsaWdISFgtVkFHOVRvQkk?oc=5",
-   "published": "2026-11-25",
    "trust": "C",
    "flag": "context-only"
   }

@@ -330,9 +330,9 @@
 "tip": null
 },
 "14|MIN|NE": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "NE",
+"tip": "MIN"
 },
 "14|NO|CAR": {
 "ou": null,

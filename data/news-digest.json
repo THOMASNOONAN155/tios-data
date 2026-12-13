@@ -1,8 +1,37 @@
 {
- "generated": "2026-12-12T10:24Z",
+ "generated": "2026-12-13T08:21Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
  "count": 35,
  "items": [
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "South Korea's Household Debt Ratio Plunges to 80.4% \u2014 a Semiconductor-Boom 'Optical Illusion'? - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TWnFDaUhNdmdTbjBHV3RsZGlpVzNTTnFlRkZjRDRXRVJHSGNTZ3UzX1BJcjVZdEhabjE1QXY2QThON2t3Qk50WVFIc0h0X1E2eHd1NlZJcnp3NTRBbGY1cFRsUTdDNFZBZFFDQURnd0FoUVpieWc?oc=5",
+   "published": "2026-12-13",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US mega-cap / AI capex",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Microsoft wants to turn Sturtevant warehouse into small data center - Journal Times",
+   "source": "Journal Times",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFotd09sRkEwcm5XZ192Vk1PQk1oc2cyZlRwS2ZGSHdXWUdyVjhqZG14dXY0cm5HcTNPdjBBNU5vclZRaEZnQ2RPaDlWU1hLbUwzeGkxR3hveDl4cGhwYjQwLWNYYnpIazY5LWFxa3JqVXZvSWQ5UFZqaVl5LXFUekJuWUNBaUFQb2JDRHFNVHRXdDBqTUswMU9ZVEpPU0xOVi1ZWVlLOG1XUQ?oc=5",
+   "published": "2026-12-12",
+   "trust": "C",
+   "flag": "context-only"
+  },
   {
    "driver": "Semis / Taiwan",
    "holdings": [
@@ -24,9 +53,9 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Scientists Align Crystals to Unlock New Generation of Semiconductors - AZoM",
-   "source": "AZoM",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MUUxqcF9uSE5EclhNeS1QLXZJYjE3QlEzYWJ6Z3kwV1FSaHVNbVlid3hyQ0FqX1JEampCY3IyLVh0NUJUVWp4TTJfS1RRdmtJLXc0ZzdR?oc=5",
+   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
    "published": "2026-12-12",
    "trust": "C",
    "flag": "context-only"
@@ -38,23 +67,11 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Lattice Semiconductor (LSCC) Is Leaving the Market Behind - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa2JQcVd4UEhxTjQtb09LNXZPNUktOWtuRk9ITHhUZUQ0b2JLSkJTdHAyS25WYThZd2FQWjZINFBCY0FrVF9QektKN1FxQkRVS2ZZUzFpNkVUOFJrbkQzMHJBa3lRaHFDMGI4eWNjWkl0S2x5b2ctc0gwWktjeEdEWDlxNWs3SF8tLU4zcjNlQW5yN1pEdFlpUVExU0ZmZm80Y0hQRUdRTWJfdw?oc=5",
+   "title": "RMIT Researchers Find Simple Way To Align Crystals In Next-Generation Semiconductor Films - SMBtech",
+   "source": "SMBtech",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXk2NF9JdUxXbmZ5ZEZOZFZfcXFCeVk1eGJEWGtWUnhxYTY3emlRdDJOZUVwQTNxQTF1clRkemFpQm9BTGlQbFNRMy1GQ2N4Y3UwZWNidjJQdlVfblFFN2pQRnk3UGI1c0FjTThKZ3E4NVVtMmE2N2VnYzBEdHFsYmZOWkxzRG1RQmZXMXVBSHpiOXRMLUQ1VnNJdkxneGEzQ0Y4dFJjNGJMUDU2ZV9TN1lWVWk?oc=5",
    "published": "2026-12-12",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -74,9 +91,9 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
    "published": "2026-12-12",
    "trust": "B",
    "flag": "context-only"
@@ -86,9 +103,33 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
+   "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "published": "2026-12-12",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "published": "2026-12-12",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
    "published": "2026-12-12",
    "trust": "B",
    "flag": "context-only"
@@ -121,20 +162,6 @@
    "url": "https://www.bls.gov/bls/",
    "published": "2026-12-11",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "US tightens export controls on quantum computing, semiconductor technology - Anadolu Ajans\u0131",
-   "source": "Anadolu Ajans\u0131",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFhdXNRaGp6ZEZQNWRZVllBSWxEcjI4RUt0VDdfOXRaRk9XRVZBcG1MajRYZlFtVFRrbERPZktvei02ekVXLWdNWU5qREFYRWJ1YkdITWJmUVp2N3hMMTU5eU5JTjNpQ2V1YjI4MzVYYjRlQTlnNXkycXp2Z1JkZjh0ZnRaOWJvZlVOazRXdEpleTdoOXVvVmN2S1VGWEhoOVpOQnYwbV9OTTVJT3U2LVEtQXk?oc=5",
-   "published": "2026-12-11",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -195,18 +222,6 @@
    "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
    "published": "2026-12-11",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-   "published": "2026-12-11",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -276,19 +291,6 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron ore surplus set to widen in 2027 - ING Think",
-   "source": "ING Think",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa0xQdy05Y3RodmFaeUF6UXFqMWhjZlBzcEtyZFVrcGVHa05FMmhsYUg0X1BQUDZJODBLWk9YWmRPUEwwWU5rMXlFZ21oWHNtdDAwNjhBTmZJVjdXWjZ4RXN2Q1VJQnFKclgxTWczQ3pYWTFtWWNfRm1DZllZcVNBcXZVNU5hU2JnZDJwblBWVzFkWm5VOXJwR0Y4RFNGOHhQ?oc=5",
-   "published": "2026-12-09",
-   "trust": "C",
    "flag": "context-only"
   },
   {

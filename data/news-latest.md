@@ -1,4 +1,4 @@
-# News that moves the book — 2026-12-12
+# News that moves the book — 2026-12-13
 *CONTEXT ONLY — not a buy/sell/timing signal. Default: HOLD + keep contributing; any sale adviser-gated. Trust: A=official/primary · B=major wire · C=aggregator.*
 
 ## US rates / Fed  → IVV, VGS, NDQ, GGUS
@@ -7,15 +7,17 @@
 - [A] Federal Reserve issues FOMC statement *(Fed monetary, 2026-12-09)* — https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
 - [A] Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting *(Fed monetary, 2026-12-09)* — https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm
 
+## US mega-cap / AI capex  → IVV, VGS, NDQ, GGUS
+- [C] Microsoft wants to turn Sturtevant warehouse into small data center - Journal Times *(Journal Times, 2026-12-12)* — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFotd09sRkEwcm5XZ192Vk1PQk1oc2cyZlRwS2ZGSHdXWUdyVjhqZG14dXY0cm5HcTNPdjBBNU5vclZRaEZnQ2RPaDlWU1hLbUwzeGkxR3hveDl4cGhwYjQwLWNYYnpIazY5LWFxa3JqVXZvSWQ5UFZqaVl5LXFUekJuWUNBaUFQb2JDRHFNVHRXdDBqTUswMU9ZVEpPU0xOVi1ZWVlLOG1XUQ?oc=5
+
 ## Semis / Taiwan  → ASIA, EMKT, NDQ
+- [C] South Korea's Household Debt Ratio Plunges to 80.4% — a Semiconductor-Boom 'Optical Illusion'? - BigGo Finance *(BigGo Finance, 2026-12-13)* — https://news.google.com/rss/articles/CBMidkFVX3lxTE1TWnFDaUhNdmdTbjBHV3RsZGlpVzNTTnFlRkZjRDRXRVJHSGNTZ3UzX1BJcjVZdEhabjE1QXY2QThON2t3Qk50WVFIc0h0X1E2eHd1NlZJcnp3NTRBbGY1cFRsUTdDNFZBZFFDQURnd0FoUVpieWc?oc=5
 - [C] Adisyn (ASX:AI1) Takes Graphene Deposition to a Full Semiconductor Wafer - Kalkine *(Kalkine, 2026-12-12)* — https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDY5OU5XMW5aUzlJdzkzbDNpTnh2YWRXcDNOcU1lLWU3Q0ljVElPSnpiWFhzNGk0ZjlpNWp4ODlkNHMwYjBIbGdiMC02WmN5SnZvdkNyYmVMVnRQMEtnazZsVXU2S01pVEc0b00yaC03QUZ1clpJRDhLSnJqMktPb25fel9ZdmY3VmFNX1B1QW5YNjlwbU00MkFOcHBacDdmcEVDT0lvNUdVa1hD?oc=5
-- [C] Scientists Align Crystals to Unlock New Generation of Semiconductors - AZoM *(AZoM, 2026-12-12)* — https://news.google.com/rss/articles/CBMiVkFVX3lxTE5MUUxqcF9uSE5EclhNeS1QLXZJYjE3QlEzYWJ6Z3kwV1FSaHVNbVlid3hyQ0FqX1JEampCY3IyLVh0NUJUVWp4TTJfS1RRdmtJLXc0ZzdR?oc=5
-- [C] Lattice Semiconductor (LSCC) Is Leaving the Market Behind - Yahoo Finance *(Yahoo Finance, 2026-12-12)* — https://news.google.com/rss/articles/CBMiqgFBVV95cUxPa2JQcVd4UEhxTjQtb09LNXZPNUktOWtuRk9ITHhUZUQ0b2JLSkJTdHAyS25WYThZd2FQWjZINFBCY0FrVF9QektKN1FxQkRVS2ZZUzFpNkVUOFJrbkQzMHJBa3lRaHFDMGI4eWNjWkl0S2x5b2ctc0gwWktjeEdEWDlxNWs3SF8tLU4zcjNlQW5yN1pEdFlpUVExU0ZmZm80Y0hQRUdRTWJfdw?oc=5
-- [C] US tightens export controls on quantum computing, semiconductor technology - Anadolu Ajansı *(Anadolu Ajansı, 2026-12-11)* — https://news.google.com/rss/articles/CBMitAFBVV95cUxOQkFhdXNRaGp6ZEZQNWRZVllBSWxEcjI4RUt0VDdfOXRaRk9XRVZBcG1MajRYZlFtVFRrbERPZktvei02ekVXLWdNWU5qREFYRWJ1YkdITWJmUVp2N3hMMTU5eU5JTjNpQ2V1YjI4MzVYYjRlQTlnNXkycXp2Z1JkZjh0ZnRaOWJvZlVOazRXdEpleTdoOXVvVmN2S1VGWEhoOVpOQnYwbV9OTTVJT3U2LVEtQXk?oc=5
+- [C] NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool *(The Motley Fool, 2026-12-12)* — https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5
+- [C] RMIT Researchers Find Simple Way To Align Crystals In Next-Generation Semiconductor Films - SMBtech *(SMBtech, 2026-12-12)* — https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXk2NF9JdUxXbmZ5ZEZOZFZfcXFCeVk1eGJEWGtWUnhxYTY3emlRdDJOZUVwQTNxQTF1clRkemFpQm9BTGlQbFNRMy1GQ2N4Y3UwZWNidjJQdlVfblFFN2pQRnk3UGI1c0FjTThKZ3E4NVVtMmE2N2VnYzBEdHFsYmZOWkxzRG1RQmZXMXVBSHpiOXRMLUQ1VnNJdkxneGEzQ0Y4dFJjNGJMUDU2ZV9TN1lWVWk?oc=5
 - [C] Silicon-related semiconductor shows unusual quantum effects - Phys.org *(Phys.org, 2026-12-10)* — https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmJWbEhacmt3SjMzR2c5ak5oWmp3QXlYSEEzWFJmS0pHOFZlRGhwbTZBQ1hNbktvV1FPZnJJMUFrallzNjZMbk9EYmhBSFIzY2RvUmlYNTFYNXUyYWpuZzBtcjg5ZE1QZ29RQUZYNlVLQ01iclZtbW5iN294aWpLMFNzVVlRdm8?oc=5
 
 ## China + iron ore  → VAS, VHY
-- [C] Iron ore surplus set to widen in 2027 - ING Think *(ING Think, 2026-12-09)* — https://news.google.com/rss/articles/CBMioAFBVV95cUxQa0xQdy05Y3RodmFaeUF6UXFqMWhjZlBzcEtyZFVrcGVHa05FMmhsYUg0X1BQUDZJODBLWk9YWmRPUEwwWU5rMXlFZ21oWHNtdDAwNjhBTmZJVjdXWjZ4RXN2Q1VJQnFKclgxTWczQ3pYWTFtWWNfRm1DZllZcVNBcXZVNU5hU2JnZDJwblBWVzFkWm5VOXJwR0Y4RFNGOHhQ?oc=5
 - [C] Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group *(CME Group, 2026-12-07)* — https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5
 
 ## Energy / oil  → VHY, VAS
@@ -47,8 +49,8 @@
 - [A] Boris Vujčić: The AI opportunity for the euro area and the ECB *(ECB press, 2026-12-04)* — https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html
 
 ## Cross-market  → whole book
-- [B] My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you. *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories
 - [B] ‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole? *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories
-- [B] My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it. *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories
-- [B] Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories
-- [B] 19 stocks that were up at least 5% as the S&P 500 sank this week *(MarketWatch, 2026-12-11)* — https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories
+- [B] I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage? *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories
+- [B] I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan? *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories
+- [B] The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse. *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories
+- [B] Over 65? You have 2 years left to convert to a Roth with this tax break. *(MarketWatch, 2026-12-12)* — https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories

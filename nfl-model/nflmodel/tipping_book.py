@@ -216,6 +216,22 @@ def week_tab(wb, ctx, wk, model):
         ws.conditional_formatting.add(f'{c}{L["e0"]}:{c}{last}', FormulaRule(formula=[f'AND({c}{L["e0"]}<>"",{c}${rr}<>"",{c}{L["e0"]}={c}${rr})'], fill=fill('E3F2E8')))
         ws.conditional_formatting.add(f'{c}{L["e0"]}:{c}{last}', FormulaRule(formula=[f'AND({c}{L["e0"]}<>"",{c}${rr}<>"",{c}{L["e0"]}<>{c}${rr})'], fill=fill('FBE6E4')))
     ws.conditional_formatting.add(f'S{L["e0"]}:S{last}', DataBarRule(start_type='num', start_value=0, end_type='max', color=GOLD))
+    # season wins to date (this week included) and highlighting of the tippers ahead of, level with or within 2 behind Tom
+    cell(ws, eh, 21, 'Season wins', bold=True, color=WHITE, bg=SLATE, size=9)
+    for t, x in L['rows'].items():
+        cell(ws, x, 21, '=' + '+'.join(f"'Wk {k}'!S{x}" for k in range(1, wk + 1)), '0', bold=t == ctx['you'], size=9)
+    me = L['rows'][ctx['you']]
+    rng = f'B{L["e0"]}:B{last}'; e0 = L['e0']
+    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'AND(ROW()<>{me},$U{e0}>$U${me})'], fill=fill('F4B6AE'), stopIfTrue=True))
+    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'AND(ROW()<>{me},$U{e0}=$U${me})'], fill=fill('F9D58B'), stopIfTrue=True))
+    ws.conditional_formatting.add(rng, FormulaRule(formula=[f'AND(ROW()<>{me},$U{e0}>=$U${me}-2)'], fill=fill('FCF0C4'), stopIfTrue=True))
+    # where a rival (ahead, level or within 2) picked differently from Tom in a game not yet decided: blue
+    for j in range(len(g)):
+        c = COL(3 + j)
+        ws.conditional_formatting.add(f'{c}{e0}:{c}{last}', FormulaRule(
+            formula=[f'AND(ROW()<>{me},{c}${rr}="",{c}{e0}<>"",{c}${me}<>"",{c}{e0}<>{c}${me},$U{e0}>=$U${me}-2)'], fill=fill('CFE2F7'), font=Font(bold=True, color='1F4E79')))
+    cell(ws, last + 1, 2, 'Names: red = ahead of you · amber = level · pale yellow = up to 2 behind (season wins). '
+         'Blue picks = a rival who picked differently from you in a game still to be played.', size=8, color=GREY, italic=True, align=LEFT)
     # ---------------- odds as typed
     oh = L['o_hdr']
     section(ws, oh - 1, 1, 'Odds as typed in the inputs file (open and close). Every fair number above uses both.', 18)

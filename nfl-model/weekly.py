@@ -291,6 +291,9 @@ def main():
         if tctx is not None:
             chk(sha(TIP_INPUTS) == inputs_sha, 'inputs/tipping_inputs.xlsx unchanged by this run (backed up first)')
         workbook.build(xlsx, wctx)          # rebuilt so the About sheet lists the complete self-test
+        if tctx is not None and not a.no_recalc:   # ship the recalculated copy so values and colours show in any viewer (phone, preview)
+            rc = TCK.recalc(xlsx)
+            if rc and os.path.getsize(rc) > 20000: shutil.copyfile(rc, xlsx); shutil.rmtree(os.path.dirname(rc), ignore_errors=True)
         if tctx is not None:
             from nflmodel.pick_sync import snapshot
             snapshot(TIP_INPUTS, os.path.join(OUTPUT, '.picks_built.json'))   # what this build wrote, for the next pick sync

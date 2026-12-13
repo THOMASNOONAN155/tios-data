@@ -230,8 +230,10 @@ def week_tab(wb, ctx, wk, model):
         c = COL(3 + j)
         ws.conditional_formatting.add(f'{c}{e0}:{c}{last}', FormulaRule(
             formula=[f'AND(ROW()<>{me},{c}${rr}="",{c}{e0}<>"",{c}${me}<>"",{c}{e0}<>{c}${me},$U{e0}>=$U${me}-2)'], fill=fill('CFE2F7'), font=Font(bold=True, color='1F4E79')))
+        ws.conditional_formatting.add(f'{c}{e0}:{c}{last}', FormulaRule(
+            formula=[f'AND(ROW()<>{me},{c}${rr}="",{c}{e0}<>"",{c}{e0}={c}${me},$U{e0}>=$U${me}-2)'], fill=fill('E7E6E6'), font=Font(color='7F7F7F')))
     cell(ws, last + 1, 2, 'Names: red = ahead of you · amber = level · pale yellow = up to 2 behind (season wins). '
-         'Blue picks = a rival who picked differently from you in a game still to be played.', size=8, color=GREY, italic=True, align=LEFT)
+         'Games still to play, for those rivals: blue bold = they picked differently from you (where you gain or lose ground) · grey = same pick as you.', size=8, color=GREY, italic=True, align=LEFT)
     # ---------------- odds as typed
     oh = L['o_hdr']
     section(ws, oh - 1, 1, 'Odds as typed in the inputs file (open and close). Every fair number above uses both.', 18)

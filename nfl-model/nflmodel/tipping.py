@@ -102,7 +102,7 @@ def game_log(inp):
         # ---- your tip
         odds = r.aodds if r.tip == r.away else (r.hodds if r.tip == r.home else np.nan)
         d['tip_odds'] = odds
-        d['tip_res'] = None if (not r.tip or not r.played) else ('✓' if r.tip == r.winner else '✗')
+        d['tip_res'] = None if (not isinstance(r.tip, str) or not r.tip or not r.played) else ('✓' if r.tip == r.winner else '✗')
         d['tip_pl'] = (S['tip'] * (odds - 1) if d['tip_res'] == '✓' else -S['tip']) if (d['tip_res'] and odds and not np.isnan(odds) and odds != 0) else np.nan
         d['tip_lock'] = 1.0 * (S['lock'] if (r.tip and r.tip == lock(r.week, 'tip')) else 1)
         # ---- your spread bet

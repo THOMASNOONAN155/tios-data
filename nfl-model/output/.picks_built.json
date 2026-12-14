@@ -326,8 +326,8 @@
 },
 "14|LAR|SF": {
 "ou": "Under",
-"spread": null,
-"tip": null
+"spread": "SF",
+"tip": "SF"
 },
 "14|MIN|NE": {
 "ou": "Under",

@@ -285,47 +285,47 @@
 "tip": "WSH"
 },
 "14|ATL|CLE": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "ATL",
+"tip": "ATL"
 },
 "14|BUF|GB": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "BUF",
+"tip": "BUF"
 },
 "14|CHI|MIA": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "CHI",
+"tip": "CHI"
 },
 "14|DEN|NYJ": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "NYJ",
+"tip": "DEN"
 },
 "14|HOU|WSH": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "WSH",
+"tip": "HOU"
 },
 "14|IND|PHI": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "IND",
+"tip": "IND"
 },
 "14|KC|CIN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "KC",
+"tip": "KC"
 },
 "14|LAC|LV": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "LV",
+"tip": "LV"
 },
 "14|LAR|SF": {
-"ou": null,
+"ou": "Under",
 "spread": null,
 "tip": null
 },
@@ -335,14 +335,14 @@
 "tip": "MIN"
 },
 "14|NO|CAR": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "NO",
+"tip": "CAR"
 },
 "14|NYG|SEA": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "SEA",
+"tip": "SEA"
 },
 "14|PIT|JAX": {
 "ou": null,
@@ -350,14 +350,14 @@
 "tip": null
 },
 "14|TB|BAL": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "TB",
+"tip": "TB"
 },
 "14|TEN|DET": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "DET",
+"tip": "DET"
 },
 "15|ATL|WSH": {
 "ou": null,
@@ -1387,7 +1387,7 @@
 "lock|14": {
 "ou": null,
 "spread": null,
-"tip": null
+"tip": "DEN"
 },
 "lock|15": {
 "ou": null,

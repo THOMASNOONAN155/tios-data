@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-13T08:21Z",
+ "generated": "2026-12-14T08:52Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 35,
+ "count": 34,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,11 +10,176 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "South Korea's Household Debt Ratio Plunges to 80.4% \u2014 a Semiconductor-Boom 'Optical Illusion'? - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TWnFDaUhNdmdTbjBHV3RsZGlpVzNTTnFlRkZjRDRXRVJHSGNTZ3UzX1BJcjVZdEhabjE1QXY2QThON2t3Qk50WVFIc0h0X1E2eHd1NlZJcnp3NTRBbGY1cFRsUTdDNFZBZFFDQURnd0FoUVpieWc?oc=5",
+   "title": "Alpha HPA (ASX:A4N) Climbs 8% as Semiconductor and AI Demand Shapes High-Purity Alumina Expansion - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkE5Vm1pNUl3SlZBOHpnaW1seDhlNVV3MU1hYnZGdHVRdUJKLVVRZ2JvZm5ZdW54U0pQMG4za1J2ZkpUYkY0RTRXcWdVT1dvLTJWVjlERnp2UG9qWTd3T1R6NG1DVnFmVVRmLU91YW9DczdkQjh2d2dseG9Mdy1KTmlqbEhXa2Mxb1hsb2pqbHkzS1ZjQWp0cExsNDVQdk1EUlQtcFB0Tm1reFBaa1JOWDhyckhscWlkcWlyclBqcnI4MWl4Sl92ZFJ0d2dpbHpGblh2cUlKdGZGV3d5a3c?oc=5",
+   "published": "2026-12-14",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "[Focus] Beyond Memory: Samsung Eyes a Broader AI Semiconductor Ecosystem - Businesskorea",
+   "source": "Businesskorea",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LTU1TN2UtcTlLRjRKQmlldlpZUW10RExFT0JiZ3lxdGI0WGZOLVV3MnVlckgyTHFSZXd3ek9JNWtCbUFmSXN4ZUlSdE5tZGFuYldUcHdEd2JVZml6bkVEOUdyWWFwaE9jOXJXeHIwTXpkRXBU?oc=5",
+   "published": "2026-12-14",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "TSMC: How Did It Become a World-Leading Money-Printing Semiconductor Machine? - eu.36kr.com",
+   "source": "eu.36kr.com",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MWXN1NVU0TGtWYTNFVGpjYmVkRzlXQThPcUM4YzlDSUdVVXF3NUFEbG1GUWpaRWhCWEM2RDdxcDNvYVQxNm00UXR1RTkzQ3JwX1dV?oc=5",
+   "published": "2026-12-14",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Check if a business is registered for money laundering supervision",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+   "published": "2026-12-14",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Tell HMRC about insolvency for Vaping Products Duty",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/tell-hmrc-about-insolvency-for-vaping-products-duty",
+   "published": "2026-12-14",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "International Manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
+   "published": "2026-12-14",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "TSMC market share rises to 74% - Taipei Times",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5",
    "published": "2026-12-13",
    "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal - 24/7 Wall St.",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0dJLUtzc3FlYjFscC1fX0Yta2VzOWJfUzI3LW9xRDZZanJhblkwaEFMamVjbkwtN1hUdDV1cWNGNGlDbjFFTUtGTmU3SjlkLTVPRE0wWTVHeHhNRVU2UjdJRlhEcjZwNDI2WWZ4cVpJb29NMl9iVXR4M0ljSjdERXZmTzFpckg5MWtxa1loRWlmTERRTG1WWDhmYlExMGpma2d0MDNmMUZCVFVXaG1ZY1ZyQnVVQWFCU3NxM2lpVQ?oc=5",
+   "published": "2026-12-13",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Colorado State hires Montana State's Vigen as football coach - ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUNONHNCbURBODJjcnE0WEV0X2ZqRGdYaklidGhGcFdpVVpSTThuUUpWUS1RVHh4eDV5OHZIcTd4bnkyekItYThKTjFzbTkxbU9NV1FvckwyLXVsaVhZUWdKdlV4a2d2UERLTU1FVjc5RE5NRXNBcEUxckI4OEwyOHJzU0JYN1dzS1Z3b2dFdGplZ1A2cGE0SHlYaUpnbHpjYkdTcU1KSjdhYUhzSlE?oc=5",
+   "published": "2026-12-13",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "published": "2026-12-13",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+   "published": "2026-12-13",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+   "published": "2026-12-13",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "published": "2026-12-13",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+   "published": "2026-12-13",
+   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -30,108 +195,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFotd09sRkEwcm5XZ192Vk1PQk1oc2cyZlRwS2ZGSHdXWUdyVjhqZG14dXY0cm5HcTNPdjBBNU5vclZRaEZnQ2RPaDlWU1hLbUwzeGkxR3hveDl4cGhwYjQwLWNYYnpIazY5LWFxa3JqVXZvSWQ5UFZqaVl5LXFUekJuWUNBaUFQb2JDRHFNVHRXdDBqTUswMU9ZVEpPU0xOVi1ZWVlLOG1XUQ?oc=5",
    "published": "2026-12-12",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Adisyn (ASX:AI1) Takes Graphene Deposition to a Full Semiconductor Wafer - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZDY5OU5XMW5aUzlJdzkzbDNpTnh2YWRXcDNOcU1lLWU3Q0ljVElPSnpiWFhzNGk0ZjlpNWp4ODlkNHMwYjBIbGdiMC02WmN5SnZvdkNyYmVMVnRQMEtnazZsVXU2S01pVEc0b00yaC03QUZ1clpJRDhLSnJqMktPb25fel9ZdmY3VmFNX1B1QW5YNjlwbU00MkFOcHBacDdmcEVDT0lvNUdVa1hD?oc=5",
-   "published": "2026-12-12",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Motley Fool",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZF90VVNjYzRWeFc2VDFjckRSVkV3SzFBRDNuS0dOMGhFZjluSTZwdFZaYUQwQWNWOG9XTUdkT1dOWFZQdjFBTklxLXJaRGhsVEZmWlJYUmFmNm1NWlBPVUduOS1lejhOdmUwTkpsd1pnaE45Wm1jRHFualhnSXF2LTZoTGJJbHJaWUdHb3o0VUU3MlJLcHhvbzc5aVBkbkg1ODdXSWVGUGk3V3VfS1lOcVZldTdtRFhaX2I5Ui1zd1JZQUhHVnFieUhkaEc3TXZ1TE9CSzlfS2xlNGdhM3pJS0h2b3NvVXlEMm5VRFNpcw?oc=5",
-   "published": "2026-12-12",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "RMIT Researchers Find Simple Way To Align Crystals In Next-Generation Semiconductor Films - SMBtech",
-   "source": "SMBtech",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeXk2NF9JdUxXbmZ5ZEZOZFZfcXFCeVk1eGJEWGtWUnhxYTY3emlRdDJOZUVwQTNxQTF1clRkemFpQm9BTGlQbFNRMy1GQ2N4Y3UwZWNidjJQdlVfblFFN2pQRnk3UGI1c0FjTThKZ3E4NVVtMmE2N2VnYzBEdHFsYmZOWkxzRG1RQmZXMXVBSHpiOXRMLUQ1VnNJdkxneGEzQ0Y4dFJjNGJMUDU2ZV9TN1lWVWk?oc=5",
-   "published": "2026-12-12",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-   "published": "2026-12-12",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -186,56 +249,6 @@
    "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
    "published": "2026-12-11",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Report a problem using the Customs Declaration Service",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/report-a-problem-using-the-customs-declaration-service",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: PAYE draft forms: specifications for substitute forms P60",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/paye-draft-forms-specifications-for-substitute-forms-p60",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "International Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Silicon-related semiconductor shows unusual quantum effects - Phys.org",
-   "source": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSmJWbEhacmt3SjMzR2c5ak5oWmp3QXlYSEEzWFJmS0pHOFZlRGhwbTZBQ1hNbktvV1FPZnJJMUFrallzNjZMbk9EYmhBSFIzY2RvUmlYNTFYNXUyYWpuZzBtcjg5ZE1QZ29RQUZYNlVLQ01iclZtbW5iN294aWpLMFNzVVlRdm8?oc=5",
-   "published": "2026-12-10",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -383,19 +396,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Brent Venables on No. 14 OU in Citrus Bowl: 'We're built for battle' - ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkVFFHVUE2b3NDcXcwTnJvV3Rmc1BwOHpoUjhKUEJPMUZJd3pZUC02Q1JIUnh6RGJfcjM1c09jSDNmNGZiaW11SlgyeGxXRHQtNXpOUkhXTG1aZmx4SzU4NHF5YU5NNVlSOGc?oc=5",
-   "published": "2026-12-07",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Europe",
    "holdings": [
     "HEUR"
@@ -443,18 +443,6 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
    "published": "2026-12-02",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Are Cars Exempt From Capital Gains Tax in Australia? - https://www.carseekers.com.au/",
-   "source": "https://www.carseekers.com.au/",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QamlEdlRDS0lUYURrWXBva2JtanFxRFBjUXVGV29jM1EtVDlTc0R3ZS05ZjFTUVo4aFZhZTlJUlRuVnRsd3ZiRHJQMTJ6Si11SU1QQk16SjlMLW1sVUhHamNBS3VRblpNOEtiNDRvVmdQakdqQ3hLSlZ6WHVXUEk?oc=5",
-   "published": "2026-11-29",
-   "trust": "C",
    "flag": "context-only"
   }
  ]

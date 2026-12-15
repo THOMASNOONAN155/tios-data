@@ -345,9 +345,9 @@
 "tip": "SEA"
 },
 "14|PIT|JAX": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "PIT",
+"tip": "JAX"
 },
 "14|TB|BAL": {
 "ou": "Under",

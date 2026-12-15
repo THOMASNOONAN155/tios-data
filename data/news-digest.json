@@ -1,19 +1,49 @@
 {
- "generated": "2026-12-14T08:52Z",
+ "generated": "2026-12-15T14:53Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 34,
+ "count": 36,
  "items": [
   {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Bowman, Introductory Remarks",
+   "source": "Fed speeches",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+   "published": "2026-12-15",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Major Economic Indicators Latest Numbers",
+   "source": "BLS",
+   "url": "https://www.bls.gov/bls/",
+   "published": "2026-12-15",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
    "driver": "Semis / Taiwan",
    "holdings": [
     "ASIA",
     "EMKT",
     "NDQ"
    ],
-   "title": "Alpha HPA (ASX:A4N) Climbs 8% as Semiconductor and AI Demand Shapes High-Purity Alumina Expansion - Kalkine",
+   "title": "Are Chip Stocks Driving the Philadelphia Semiconductor Index Lower After Monday's 3.07% Drop to 8,886.08? - Kalkine",
    "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNkE5Vm1pNUl3SlZBOHpnaW1seDhlNVV3MU1hYnZGdHVRdUJKLVVRZ2JvZm5ZdW54U0pQMG4za1J2ZkpUYkY0RTRXcWdVT1dvLTJWVjlERnp2UG9qWTd3T1R6NG1DVnFmVVRmLU91YW9DczdkQjh2d2dseG9Mdy1KTmlqbEhXa2Mxb1hsb2pqbHkzS1ZjQWp0cExsNDVQdk1EUlQtcFB0Tm1reFBaa1JOWDhyckhscWlkcWlyclBqcnI4MWl4Sl92ZFJ0d2dpbHpGblh2cUlKdGZGV3d5a3c?oc=5",
-   "published": "2026-12-14",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzNqdXlCLWNaRWZEdk5BazE2bzRRcmxkQ29uOE5PZTRIY1NKYkJiblJ1ejZrNGU2WFZYWjg4N1VKa2NyNTM5bkZVbmZncHV1cWd0SklFNVFTR2gxWnRINzNvQ1JzTGkzLXF2U0JCWVoyODRyUkN4V3EybHFiZW9RcHp5amRTY252TENiaVhtTmtNaEZRS0VucTdQSVhMTjVVWFEtOGp1SGxYcmpQTXFtZzNhd2lCMm1OYkJaTHRzQk9wZjZNOUlOaGxhNnJrUkFUN05GYw?oc=5",
+   "published": "2026-12-15",
    "trust": "C",
    "flag": "context-only"
   },
@@ -24,10 +54,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "[Focus] Beyond Memory: Samsung Eyes a Broader AI Semiconductor Ecosystem - Businesskorea",
-   "source": "Businesskorea",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5LTU1TN2UtcTlLRjRKQmlldlpZUW10RExFT0JiZ3lxdGI0WGZOLVV3MnVlckgyTHFSZXd3ek9JNWtCbUFmSXN4ZUlSdE5tZGFuYldUcHdEd2JVZml6bkVEOUdyWWFwaE9jOXJXeHIwTXpkRXBU?oc=5",
-   "published": "2026-12-14",
+   "title": "Nordson earnings in focus as AI semiconductor surge faces 2027 test - Investing.com Australia",
+   "source": "Investing.com Australia",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmFWWGZmT0pQR0dEZHJKSnFlZFdFUXRZV0dsa2l5dV84WGxWSlljTEJZQktqamd0LW5PZWFlMzlaWDRPOEpqUWtXUGVnanhVRE56OVRkUThmQzI3c29xeXRQOEM5Uk40cWRPaEFDM1h4dVJoaEJTUzFCbTIwa1JVbFp2MnZ3OHk3X0NUNl9ydkE2ZmZsUTM2aEowSTQzRVExaXNlUjBxLUtBd3hZYjh6VWhMQmVRRFRlTkFSMXVGTk4zX21LS3I0?oc=5",
+   "published": "2026-12-15",
    "trust": "C",
    "flag": "context-only"
   },
@@ -38,10 +68,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "TSMC: How Did It Become a World-Leading Money-Printing Semiconductor Machine? - eu.36kr.com",
-   "source": "eu.36kr.com",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MWXN1NVU0TGtWYTNFVGpjYmVkRzlXQThPcUM4YzlDSUdVVXF3NUFEbG1GUWpaRWhCWEM2RDdxcDNvYVQxNm00UXR1RTkzQ3JwX1dV?oc=5",
-   "published": "2026-12-14",
+   "title": "KEPCO Chief Says Agreement Reached on Jangnok Wetland Route for Honam Semiconductor Cluster - THE ELEC, Korea Electronics Industry Media",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rcmpBSUtNRERyZ1BuRnJjNWpaY0FUS21jQVNDSkcxNjAtZlFRajFSZFpsNFY1bmVvcktYRkI0c01KVTk0THJSWEMtZEEtTkhHeXplTFI2NjFwNGQ2MjRsYndnWVJCYUU?oc=5",
+   "published": "2026-12-15",
    "trust": "C",
    "flag": "context-only"
   },
@@ -50,10 +80,10 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Check if a business is registered for money laundering supervision",
+   "title": "Guidance: Self Assessment commercial software suppliers",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
-   "published": "2026-12-14",
+   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
+   "published": "2026-12-15",
    "trust": "A",
    "flag": "context-only"
   },
@@ -62,10 +92,10 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Tell HMRC about insolvency for Vaping Products Duty",
+   "title": "Notice: Vaping Products Duty and Vaping Duty Stamps: Force of Law Notice",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/tell-hmrc-about-insolvency-for-vaping-products-duty",
-   "published": "2026-12-14",
+   "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+   "published": "2026-12-15",
    "trust": "A",
    "flag": "context-only"
   },
@@ -74,11 +104,95 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "International Manual",
+   "title": "Guidance: Making Tax Digital for Income Tax: service availability and issues",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-   "published": "2026-12-14",
+   "url": "https://www.gov.uk/government/publications/use-software-to-send-income-tax-updates-service-availability-and-issues",
+   "published": "2026-12-15",
    "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Filing online for Corporation Tax at the end of a company's life",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/corporation-tax-mandatory-online-filing-and-the-end-of-a-companys-life",
+   "published": "2026-12-15",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Requesting HMRC data: guidance for public bodies",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/requesting-hmrc-data-guidance-for-public-bodies",
+   "published": "2026-12-15",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "published": "2026-12-15",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+   "published": "2026-12-15",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+   "published": "2026-12-15",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-15",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-15",
+   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -88,10 +202,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "TSMC market share rises to 74% - Taipei Times",
-   "source": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5",
-   "published": "2026-12-13",
+   "title": "RMIT aligns crystals for new semiconductors - Manufacturers' Monthly",
+   "source": "Manufacturers' Monthly",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FaWJZUkVBd0FoZ0xTM3VhYzR0T0l6clRhUUwtUldrSTZQOXFNTXZHZkl2T2FnNEdNNHBtaTdkNmhYdnRjbks5N0RnRm1vM0lYaHU1TS1OaEstQ0draGdPWXZaLTVoVDEzQlNkeXo3Zjk5ZExXcDNLVmJaOFBEb1U?oc=5",
+   "published": "2026-12-14",
    "trust": "C",
    "flag": "context-only"
   },
@@ -102,11 +216,35 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal - 24/7 Wall St.",
-   "source": "24/7 Wall St.",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0dJLUtzc3FlYjFscC1fX0Yta2VzOWJfUzI3LW9xRDZZanJhblkwaEFMamVjbkwtN1hUdDV1cWNGNGlDbjFFTUtGTmU3SjlkLTVPRE0wWTVHeHhNRVU2UjdJRlhEcjZwNDI2WWZ4cVpJb29NMl9iVXR4M0ljSjdERXZmTzFpckg5MWtxa1loRWlmTERRTG1WWDhmYlExMGpma2d0MDNmMUZCVFVXaG1ZY1ZyQnVVQWFCU3NxM2lpVQ?oc=5",
-   "published": "2026-12-13",
+   "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
+   "published": "2026-12-14",
    "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "ECB selects design for new euro banknotes",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+   "published": "2026-12-14",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+   "published": "2026-12-14",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -120,66 +258,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUNONHNCbURBODJjcnE0WEV0X2ZqRGdYaklidGhGcFdpVVpSTThuUUpWUS1RVHh4eDV5OHZIcTd4bnkyekItYThKTjFzbTkxbU9NV1FvckwyLXVsaVhZUWdKdlV4a2d2UERLTU1FVjc5RE5NRXNBcEUxckI4OEwyOHJzU0JYN1dzS1Z3b2dFdGplZ1A2cGE0SHlYaUpnbHpjYkdTcU1KSjdhYUhzSlE?oc=5",
    "published": "2026-12-13",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "published": "2026-12-13",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "published": "2026-12-13",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that a good plan?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-   "published": "2026-12-13",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "published": "2026-12-13",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-   "published": "2026-12-13",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -208,45 +286,6 @@
    "title": "Cook, Continuous Improvement in Financial Stability Analysis",
    "source": "Fed speeches",
    "url": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Major Economic Indicators Latest Numbers",
-   "source": "BLS",
-   "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Import Control System 2: service availability and issues",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/import-control-system-2-service-availability-and-issues",
-   "published": "2026-12-11",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Economic Crime Supervision Handbook",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
    "published": "2026-12-11",
    "trust": "A",
    "flag": "context-only"
@@ -370,19 +409,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
-   "source": "CME Group",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
-   "published": "2026-12-07",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -396,27 +422,29 @@
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
+   "driver": "China + iron ore",
    "holdings": [
-    "HEUR"
+    "VAS",
+    "VHY"
    ],
-   "title": "Philip R. Lane: The next decade of the EU\u2019s economic governance framework: the role of independent fiscal institutions (IFIs)",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-   "published": "2026-12-04",
-   "trust": "A",
+   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
+   "source": "CME Group",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
+   "published": "2026-12-06",
+   "trust": "C",
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
+   "driver": "China + iron ore",
    "holdings": [
-    "HEUR"
+    "VAS",
+    "VHY"
    ],
-   "title": "Boris Vuj\u010di\u0107: The AI opportunity for the euro area and the ECB",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-   "published": "2026-12-04",
-   "trust": "A",
+   "title": "Fortescue\u2019s Super Special Fines iron ore stocks at China ports near eight-year high - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFlMdHJhTHZqN01Ca0d2MHpoWGZhSlg1dHVkNWIwZHdfNzJ5M1RyNU93eDdRaXRvM3k3SHppVVE3cVEtbkZHbmJteExYeUNmWmhUbWNLaVJzRThRRlF4aDBOUGxmZXJxTmVMd0lBTXk2SlVrZzVqLVVjdG9TeWxhSkxESUllWFR1alVkX2wwNnlrVzJkeVd3eEpVZWVra2FuWjZNQ3htXzhZLWJSYThZ?oc=5",
+   "published": "2026-12-03",
+   "trust": "C",
    "flag": "context-only"
   },
   {

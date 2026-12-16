@@ -1,8 +1,96 @@
 {
- "generated": "2026-12-15T14:53Z",
+ "generated": "2026-12-16T09:05Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 36,
+ "count": 35,
  "items": [
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Australia joins India and Canada in new AI and semiconductor partnership - The Indian Sun",
+   "source": "The Indian Sun",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlRHX291Uk9aVXRLZllnY1BlUHlSUFVPU1o1ZXpYTG1DWjkxOEdKbW9FMWxDdmJMOGJhaXJTYlg0cHprMTFtR3VYWmh6LVhHNFRHUkpZSUJaaGx4OERRM2VUUE5qNGJDS1daUFpZdlItLVlfcGNRbHVJR2prR2g0UFJpdS1mS3NObDlabVBUSFBab1VkR0pHRTNmN0dWOHhnRzFVcmlSTUtPMV9kLW1TUE1uaGhlaDg?oc=5",
+   "published": "2026-12-16",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Japan's Semiconductor Talent Shortage: 40,000 Workers Needed Over 10 Years; Mitsui Fudosan and Tohoku University to Open Tokyo Development Hub in Summer 2027 - BigGo Finance",
+   "source": "BigGo Finance",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSDJkc0lPamZIVXVEd0VTcEZwaFN4aXRUSk1wSkEwRlBBNE0weTNYWFNTS2wxN2pVMG1ubW9ocFQ4emlJcEQtNFRZMXh3V3NIcDhna3hkbS1zY19NTEFjRTRMYnk2RW1tZ19Ld2hPcS15bEpLc0E?oc=5",
+   "published": "2026-12-16",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "published": "2026-12-16",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "published": "2026-12-16",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "published": "2026-12-16",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "published": "2026-12-16",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "published": "2026-12-16",
+   "trust": "B",
+   "flag": "context-only"
+  },
   {
    "driver": "US rates / Fed",
    "holdings": [
@@ -40,6 +128,20 @@
     "EMKT",
     "NDQ"
    ],
+   "title": "Why Taiwan\u2019s local elections matter beyond the Taiwan Strait - The Strategist | ASPI's analysis and commentary site",
+   "source": "The Strategist | ASPI's analysis and commentary site",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVE5pdHlZaGNXYVlydXRNUWw4U2VjaG5mTEpvTVJQRWRRaC1lX0twZG1EWjNmY2d2WEI4bEtPR0JDbXdwdEZPZEZwUEg1aS1pVEhaWll1N013U3dscWpTbEZlRHJJc2Zybk9LeFpXblM4TWhWS1pGYW80S1I3WnFUaFUyUXBJTE9OeXpVUnZtTklBY1pma0oxSlVn?oc=5",
+   "published": "2026-12-15",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
    "title": "Are Chip Stocks Driving the Philadelphia Semiconductor Index Lower After Monday's 3.07% Drop to 8,886.08? - Kalkine",
    "source": "Kalkine",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzNqdXlCLWNaRWZEdk5BazE2bzRRcmxkQ29uOE5PZTRIY1NKYkJiblJ1ejZrNGU2WFZYWjg4N1VKa2NyNTM5bkZVbmZncHV1cWd0SklFNVFTR2gxWnRINzNvQ1JzTGkzLXF2U0JCWVoyODRyUkN4V3EybHFiZW9RcHp5amRTY252TENiaVhtTmtNaEZRS0VucTdQSVhMTjVVWFEtOGp1SGxYcmpQTXFtZzNhd2lCMm1OYkJaTHRzQk9wZjZNOUlOaGxhNnJrUkFUN05GYw?oc=5",
@@ -54,23 +156,9 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Nordson earnings in focus as AI semiconductor surge faces 2027 test - Investing.com Australia",
-   "source": "Investing.com Australia",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUmFWWGZmT0pQR0dEZHJKSnFlZFdFUXRZV0dsa2l5dV84WGxWSlljTEJZQktqamd0LW5PZWFlMzlaWDRPOEpqUWtXUGVnanhVRE56OVRkUThmQzI3c29xeXRQOEM5Uk40cWRPaEFDM1h4dVJoaEJTUzFCbTIwa1JVbFp2MnZ3OHk3X0NUNl9ydkE2ZmZsUTM2aEowSTQzRVExaXNlUjBxLUtBd3hZYjh6VWhMQmVRRFRlTkFSMXVGTk4zX21LS3I0?oc=5",
-   "published": "2026-12-15",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "KEPCO Chief Says Agreement Reached on Jangnok Wetland Route for Honam Semiconductor Cluster - THE ELEC, Korea Electronics Industry Media",
-   "source": "THE ELEC, Korea Electronics Industry Media",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rcmpBSUtNRERyZ1BuRnJjNWpaY0FUS21jQVNDSkcxNjAtZlFRajFSZFpsNFY1bmVvcktYRkI0c01KVTk0THJSWEMtZEEtTkhHeXplTFI2NjFwNGQ2MjRsYndnWVJCYUU?oc=5",
+   "title": "Three Big Rating Agencies Assess Semiconductor Growth - All About Circuits",
+   "source": "All About Circuits",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlptVnM5SkVuUmpmQ19XWnpqUnBaT1JhNWpZLUJaTmROb1ozc1lDdW5kM2EtNi1FODEwZ1dIMWNMX2dyWGlfZ3BYcUsxS2VxaDNia1FJcXNpTUdkRnk3S05Sa1ZLeTVJeUZ2dHBjaGl3R2NVc1ZOd21zTTBscVFNQ0kyWE5WRE1RWmFKcnlxV29UQW4yRFdR?oc=5",
    "published": "2026-12-15",
    "trust": "C",
    "flag": "context-only"
@@ -80,21 +168,9 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: Self Assessment commercial software suppliers",
+   "title": "Policy paper: Revenue and Customs Brief 17 (2026): VAT reverse charge on services received from abroad",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/self-assessment-commercial-software-suppliers",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Notice: Vaping Products Duty and Vaping Duty Stamps: Force of Law Notice",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/vaping-products-duty-and-vaping-duty-stamps-force-of-law-notice",
+   "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
    "published": "2026-12-15",
    "trust": "A",
    "flag": "context-only"
@@ -116,9 +192,9 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: Filing online for Corporation Tax at the end of a company's life",
+   "title": "Transparency data: HMRC: senior officials\u2019 business expenses, hospitality and meetings, July to September 2026",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/corporation-tax-mandatory-online-filing-and-the-end-of-a-companys-life",
+   "url": "https://www.gov.uk/government/publications/hmrc-senior-officials-business-expenses-hospitality-and-meetings-july-to-september-2026",
    "published": "2026-12-15",
    "trust": "A",
    "flag": "context-only"
@@ -128,99 +204,23 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: Requesting HMRC data: guidance for public bodies",
+   "title": "Corporate report: HMRC and Valuation Office Agency: gender pay gap report and data 2026",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/requesting-hmrc-data-guidance-for-public-bodies",
+   "url": "https://www.gov.uk/government/publications/hmrc-and-valuation-office-agency-gender-pay-gap-report-and-data-2026",
    "published": "2026-12-15",
    "trust": "A",
    "flag": "context-only"
   },
   {
-   "driver": "Cross-market",
+   "driver": "UK tax / reg",
    "holdings": [
-    "whole book"
+    "ALL (disposal gate)"
    ],
-   "title": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "title": "Land compensation manual",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/land-compensation-manual",
    "published": "2026-12-15",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-   "published": "2026-12-15",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-   "published": "2026-12-15",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "published": "2026-12-15",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "published": "2026-12-15",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "RMIT aligns crystals for new semiconductors - Manufacturers' Monthly",
-   "source": "Manufacturers' Monthly",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5FaWJZUkVBd0FoZ0xTM3VhYzR0T0l6clRhUUwtUldrSTZQOXFNTXZHZkl2T2FnNEdNNHBtaTdkNmhYdnRjbks5N0RnRm1vM0lYaHU1TS1OaEstQ0draGdPWXZaLTVoVDEzQlNkeXo3Zjk5ZExXcDNLVmJaOFBEb1U?oc=5",
-   "published": "2026-12-14",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "SK Hynix to build semiconductor facility in Japan, Nikkei reports - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPM0JNaFdCaGxnMXRpbzBRbTd6Q1Fpc2ZXanNBNmZ2UTF0bTViYUllckRYWlpCSEZPSWx6WmxQaFRLNzE1NUpGVGwzbk55TER4dG0zdUloc2N6UzBNd2o2aG5fS2VLbVoyWFFfVURNY0NINFdKS3UyQnJPNHNlMUI3SFdzbGRvczlPWDBCZHdwRmVTQzBKTzBRS1RQdjMxeXptbUVEd1pramJKZHZ4SzFuc2tKbw?oc=5",
-   "published": "2026-12-14",
-   "trust": "C",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -381,19 +381,6 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
    "published": "2026-12-08",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Sources: Virginia Tech expected to fire DC Brent Pry again - ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTjBTamM4VjFHd0J6SEZ3cFNlSWRWeFN5VWwtWUUyX0RDQ1lzdnM5MjVNR2w5aE1OR1BOc3JFcHpBSXdOejlMcGRjQ1JJdnF3RVBJSEt1VEQtTFhTam1PUHVGZXBsSGpuQjQ3YWdyUWxtLWgxSndhdHFUR1lrM2dXS05Ybi1XZzgwN0l0NDFwcjB4eDhuMjNyZ1V6dXRVTGpHeW41N080X1lRQ0VjSHAw?oc=5",
-   "published": "2026-12-08",
-   "trust": "C",
    "flag": "context-only"
   },
   {

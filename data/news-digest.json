@@ -1,16 +1,172 @@
 {
- "generated": "2026-12-17T01:16Z",
+ "generated": "2026-12-17T23:20Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 31,
+ "count": 34,
  "items": [
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Major Economic Indicators Latest Numbers",
+   "source": "BLS",
+   "url": "https://www.bls.gov/bls/",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Why Might Navitas Semiconductor (NASDAQ:NVTS) Hold Its 12.57% Rally After the X-FAB Pact? - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQWw0S1dCRmJKejlxcy12cnJBOVF6bDFSUGJacEliUThhVkt5a2ktZUtINE92NFhZWkpvOHVlaHNHNkt6NkZXSGVseUVXbGh0bHVKVW9Gc0lOVVFmc3ZTRURyLUxUS3locmI1cEZqUkhIaEVIbk1BOXRicHVzQmVWUDNXSXdsWXVUMzJZcEVDd1ZXQVVSa0wzNWVzQ1NZNHNwd2tqYzZyVEZQR1ZlcXQwYzZaMnlWVU5HcUNyOUpxMA?oc=5",
+   "published": "2026-12-17",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "AMRF seeking input on Australia's first commercial semiconductor packaging facility - Industry Update",
+   "source": "Industry Update",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjJuNDRHenBDeXgyME9scnJqYnFpZVAxcjQxNUJ0Y1pYWXo3bWthamsteXFXamxvWXNKelpvWGdHa0hnZVpwdUg5djVQbUxKcGd3RjFkbGkwamZjV0FvWndhbFdSSDNVeXowZHg4aFEya2U2R1lEVGZrZkUyTi1OejIyQnJReEFSUDhyMmw2ajdqa1Vaa1VwbnFHazFSbDhaMDlvbFYxSTNpVlczTXRVd1lNNlh4WVZ6Q042dTdB?oc=5",
+   "published": "2026-12-17",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Bradfield launches global search for semiconductor advanced packaging manufacturing partner - Australian Manufacturing",
+   "source": "Australian Manufacturing",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1Z3YXhVendJaURiQTEyanRPUUYzQXNaU0ZOaHRHcXg5WVpTNFotU1JkbWxZTGVwTHdrVVJ5ZEJMby1od2VXTzJ5VUNvemVXYk9uYjQxRFh6dW0xRDVHUVVvajVDbVZkSU9hZE5TSUY5NUc0ZF9oajd6MXVGVjhrSndYcmtyOUl4bHp1Mi1hY0FaTk9Nek1UUU91bl9KZDl0UlNnbVhNQl83eEJqVERjOVkyckZ2bkZ3VmljZkd3SzdKZkhNUmg0bzVISFNKbFFz?oc=5",
+   "published": "2026-12-17",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030 - Nasdaq",
+   "source": "Nasdaq",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREhHYVZKeXE1ZExneDZtdjJlcTlWOGNIU3R5SFYwclA1V1g5eFl5RHRfdWdGSURiU1phcElDZUQ0Q1hhblFkWk5LUHFyNUtFLVhlWVJBRkh1Z1dMVE1kV1l6OG1PX3VKeEVIV05KRWFreTQzc3hnYkpPcW0xS3Jhb1BweEE0N3cwZk1XTi1GZmp6ZHd3ZlNQQ3Z3?oc=5",
+   "published": "2026-12-17",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Global seaborne diesel exports recovered in October",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
   {
    "driver": "UK tax / reg",
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: About compliance checks: CC/FS1a",
+   "title": "Land compensation manual",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/general-information-about-compliance-checks-ccfs1a",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/land-compensation-manual",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Policy paper: Changes to employee share schemes, including Company Share Option Plan and Enterprise Management Incentives",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/changes-to-employee-share-schemes-including-company-share-option-plan-and-enterprise-management-incentives",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Pay taxes, penalties or enquiry settlements",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/pay-taxes-penalties-or-enquiry-settlements",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Policy paper: Finance Bill 2026-27: Public Bill Committee",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/finance-bill-2026-27-public-bill-committee",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Internal temporary storage facilities (ITSFs) codes for Data Element 5/23 of the Customs Declaration Service",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement (with Q&A)",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "published": "2026-12-17",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Monetary policy decisions",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
    "published": "2026-12-17",
    "trust": "A",
    "flag": "context-only"
@@ -20,9 +176,57 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-17",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+   "published": "2026-12-17",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+   "published": "2026-12-17",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+   "published": "2026-12-17",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
    "published": "2026-12-17",
    "trust": "B",
    "flag": "context-only"
@@ -50,122 +254,25 @@
     "NDQ",
     "GGUS"
    ],
-   "title": "Major Economic Indicators Latest Numbers",
-   "source": "BLS",
-   "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-16",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Commodity-specific requirements",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/international-events/commodity-specific-requirements",
-   "published": "2026-12-16",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "International events",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/international-events",
-   "published": "2026-12-16",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Corporate report: HMRC monitoring information \u2014 Loan Charge",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/hmrc-monitoring-information-loan-charge",
-   "published": "2026-12-16",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
-   "published": "2026-12-16",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "published": "2026-12-16",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "published": "2026-12-16",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "published": "2026-12-16",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
-   "published": "2026-12-16",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
    "title": "Bowman, Introductory Remarks",
    "source": "Fed speeches",
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
    "published": "2026-12-15",
    "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Why Taiwan\u2019s local elections matter beyond the Taiwan Strait - The Strategist | ASPI's analysis and commentary site",
+   "source": "The Strategist | ASPI's analysis and commentary site",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVE5pdHlZaGNXYVlydXRNUWw4U2VjaG5mTEpvTVJQRWRRaC1lX0twZG1EWjNmY2d2WEI4bEtPR0JDbXdwdEZPZEZwUEg1aS1pVEhaWll1N013U3dscWpTbEZlRHJJc2Zybk9LeFpXblM4TWhWS1pGYW80S1I3WnFUaFUyUXBJTE9OeXpVUnZtTklBY1pma0oxSlVn?oc=5",
+   "published": "2026-12-15",
+   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -302,18 +409,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "published": "2026-12-09",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -322,18 +417,6 @@
    "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-   "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
    "published": "2026-12-08",
    "trust": "A",
    "flag": "context-only"
@@ -361,45 +444,6 @@
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
    "published": "2026-12-07",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
-   "source": "CME Group",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
-   "published": "2026-12-06",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Fortescue\u2019s Super Special Fines iron ore stocks at China ports near eight-year high - Mining.com",
-   "source": "Mining.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTFlMdHJhTHZqN01Ca0d2MHpoWGZhSlg1dHVkNWIwZHdfNzJ5M1RyNU93eDdRaXRvM3k3SHppVVE3cVEtbkZHbmJteExYeUNmWmhUbWNLaVJzRThRRlF4aDBOUGxmZXJxTmVMd0lBTXk2SlVrZzVqLVVjdG9TeWxhSkxESUllWFR1alVkX2wwNnlrVzJkeVd3eEpVZWVra2FuWjZNQ3htXzhZLWJSYThZ?oc=5",
-   "published": "2026-12-03",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Natural gas generation set summer record as renewables gained market share",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "published": "2026-12-03",
    "trust": "A",
    "flag": "context-only"
   }

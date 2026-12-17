@@ -1,34 +1,18 @@
 {
- "generated": "2026-12-16T09:05Z",
+ "generated": "2026-12-17T01:16Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 35,
+ "count": 31,
  "items": [
   {
-   "driver": "Semis / Taiwan",
+   "driver": "UK tax / reg",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "ALL (disposal gate)"
    ],
-   "title": "Australia joins India and Canada in new AI and semiconductor partnership - The Indian Sun",
-   "source": "The Indian Sun",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlRHX291Uk9aVXRLZllnY1BlUHlSUFVPU1o1ZXpYTG1DWjkxOEdKbW9FMWxDdmJMOGJhaXJTYlg0cHprMTFtR3VYWmh6LVhHNFRHUkpZSUJaaGx4OERRM2VUUE5qNGJDS1daUFpZdlItLVlfcGNRbHVJR2prR2g0UFJpdS1mS3NObDlabVBUSFBab1VkR0pHRTNmN0dWOHhnRzFVcmlSTUtPMV9kLW1TUE1uaGhlaDg?oc=5",
-   "published": "2026-12-16",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Japan's Semiconductor Talent Shortage: 40,000 Workers Needed Over 10 Years; Mitsui Fudosan and Tohoku University to Open Tokyo Development Hub in Summer 2027 - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oSDJkc0lPamZIVXVEd0VTcEZwaFN4aXRUSk1wSkEwRlBBNE0weTNYWFNTS2wxN2pVMG1ubW9ocFQ4emlJcEQtNFRZMXh3V3NIcDhna3hkbS1zY19NTEFjRTRMYnk2RW1tZ19Ld2hPcS15bEpLc0E?oc=5",
-   "published": "2026-12-16",
-   "trust": "C",
+   "title": "Guidance: About compliance checks: CC/FS1a",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/general-information-about-compliance-checks-ccfs1a",
+   "published": "2026-12-17",
+   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -36,9 +20,99 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "published": "2026-12-17",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+   "source": "Fed speeches",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Major Economic Indicators Latest Numbers",
+   "source": "BLS",
+   "url": "https://www.bls.gov/bls/",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Commodity-specific requirements",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/international-events/commodity-specific-requirements",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "International events",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/international-events",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Corporate report: HMRC monitoring information \u2014 Loan Charge",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/hmrc-monitoring-information-loan-charge",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "HMRC email updates, videos and webinars about creative industries reliefs and expenditure credits",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/hmrc-email-updates-videos-and-webinars-about-creative-industries-reliefs-and-expenditure-credits",
+   "published": "2026-12-16",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018We were basically flying blind\u2019 \u2014 Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
    "published": "2026-12-16",
    "trust": "B",
    "flag": "context-only"
@@ -48,9 +122,9 @@
    "holdings": [
     "whole book"
    ],
-   "title": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "title": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
    "published": "2026-12-16",
    "trust": "B",
    "flag": "context-only"
@@ -60,9 +134,9 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
+   "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
    "published": "2026-12-16",
    "trust": "B",
    "flag": "context-only"
@@ -72,21 +146,9 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019",
+   "title": "Micron\u2019s earnings report is expected to show major growth \u2014 but Wall Street is jittery",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "published": "2026-12-16",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
    "published": "2026-12-16",
    "trust": "B",
    "flag": "context-only"
@@ -107,120 +169,16 @@
    "flag": "context-only"
   },
   {
-   "driver": "US rates / Fed",
+   "driver": "China + iron ore",
    "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
+    "VAS",
+    "VHY"
    ],
-   "title": "Major Economic Indicators Latest Numbers",
-   "source": "BLS",
-   "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Why Taiwan\u2019s local elections matter beyond the Taiwan Strait - The Strategist | ASPI's analysis and commentary site",
-   "source": "The Strategist | ASPI's analysis and commentary site",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVE5pdHlZaGNXYVlydXRNUWw4U2VjaG5mTEpvTVJQRWRRaC1lX0twZG1EWjNmY2d2WEI4bEtPR0JDbXdwdEZPZEZwUEg1aS1pVEhaWll1N013U3dscWpTbEZlRHJJc2Zybk9LeFpXblM4TWhWS1pGYW80S1I3WnFUaFUyUXBJTE9OeXpVUnZtTklBY1pma0oxSlVn?oc=5",
-   "published": "2026-12-15",
+   "title": "Iron ore glut set to nearly double as Simandou ramps up - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOS3RPYWhkN0RYWm5yOE9rNy1rOUI5bm1uYTg3VDFlMnZ2Q3FPb2w3eDE5T0tFaklseEFyU25mQ2MtamJLS2VJZGRtQ1VRQnpscndoY21QNTF4TW9xeXpXeGFmTVBVV19xNTJvRVpLYlFhbjVKVWpwdDBoazh6ZlBwNkNjb1F4dw?oc=5",
+   "published": "2026-12-14",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Are Chip Stocks Driving the Philadelphia Semiconductor Index Lower After Monday's 3.07% Drop to 8,886.08? - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMzNqdXlCLWNaRWZEdk5BazE2bzRRcmxkQ29uOE5PZTRIY1NKYkJiblJ1ejZrNGU2WFZYWjg4N1VKa2NyNTM5bkZVbmZncHV1cWd0SklFNVFTR2gxWnRINzNvQ1JzTGkzLXF2U0JCWVoyODRyUkN4V3EybHFiZW9RcHp5amRTY252TENiaVhtTmtNaEZRS0VucTdQSVhMTjVVWFEtOGp1SGxYcmpQTXFtZzNhd2lCMm1OYkJaTHRzQk9wZjZNOUlOaGxhNnJrUkFUN05GYw?oc=5",
-   "published": "2026-12-15",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Three Big Rating Agencies Assess Semiconductor Growth - All About Circuits",
-   "source": "All About Circuits",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSlptVnM5SkVuUmpmQ19XWnpqUnBaT1JhNWpZLUJaTmROb1ozc1lDdW5kM2EtNi1FODEwZ1dIMWNMX2dyWGlfZ3BYcUsxS2VxaDNia1FJcXNpTUdkRnk3S05Sa1ZLeTVJeUZ2dHBjaGl3R2NVc1ZOd21zTTBscVFNQ0kyWE5WRE1RWmFKcnlxV29UQW4yRFdR?oc=5",
-   "published": "2026-12-15",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Policy paper: Revenue and Customs Brief 17 (2026): VAT reverse charge on services received from abroad",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/revenue-and-customs-brief-17-2026-vat-reverse-charge-on-services-received-from-abroad",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Making Tax Digital for Income Tax: service availability and issues",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/use-software-to-send-income-tax-updates-service-availability-and-issues",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Transparency data: HMRC: senior officials\u2019 business expenses, hospitality and meetings, July to September 2026",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/hmrc-senior-officials-business-expenses-hospitality-and-meetings-july-to-september-2026",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Corporate report: HMRC and Valuation Office Agency: gender pay gap report and data 2026",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/hmrc-and-valuation-office-agency-gender-pay-gap-report-and-data-2026",
-   "published": "2026-12-15",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Land compensation manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/land-compensation-manual",
-   "published": "2026-12-15",
-   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -257,21 +215,6 @@
    "source": "ESPN",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUNONHNCbURBODJjcnE0WEV0X2ZqRGdYaklidGhGcFdpVVpSTThuUUpWUS1RVHh4eDV5OHZIcTd4bnkyekItYThKTjFzbTkxbU9NV1FvckwyLXVsaVhZUWdKdlV4a2d2UERLTU1FVjc5RE5NRXNBcEUxckI4OEwyOHJzU0JYN1dzS1Z3b2dFdGplZ1A2cGE0SHlYaUpnbHpjYkdTcU1KSjdhYUhzSlE?oc=5",
    "published": "2026-12-13",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US mega-cap / AI capex",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Microsoft wants to turn Sturtevant warehouse into small data center - Journal Times",
-   "source": "Journal Times",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbFotd09sRkEwcm5XZ192Vk1PQk1oc2cyZlRwS2ZGSHdXWUdyVjhqZG14dXY0cm5HcTNPdjBBNU5vclZRaEZnQ2RPaDlWU1hLbUwzeGkxR3hveDl4cGhwYjQwLWNYYnpIazY5LWFxa3JqVXZvSWQ5UFZqaVl5LXFUekJuWUNBaUFQb2JDRHFNVHRXdDBqTUswMU9ZVEpPU0xOVi1ZWVlLOG1XUQ?oc=5",
-   "published": "2026-12-12",
    "trust": "C",
    "flag": "context-only"
   },
@@ -396,6 +339,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFpHVktjSFkyTGE4NUlvd1BQTVlGMHpRNm9URWhIV19jb085b2FjN3F0ZXlQZHItbkwxaVNaVU5FbzhPMk1wMU5Tbmd6ejhVeDJkLTRwRWs5V1AzeUVRUHdsQ051QnF5OGdpRzE5X1BlM0ZLRTBVTUkxMUtValR1NFhNcjNnMmRpMHZ3eG5ZN0lXdlRYbU42MFNzdENPRUdXS0NqZVRpbER5U3FhOUhId1UxSUoyUQ?oc=5",
+   "published": "2026-12-07",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -444,19 +400,6 @@
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
    "published": "2026-12-03",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Nevada relies on neighboring states for its transport fuels",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
-   "published": "2026-12-02",
    "trust": "A",
    "flag": "context-only"
   }

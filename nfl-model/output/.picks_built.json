@@ -435,9 +435,9 @@
 "tip": null
 },
 "15|SF|LAC": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "SF",
+"tip": "SF"
 },
 "16|ARI|NO": {
 "ou": null,

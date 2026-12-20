@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T22:45Z",
+ "generated": "2026-12-20T23:02Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 36,
+ "count": 35,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,10 +10,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? - The Motley Fool",
-   "source": "The Motley Fool",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFl3QzRrUF9ZTHVvY0VIYTRVYmQtT0JuTmc3WHhmTFVoU2J4Q1NGOXRZSzlkLTZNQnpTSmFhYXZnT2ZMdzJIbHVDdXlvV3g4X1A1VTVuMTBxQmVDUUNvRURVRFdRTXA5S2JGZU9WMWxDSW5NQlpMTEktMWZPc3h0eUVCWUtOaEY5OGdaaWRzaC05UmJlazNJLWhyTGkyaUtWSXZfZ1ZMbkVkT3F3M1hlMVZRaGRNZWd2d3luRXJn?oc=5",
-   "published": "2026-12-19",
+   "title": "INTERVIEW: EU lawmaker calls for peace in Taiwan Strait - Taipei Times",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jZDQ5Znc1NlFXRGEyYm5tMnM5aENNMW93Z0JodUxFeThDTlFqRjA4VkluWjZuaVdsM3hJT0xfRndnb1NkTTNMamxXMXpZTTUyMjJNWjR2SjlyYm92aDh5czhyU2hnSDUzTVJTVlFUT1h6WUEwakk0UURR?oc=5",
+   "published": "2026-12-20",
    "trust": "C",
    "flag": "context-only"
   },
@@ -24,10 +24,24 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor - Phys.org",
-   "source": "Phys.org",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5fZ1pXRFRuLTFNNFowLTBMUk5ydWJHeXRaaEtUdFN0ZHJ2LUlvemNpblJjNUl4dS1PbW9BU3hWSDlVOGwtTlpSdzdGUEVlYmZrWjROVnhTUktKYkR4ME1zeXhsQ0RYVlduWmQ2YjVuUElzRUcyVXZMekNB?oc=5",
-   "published": "2026-12-19",
+   "title": "$NVIDIA (NVDA.US)$ $Taiwan Semiconductor (TSM.US)$ - Moomoo",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzZMZmtNblRtblB3TmtfRnprbFF3c2szR2tGbnVGN2FnYjhNOGhzbUppc2J5MjlUbG1hczhwMXdlYkp4eXlNa3E1ekNtVExGcHRSS1lIdnJfRGFnazNmbTJYZmFuR0ZnWUJzWHR2SjlMYkoweUhWMUtPZjB4T1FjNWVhSVh1MG9BS29WclZfUDYyQkZKdkc2QlBnMW8?oc=5",
+   "published": "2026-12-20",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
+   "source": "Focus Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMUR6QW5JUnVvLU80aWFEaVd4UjUzcExINXZROWFlVjN5Rmw0QW1DZkpTQ1Zoc0lVZmZTMFZvNnVETUFRSmMxb1pmUDFyYjlLRVdTR3V2WQ?oc=5",
+   "published": "2026-12-20",
    "trust": "C",
    "flag": "context-only"
   },
@@ -36,10 +50,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "published": "2026-12-19",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-20",
    "trust": "B",
    "flag": "context-only"
   },
@@ -51,7 +65,7 @@
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "published": "2026-12-19",
+   "published": "2026-12-20",
    "trust": "B",
    "flag": "context-only"
   },
@@ -60,10 +74,22 @@
    "holdings": [
     "whole book"
    ],
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "published": "2026-12-19",
+   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "published": "2026-12-20",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "published": "2026-12-20",
    "trust": "B",
    "flag": "context-only"
   },
@@ -75,19 +101,7 @@
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "2026-12-19",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "published": "2026-12-19",
+   "published": "2026-12-20",
    "trust": "B",
    "flag": "context-only"
   },
@@ -119,20 +133,6 @@
    "url": "https://www.bls.gov/bls/",
    "published": "2026-12-18",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "European Parliament urges EU, Australia to support Taiwan Strait stability - Taipei Times",
-   "source": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlNkwyQzRYWWJiMHNpZU5rVEktS25aVVo3NnFMM01QX001bV9vRmdNcmNkcTgwNXJBMzdmYUFqTGZoSFFOWUlIVHlsS2hxS3YzMHF0VVpTeDY4cXF1cEhRb2lCSF9RVGI4SVJvT2JVWEYyTlhBU1JyMGRR?oc=5",
-   "published": "2026-12-18",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -447,19 +447,6 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
    "published": "2026-12-08",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Iron Ore Drops to Late-November Low as China Stimulus Hopes Fade - Bloomberg",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSFpHVktjSFkyTGE4NUlvd1BQTVlGMHpRNm9URWhIV19jb085b2FjN3F0ZXlQZHItbkwxaVNaVU5FbzhPMk1wMU5Tbmd6ejhVeDJkLTRwRWs5V1AzeUVRUHdsQ051QnF5OGdpRzE5X1BlM0ZLRTBVTUkxMUtValR1NFhNcjNnMmRpMHZ3eG5ZN0lXdlRYbU42MFNzdENPRUdXS0NqZVRpbER5U3FhOUhId1UxSUoyUQ?oc=5",
-   "published": "2026-12-07",
-   "trust": "C",
    "flag": "context-only"
   },
   {

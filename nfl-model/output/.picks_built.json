@@ -370,8 +370,8 @@
 "tip": null
 },
 "15|CHI|BUF": {
-"ou": "Under",
-"spread": null,
+"ou": "Over",
+"spread": "BUF",
 "tip": "BUF"
 },
 "15|CIN|CAR": {

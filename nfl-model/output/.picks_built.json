@@ -360,14 +360,14 @@
 "tip": "DET"
 },
 "15|ATL|WSH": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "ATL",
+"tip": "ATL"
 },
 "15|BAL|PIT": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "PIT",
+"tip": "PIT"
 },
 "15|CHI|BUF": {
 "ou": "Over",
@@ -375,14 +375,14 @@
 "tip": "BUF"
 },
 "15|CIN|CAR": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "CIN",
+"tip": "CIN"
 },
 "15|CLE|NYG": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "CLE",
+"tip": "CLE"
 },
 "15|DAL|LAR": {
 "ou": null,
@@ -400,19 +400,19 @@
 "tip": null
 },
 "15|IND|TEN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "IND",
+"tip": "IND"
 },
 "15|JAX|HOU": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "JAX",
+"tip": "JAX"
 },
 "15|MIA|GB": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "GB",
+"tip": "GB"
 },
 "15|NE|KC": {
 "ou": null,
@@ -420,9 +420,9 @@
 "tip": null
 },
 "15|NO|TB": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "NO",
+"tip": "TB"
 },
 "15|NYJ|ARI": {
 "ou": null,

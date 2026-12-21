@@ -395,9 +395,9 @@
 "tip": "DEN"
 },
 "15|DET|MIN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "DET",
+"tip": "DET"
 },
 "15|IND|TEN": {
 "ou": "Over",

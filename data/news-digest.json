@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20T23:02Z",
+ "generated": "2026-12-22T01:57Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 35,
+ "count": 37,
  "items": [
   {
    "driver": "Semis / Taiwan",
@@ -10,38 +10,10 @@
     "EMKT",
     "NDQ"
    ],
-   "title": "INTERVIEW: EU lawmaker calls for peace in Taiwan Strait - Taipei Times",
-   "source": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jZDQ5Znc1NlFXRGEyYm5tMnM5aENNMW93Z0JodUxFeThDTlFqRjA4VkluWjZuaVdsM3hJT0xfRndnb1NkTTNMamxXMXpZTTUyMjJNWjR2SjlyYm92aDh5czhyU2hnSDUzTVJTVlFUT1h6WUEwakk0UURR?oc=5",
-   "published": "2026-12-20",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "$NVIDIA (NVDA.US)$ $Taiwan Semiconductor (TSM.US)$ - Moomoo",
-   "source": "Moomoo",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZzZMZmtNblRtblB3TmtfRnprbFF3c2szR2tGbnVGN2FnYjhNOGhzbUppc2J5MjlUbG1hczhwMXdlYkp4eXlNa3E1ekNtVExGcHRSS1lIdnJfRGFnazNmbTJYZmFuR0ZnWUJzWHR2SjlMYkoweUhWMUtPZjB4T1FjNWVhSVh1MG9BS29WclZfUDYyQkZKdkc2QlBnMW8?oc=5",
-   "published": "2026-12-20",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Taiwan Strait stability vital to India's interests: Taiwan envoy - Focus Taiwan",
-   "source": "Focus Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMUR6QW5JUnVvLU80aWFEaVd4UjUzcExINXZROWFlVjN5Rmw0QW1DZkpTQ1Zoc0lVZmZTMFZvNnVETUFRSmMxb1pmUDFyYjlLRVdTR3V2WQ?oc=5",
-   "published": "2026-12-20",
+   "title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock - The Motley Fool",
+   "source": "The Motley Fool",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTdtMVRBY1lDQ192NTFrNjV1dkxZMEduRGdMaWxKUndCckpzbUl1Y2IzMXB2b1BfbUlZN1g0eGpZdFByN0Z1d09nUnc1T3RvSkI2dktfM3ZnTlFzTnFVdWpOeFBSVXFvR1B1aFlnbE9tdDNoWVJRQzVGRGgyUi1rQ2VlZnJGekd3VW5qbEo2MmRKd2dDU0FJaVZJbktpTHNnUURSZW1LVnhvSF9kWjg0ZFBwQlhadw?oc=5",
+   "published": "2026-12-22",
    "trust": "C",
    "flag": "context-only"
   },
@@ -50,10 +22,188 @@
    "holdings": [
     "whole book"
    ],
-   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "published": "2026-12-20",
+   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "published": "2026-12-22",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US mega-cap / AI capex",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Slog AM: Snow Wreaks Havoc on Seattle, Amazon\u2019s Data Center Plans, JD Vance Booed - TheStranger.com",
+   "source": "TheStranger.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeG83T0VQUW9GOWJrc1B2OW0tT2xPeE80elN2SG5FTFhTM3RvOVdJMEdHUmdGMV9tcnpMU2hYTUFweXNTT2dQT2R0N2F3TV8tcDJPRkJ3Y3d4d0ZwWHhNZ25PZnNpd0lPckdOTVhfaXRZUzJ3OUdJTk9TeDRkMXFkYU1zUW1MWWhnVlo5TnNTUlIyN2t1MGVEZTFNNjF3UXhzRXEwbk84aWxEUlhWRDBNU3duWXE?oc=5",
+   "published": "2026-12-21",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "How \u2018first of a kind\u2019 UK factory is leading the way on flexible semiconductors - The Guardian",
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnAtVUhkcnhDc1F6eDNFXzVKX25rR3dpUDRFZVZQYmYwRDdxdXhEWVJZLVlLUU5ya0NhS3BFVElHTHpMMFRLZ09yYVpBeWdOR1oydkdDYlptaHRKdHFZb0tDV3BtODYyUldPVS1Da1lzRU9hX0M2QjFraVVUUnlHZkJ4LUxXYkZ1Ukx6R0NrZDFOOXIzWEtCUnBKbUpVdC1WSUxDbndLZkptSGZZUGc?oc=5",
+   "published": "2026-12-21",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "BIS Imposes Worldwide Export Controls License Requirement on Certain Quantum and Semiconductor Technologies - Global Sanctions and Export Controls Blog",
+   "source": "Global Sanctions and Export Controls Blog",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZk41bnN2aHRucDBkX05ITzE0Vm9kY25pekdubGlvREVwVEpiNEtmcXhBdURIY1FkaDB4M19UTnp6dERUSXdQSzJCVUcxcXozX0IzVFVLSVhQa25GM3Nlb19rRmRDdlJVN2ZzLUxtRWpiNWRGNXdoZmhkbVUzcFBFSHRyUUljbHVQNGNNeU5zd3otaURwRFZYMDhuT0ZZR2pOM1c2MHVmRXFlZnNGUk1PcTZqZ25EYWliUFJxS0tNRjNaSDB4WnNoOHVXUGE3eDBSY2phQjdwOTNObks0Z0N6SWtB?oc=5",
+   "published": "2026-12-21",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Form 4 Lattice Semiconductor Corporation: Tracy Ann Feanny (SVP, General Counsel) For: 17 December - Investing.com Australia",
+   "source": "Investing.com Australia",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdkxRejhoNEdXUUZ0b0JjNmxVUTFBS3JNMkpQWFF6SGRFWlBKU2k0RTE5RG1jZGV3THlFclpQZTJVajNYSXdPVVhaRnJ4djNpUFBIVFpDM28tUWNjdU1kVWVYX3VJemR2dXppbzhrd1B5dDlzM2QtZm9mWlkycHdsQ0tiRnBQWHRJM3VDU3llZUtDN1YzZlFHZ3BUcTN2UWlVYzVNNnZDRE9FNE1vSVBIemJtZWl1RDN1dkQtdW1nODlWT09HdG9DNzdIMTNXM2pkUldHNUtQUEpFS0c0MHlKRFRncEdHYkZwUWc?oc=5",
+   "published": "2026-12-21",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "EU natural gas storage levels are the lowest since 2012",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "HMRC videos and webinars for Making Tax Digital for Income Tax",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-making-tax-digital",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "HMRC email updates, videos and webinars for tax agents and advisers",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/help-and-support-for-agents",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Data Element 2/3: Document and Other Reference Codes: Licence Types \u2014 Imports and Exports of the Customs Declaration Service (CDS)",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/data-element-23-document-and-other-reference-codes-licence-types-imports-and-exports-of-the-customs-declaration-service-cds",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Annex 3 \u2014 draft legislation",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/annex-3-draft-legislation",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Mandatory payrolling of benefits in kind and expenses \u2014 interim guidance and legislation",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Europe",
+   "holdings": [
+    "HEUR"
+   ],
+   "title": "Philip R. Lane: The December 2026 monetary policy decision",
+   "source": "ECB press",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+   "published": "2026-12-21",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "published": "2026-12-21",
    "trust": "B",
    "flag": "context-only"
   },
@@ -65,7 +215,7 @@
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
    "source": "MarketWatch",
    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "published": "2026-12-20",
+   "published": "2026-12-21",
    "trust": "B",
    "flag": "context-only"
   },
@@ -74,10 +224,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
+   "title": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-   "published": "2026-12-20",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "published": "2026-12-21",
    "trust": "B",
    "flag": "context-only"
   },
@@ -86,22 +236,10 @@
    "holdings": [
     "whole book"
    ],
-   "title": "Can stocks pull off the sort of Christmas miracle we haven\u2019t seen in 18 years?",
+   "title": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-   "published": "2026-12-20",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "published": "2026-12-20",
+   "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+   "published": "2026-12-21",
    "trust": "B",
    "flag": "context-only"
   },
@@ -136,20 +274,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "One NASDAQ-Listed Semiconductor Company Near Resistance Level: MU - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUHB4MkFmWWhydk43UFVKcTEzMURyQmd0N1BMbVk5aUtnb2NCVmphV08zdXRCX2FLUnZLZHBIdG1aQ296OGVFYmxIVjhrQVM1M29RZmhZUk5mZEN6ekw5RkZVUjN3Umo3UWdkZGNYV1hOUV9zb0FTcEllelBUZS1idUU5OEFUdjFqclU3N2o5VHlubjlGd2dlZGdiQ09KenBtQzh6MnNn?oc=5",
-   "published": "2026-12-18",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -158,66 +282,6 @@
    "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Detailed tax guidance for charities",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/charities-detailed-guidance-notes",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Economic Crime Supervision Handbook",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: GloBE Information Return Filing and Exchange: Transitional approach",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "How to report Pillar 2 Top-up Taxes",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/how-to-report-pillar-2-top-up-taxes",
    "published": "2026-12-18",
    "trust": "A",
    "flag": "context-only"
@@ -273,30 +337,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Christine Lagarde, Boris Vuj\u010di\u0107: Monetary policy statement (with Q&A)",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-   "published": "2026-12-17",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Monetary policy decisions",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-   "published": "2026-12-17",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "US rates / Fed",
    "holdings": [
     "IVV",
@@ -338,18 +378,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVE5pdHlZaGNXYVlydXRNUWw4U2VjaG5mTEpvTVJQRWRRaC1lX0twZG1EWjNmY2d2WEI4bEtPR0JDbXdwdEZPZEZwUEg1aS1pVEhaWll1N013U3dscWpTbEZlRHJJc2Zybk9LeFpXblM4TWhWS1pGYW80S1I3WnFUaFUyUXBJTE9OeXpVUnZtTklBY1pma0oxSlVn?oc=5",
    "published": "2026-12-15",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "ECB selects design for new euro banknotes",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-   "published": "2026-12-14",
-   "trust": "A",
    "flag": "context-only"
   },
   {
@@ -437,6 +465,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Iron ore price slides as China stimulus hopes vanish, supply pressure persists - Mining.com",
+   "source": "Mining.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXFhUEZ1R1l3WmdaVDE3d09mMTRCMlV6cm5LT0V2QmlubnlYS3RRWVpUV09WNlVFU2VEM242b3V1MGV5a3Rubjdmd0RlU3Y0b3NRb1U1RXlyVEFabHBkNGdPSG9fR2dfWHpRQmlFeklEa2NNMGZENTFVOFdramVfSWFoQTQxQUgtY1dQTS13akdDQ3JXMFhRa2xpeUgtRHA3YkVzaU5QVlI?oc=5",
+   "published": "2026-12-08",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -446,19 +487,6 @@
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
    "published": "2026-12-08",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-   "published": "2026-12-07",
    "trust": "A",
    "flag": "context-only"
   }

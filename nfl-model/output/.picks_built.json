@@ -415,9 +415,9 @@
 "tip": "GB"
 },
 "15|NE|KC": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "NE",
+"tip": "NE"
 },
 "15|NO|TB": {
 "ou": "Under",

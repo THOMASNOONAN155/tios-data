@@ -1,46 +1,195 @@
 {
- "generated": "2026-12-23T00:09Z",
+ "generated": "2026-12-23T23:56Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 39,
+ "count": 36,
  "items": [
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "What Pulled the Taiex Down 3.6% and Taiwan Semiconductor (NYSE:TSM) 3.7% as Asian Chip Stocks Sold Off? - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON25aZ0thWnRPa0NUNzNhTEZCN2hMUXFMWTJoWnJTazVaenJpdnhmZXg1M0U1NVVjWnNZMTdHWk5CRXpjTVVXZUdCa2dRRXBVUU8zUlVTaExZbDVUUFhWZlI3d0oxZzg4NjZjaEFxOXZ4ak5DZldocFFpQjFnWVBoQ3dDeDZtbWE4ekJxekpMVlZTaEtlZmhCTnVYNHdBeXFlWEtqWW1KS2RrVHNCRVhOVU5nNkNBUjRRXzEtOFFqLTgtZnE3dmR6SkJuMm1BZTA?oc=5",
+   "published": "2026-12-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch - 24/7 Wall St.",
+   "source": "24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX1hKM204SGhmejhxcG1kemRtWDQ1U0psMGJiR1hTeW1Wejl2cjNweG1NUTVQanQxZV9lUy1YaWRTRmRGS05tMzltak5ZVWlIUWw3MkcydTJvejYzdkhCZldCVndXTzFqUVVWWThRcThkVEI2MElOd2ptd0REUDlmR19SSFdDMEprMG41SG5IUjQ0d0QwaHl5WExMMG5peTZnNDhLRDRHRUppUkhYX3IxZFRWVUtmVERJS1hEcF9WWnBCQVpNVXFWeGd4dnlyeUxCb2VtcHB6U1h6aVcyRHg1a1E4OWpONFNMbXptT3VKNGhUaTluQ2NaZlZUTWZXTmlZck9TM25Taw?oc=5",
+   "published": "2026-12-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "US chip export control bill sparks global alarm amid risks to semiconductor supply chains - Global Times",
+   "source": "Global Times",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBzZDdvUThTNUNDUnhkSmRBWjl5TnZkbURRVGUxS2xaenUzbTNpbl9yRVRxV2xSd1ZnbWxuTTN1d3pmUk5xUzlmcUdia1dzWHZGRmgzb1VKYWM0MlZEMFhvMDlR?oc=5",
+   "published": "2026-12-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "TESEC to pay \u00a52.1bn for power-semiconductor testing skills - Tokyo Brief",
+   "source": "Tokyo Brief",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOR1FuSGpHWE5YT1hPOXJrVWhuSEd0UWR4ZzYwbDZCOFNwelBDMjNnY2tDaTI2c1kzQTRBQmxUVkVKeFVaUE9ld1U0OEtmT29MUFFhZFY5bmU4MmJObXNRd0ltXzdiMUdwRXBhVW14SGtPekxHSENFcXEwd3NNcFVGNTdIek84MDVrd0tvVw?oc=5",
+   "published": "2026-12-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Brent Falls After Trump Rules Out Any Immediate Action Against Iran - energynews.pro",
+   "source": "energynews.pro",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMmJHWEZSakVpdExrcUF3M2dxa0NmTVhqTU9KZ1U4cjNwdmlKT1k5bndSNUhIMkNGeFNfc2haa2o3VGlVZVZUNHJ5cFlNUmhFTjI3NHl3M05taXR2U0lqQTZfbUNRQnpOVzVydm5mOHJReFZMNUpLZG9DZHRFeDB1d2V3ODVJUXlhaEEwTE4tTEZrazhy?oc=5",
+   "published": "2026-12-23",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Software developers providing customs declaration software",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/list-of-software-developers-providing-customs-declaration-support",
+   "published": "2026-12-23",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Statutory guidance: Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
+   "published": "2026-12-23",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Software developers providing entry summary declaration support",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/software-developers-providing-entry-summary-declaration-support",
+   "published": "2026-12-23",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Payroll Giving agencies approved by HMRC",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/payroll-giving-approved-agencies",
+   "published": "2026-12-23",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Find software suppliers for the Excise Movement and Control System",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/excise-movement-and-control-system-commercial-software-suppliers",
+   "published": "2026-12-23",
+   "trust": "A",
+   "flag": "context-only"
+  },
   {
    "driver": "Cross-market",
    "holdings": [
     "whole book"
    ],
-   "title": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+   "title": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
    "published": "2026-12-23",
    "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "ASX set to rise despite US semiconductor sell-off - Sharecafe",
-   "source": "Sharecafe",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZDVUZk1DM0k5Vm0tSGFRY1lQODFBR1B5X2dNZGNBS25EaVp1TnBUUGlBQVpXVC1kd25BVy0xeUx5X1h2STlrNGhuSEZvd3dnTlBodnFDMnBMX3VGa05YVW9mSXRiWjBGZEdOSHlxMmxGWTRYX3lZZVdNLXBHRkNyX3gxOFpzeWJuQ0ZQdGNfSGFUdUhw?oc=5",
-   "published": "2026-12-22",
-   "trust": "C",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "published": "2026-12-23",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "What Made Tower Semiconductor (NASDAQ:TSEM) Shed 9.37% to USD 132.69 Despite Its Silicon Photonics Surge? - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUlRlZlJhUDRaZEdJdkZhaDFJYk1Ia1Zfay1lLWR4eWpHdkU1bFk0bHMzUlY4UVFrTkZxeVJFTldXWTlSbGNRdUJ3TU5VWUR2NHlSTm5XejFhLV9sNFkzVS1OY1RVc2FDRXl1MzU0TVhLRGhwUzQ3RVVnVkFJY1Y3TlZUUlBxRWdxOVR3UU8wUjZPWlgydWFuaVBwMXJBaE9ubWRYYVd0N25lcEhEOXo4ZUNVejhJRVZYRHQ2clZxa2tSQjBGVmFIcnF2RjFOTi1YVWFn?oc=5",
-   "published": "2026-12-22",
-   "trust": "C",
+   "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "published": "2026-12-23",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "published": "2026-12-23",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2026-12-23",
+   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -58,34 +207,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Evening digest: Chip curbs hit semiconductor stocks, Oil rises - Invezz",
-   "source": "Invezz",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmpUajJPTlNLQmNwVXdPRWFaXzlUUmtNYjMtMjhwNE9oXzJYSVU5eUtYeHpGUWRaWXpvVzltckxvOWJmMTc1OXZwZ3l3S2VEVEZwNHJDNDNGOWotbUdiYnE5aWtscDIyZHdoT3lCd1h2VGlZcFo0UHhscmN4Qk95Tk1pTG1za2VpcVljSTNwRlFtQWdfQThGUlZFWnFyMWJM?oc=5",
-   "published": "2026-12-22",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "MATCH Act: US increases pressure on China\u2019s semiconductor industry - Table.Briefings",
-   "source": "Table.Briefings",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOTFqaW4zR05UV1FlRDVDRXVYcThDd0txU1Bmek9mTFhmM2lXRGVWNWY5WHV2MWp1dWE4TGpCZEtSejk2QzJoaUE5VDFQdEx4b0RlblpyRW9WS2tDSHBRcUJvOWFLTzRnQmh4bFBEYVhfOGQwc0szdlE4RzFwWU1vNjl5emVPQWxrN2RnbGt6Nnc2cFVFN0hydTNOQi15S0FCYWFGcnVBU2xHaHlDUXNN?oc=5",
-   "published": "2026-12-22",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -96,114 +217,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMDhtaGh2Ukw1TzZ3Q011VzhzSDBQdUp3VldlM01XdzBsSE9jMktqRnRwQkhyYkoyYlRoek5wRWgzczhTeHl4M1dUcmRINDFEMFNDdGJ3bF9oWjAwUkxLdGh2SmVEMEkyalM5aDRYMmI5T3hnc0dyaTZ3anFxUktVSmlWa3p0SEZ6M3pzcEFzNA?oc=5",
    "published": "2026-12-22",
    "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "International Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/international-manual",
-   "published": "2026-12-22",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Self Assessment Manual",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/hmrc-internal-manuals/self-assessment-manual",
-   "published": "2026-12-22",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Appeal a Self Assessment penalty for late filing or late payment",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/check-when-to-appeal-a-self-assessment-penalty-for-late-filing-or-late-payment",
-   "published": "2026-12-22",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Choose agents for Making Tax Digital for Income Tax",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/choose-agents-for-making-tax-digital-for-income-tax",
-   "published": "2026-12-22",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: Transit newsletters \u2014 HMRC updates",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/community-common-transit-and-tir-newsletters",
-   "published": "2026-12-22",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-   "published": "2026-12-22",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "published": "2026-12-22",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "published": "2026-12-22",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "published": "2026-12-22",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -459,62 +472,6 @@
    "source": "RBA",
    "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
    "published": "2026-12-10",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Federal Reserve issues FOMC statement",
-   "source": "Fed monetary",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "published": "2026-12-09",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "source": "Fed monetary",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "published": "2026-12-09",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "China + iron ore",
-   "holdings": [
-    "VAS",
-    "VHY"
-   ],
-   "title": "Gina Rinehart slashes Hancock staff bonuses on iron ore slowdown - AFR",
-   "source": "AFR",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQzQwMEI5ejZoRWJ1WWhLd3M0TVVSZloxT1dGX2JkaXJ6bkhxNENCYlBDMVJFOTZRNllSZWZlOTBXRmRmeEg2Mnp4Vk15c3o3M0VGUkQzZUo4a0dPcXJrWXJ3aVdZM1kzdl95ZzlPZERGdzNjaTh2VFB6QnRtVEI4V1ZFWXZZbzU2SnVuZnJTMlhyQnZqeU9rZTFTNzBzVGtLVXBnMDFyVmpsZWp6dzlNdmkwa3dLTDB6?oc=5",
-   "published": "2026-12-09",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-   "published": "2026-12-09",
    "trust": "A",
    "flag": "context-only"
   }

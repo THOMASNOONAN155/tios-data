@@ -465,9 +465,9 @@
 "tip": null
 },
 "16|GB|CHI": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "GB",
+"tip": "GB"
 },
 "16|HOU|PHI": {
 "ou": "Under",

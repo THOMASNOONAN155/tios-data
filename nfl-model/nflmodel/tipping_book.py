@@ -251,22 +251,26 @@ def week_tab(wb, ctx, wk, model):
     return ws
 
 
-# ------------------------------------------------------------------ Leaderboard (two extra tippers: the model and the line)
+# ------------------------------------------------------------------ Leaderboard (people only)
+LEADERBOARD_HIDE = {'Panel consensus', 'Always the favourite', 'Always the home team', 'Always the underdog', 'Model (nfl-model)', 'Vegas line', 'Stats model'}
 def leaderboard(wb, ctx):
     R, P, you = ctx['R'], ctx['P'], ctx['you']
     ws = wb.create_sheet('Leaderboard')
     band(ws, 'LEADERBOARD', f'Every tipper, ranked by {ctx["S"].get("rank_by", "Wins")}. Weekly wins are live formulas from the week tabs. '
-         'New this season: the model (nfl-model\'s tip) and the betting line (always the line\'s favourite).', 40)
+         'Bots, the model and the betting line are left off (they still appear on the week tabs and in the race below).', 40)
     weeks = list(range(1, NW + 1))
     cols = ['Rank', 'Tipper', 'Outlet'] + [f'Wk {w}' for w in weeks] + ['W', 'L', 'Win %', 'Behind', 'Pace /272', 'Last wk', 'Last 3', 'Best wk', 'Worst wk',
                                                                        '10+ wks', 'Weeks won', 'P/L ($100 flat)', 'ROI', 'ATS', 'ATS %', 'Dog wins', 'Same as you']
     header(ws, 4, 1, cols, height=32)
     order = R.sort_values('order').index
+    # people only: bots, the model, the line and the old typed stats row are left off the table (Tom, 25 Dec)
+    order = [t for t in order if t not in LEADERBOARD_HIDE and ctx['outlets'].get(t) != 'Bot']
+    prank = R.loc[order, 'rank'].rank(method='min').astype(int)
     n = len(order); last = 4 + n
     for i, t in enumerate(order):
         x = 5 + i; r = R.loc[t]; mine = t == you; new = t in (MODEL, LINE)
         bg = LIGHTGOLD if mine else (PAPER if new else (None if i % 2 == 0 else 'FAFBFC'))
-        cell(ws, x, 1, int(r['rank']), bg=bg, bold=True); cell(ws, x, 2, t, bg=bg, bold=mine or new, align=LEFT, color=ACCENT if new else INK)
+        cell(ws, x, 1, int(prank[t]), bg=bg, bold=True); cell(ws, x, 2, t, bg=bg, bold=mine or new, align=LEFT, color=ACCENT if new else INK)
         cell(ws, x, 3, ctx['outlets'][t], bg=bg, size=8, color=GREY, align=LEFT)
         for k, w in enumerate(weeks):
             lay = week_layout(ctx, w); ref = f"'Wk {w}'!S{lay['rows'][t]}"

@@ -74,8 +74,10 @@ def compare(wb, ctx):
         for t, x in lay['rows'].items():
             cmp(ws, f'S{x}', 0 if np.isnan(ctx['W'].at[t, wk]) else ctx['W'].at[t, wk]); cmp(ws, f'T{x}', 0 if np.isnan(ctx['N'].at[t, wk]) else ctx['N'].at[t, wk])
     ws = wb['Leaderboard']; wcol = 4 + NW
-    for x in range(5, 5 + len(R)):
-        t = ws.cell(x, 2).value
+    x = 4
+    while True:
+        x += 1; t = ws.cell(x, 2).value
+        if t not in R.index: break
         n += 2
         if not same(ws.cell(x, wcol).value, R.at[t, 'W']): bad.append(f'Leaderboard {t} W: workbook {ws.cell(x, wcol).value} vs engine {R.at[t, "W"]}')
         if not same(ws.cell(x, wcol + 1).value, R.at[t, 'L']): bad.append(f'Leaderboard {t} L: workbook {ws.cell(x, wcol + 1).value} vs engine {R.at[t, "L"]}')

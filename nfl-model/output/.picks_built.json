@@ -470,9 +470,9 @@
 "tip": null
 },
 "16|HOU|PHI": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "HOU",
+"tip": "HOU"
 },
 "16|JAX|DAL": {
 "ou": null,

@@ -445,9 +445,9 @@
 "tip": null
 },
 "16|BUF|DEN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "BUF",
+"tip": "BUF"
 },
 "16|CAR|PIT": {
 "ou": null,
@@ -485,9 +485,9 @@
 "tip": null
 },
 "16|LAR|SEA": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "SEA",
+"tip": "SEA"
 },
 "16|NE|NYJ": {
 "ou": null,

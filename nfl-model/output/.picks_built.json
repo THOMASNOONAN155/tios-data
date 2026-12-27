@@ -455,9 +455,9 @@
 "tip": null
 },
 "16|CIN|IND": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "CIN",
+"tip": "CIN"
 },
 "16|CLE|BAL": {
 "ou": null,
@@ -515,9 +515,9 @@
 "tip": null
 },
 "16|WSH|MIN": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Under",
+"spread": "WSH",
+"tip": "MIN"
 },
 "17|BAL|CIN": {
 "ou": null,

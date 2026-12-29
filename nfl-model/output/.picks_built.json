@@ -495,9 +495,9 @@
 "tip": "NE"
 },
 "16|NYG|DET": {
-"ou": null,
-"spread": null,
-"tip": null
+"ou": "Over",
+"spread": "NYG",
+"tip": "DET"
 },
 "16|SF|KC": {
 "ou": "Under",

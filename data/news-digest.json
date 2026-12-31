@@ -1,16 +1,129 @@
 {
- "generated": "2026-12-30T01:11Z",
+ "generated": "2026-12-31T00:52Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 30,
+ "count": 31,
  "items": [
   {
-   "driver": "UK tax / reg",
+   "driver": "Cross-market",
    "holdings": [
-    "ALL (disposal gate)"
+    "whole book"
    ],
-   "title": "Additional Information (AI) Statement Codes for Data Element 2/2 of the Customs Declaration Service (CDS)",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/guidance/additional-information-ai-statement-codes-for-data-element-22-of-the-customs-declaration-service-cds",
+   "title": "Kering CEO\u2019s remarks about \u2018crazy\u2019 consumers show the luxury industry is losing its way",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+   "published": "2026-12-31",
+   "trust": "B",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "source": "Fed monetary",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-30",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "US rates / Fed",
+   "holdings": [
+    "IVV",
+    "VGS",
+    "NDQ",
+    "GGUS"
+   ],
+   "title": "Major Economic Indicators Latest Numbers",
+   "source": "BLS",
+   "url": "https://www.bls.gov/bls/",
+   "published": "2026-12-30",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Adisyn (ASX:AI1) Advances European Semiconductor Project Towards Grant Agreement - Kalkine",
+   "source": "Kalkine",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSjFkYnZuVG1IaUkwcU1KaWNpTDAyd0p4NzZaSG11NnZMSWhTejZ4SXVtVzZ4ZnlHQWtRNmwzeWx4UUpoU2g2M3pvSDJLMmRBNmhHUlAwM3YyLXlHWkxWejZvTG1JQnVOejdJRlBsczFpYXJGUEpLWlBUQVZLdnAydWFVV0RKOGhzNmo0MU16YmZCWW43V3NKVGhZdEJJMEdCMFRERDRmU1VXTmhvd2dLZEUtR2lvYzM0WTdvMmY3Q2ozcmNp?oc=5",
+   "published": "2026-12-30",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "South Korean exports tipped to surge 88% as global semiconductor boom continues - Proactive Investors Australia",
+   "source": "Proactive Investors Australia",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1FJdlFsZEl4ZmhqU1c4WGFCSlpfZUFlRzhKOTNrUjdRelFNVlM0aDBPbWVCRnhseVFjYlpyby05YUNrYTJMRkdsQmlZWGpoNlFWWWhYNXVpZkZVYTk2UkVjQld4ckhWOHdkaXc1NWVYYURZcnV5bWItQUNrVGd6cWhabUhjaDhmaDJMRTBDQlBKanEzTU1nQUs0UUJkMTJjaC1MekFscG9TazEzQWxkZ3ZWRlZJMlRwYk5ZUnJB?oc=5",
+   "published": "2026-12-30",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Scientists create dense 16-state memory using tiny four-bit semiconductor pillars - The Brighter Side of News",
+   "source": "The Brighter Side of News",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQxS05wR016TWt5UnhLdEN1VFdsd2o2aVY5bXcyZXcyZlZXZ2s1bDlUTGhDS3JmVFVvU01hSXNod1l5RGl1dno1d2xsM2FUS2E4MHkxZ1l3MDJYVkJsZk5heVhtdkJLcVZ1SGlsanYxTkQ3ZEU2NnZoRDdGa2FacHlIMjZnNjJ6WGo2QUVOUFFNdkk1ZXVwdUZuZ1dmeU5oY3c3OVVIaVJUZTVrdklnUFRLdFFjQmJKQXQ0eQ?oc=5",
+   "published": "2026-12-30",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "Nasdaq futures rise 0.49% as semiconductor stocks recover - grafa.com",
+   "source": "grafa.com",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEdZSms2MTNkVWJWaDQ0NlJaeFJueTlSTXBmT19XZHg2bFVtVjJSRy1FY0Nob3E1UllGMjVWNEs4MThfV19xdi1jVnFpcHFvM2dRYWxHY3UxWnNpZHd0dk4zZjRTUlNCb0MyU24wQS1reHpCTjJVU215cHhsdmh0RWVKX0lEU1dvQjhMbkk1dGhTUlNVLVE?oc=5",
+   "published": "2026-12-30",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Semis / Taiwan",
+   "holdings": [
+    "ASIA",
+    "EMKT",
+    "NDQ"
+   ],
+   "title": "What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices? - Yahoo Finance Singapore",
+   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5",
+   "published": "2026-12-30",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
+   "driver": "Energy / oil",
+   "holdings": [
+    "VHY",
+    "VAS"
+   ],
+   "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+   "source": "EIA Today in Energy",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
    "published": "2026-12-30",
    "trust": "A",
    "flag": "context-only"
@@ -20,9 +133,9 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: Simplified Process for Internal Market Movements (SPIMM) and UK Carrier (UKC) Scheme: Additional Procedure Codes",
+   "title": "Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS)",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/simplified-process-for-internal-market-movements-spimm-and-uk-carrier-ukc-scheme-additional-procedure-codes",
+   "url": "https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds",
    "published": "2026-12-30",
    "trust": "A",
    "flag": "context-only"
@@ -32,9 +145,45 @@
    "holdings": [
     "ALL (disposal gate)"
    ],
-   "title": "Guidance: Appendix 2: DE 1/11: Additional Procedure Codes of the Customs Declaration Service (CDS)",
+   "title": "Commission Implementing Regulation (EU) 2026/2646 \u2014 Various Amended and Repealed Regulations (Tariff notice 14)",
    "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/appendix-2-de-111-additional-procedure-codes-of-the-customs-declaration-service-cds",
+   "url": "https://www.gov.uk/guidance/commission-implementing-regulation-eu-20262646-various-amended-and-repealed-regulations-tariff-notice-14",
+   "published": "2026-12-30",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Check if a business is registered for money laundering supervision",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register",
+   "published": "2026-12-30",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Guidance: Report Pillar 2 top-up taxes: service availability and issues",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+   "published": "2026-12-30",
+   "trust": "A",
+   "flag": "context-only"
+  },
+  {
+   "driver": "UK tax / reg",
+   "holdings": [
+    "ALL (disposal gate)"
+   ],
+   "title": "Multinational Top-up Tax and Domestic Top-up Tax",
+   "source": "gov.uk HMRC",
+   "url": "https://www.gov.uk/hmrc-internal-manuals/multinational-top-up-tax-and-domestic-top-up-tax",
    "published": "2026-12-30",
    "trust": "A",
    "flag": "context-only"
@@ -44,81 +193,47 @@
    "holdings": [
     "whole book"
    ],
-   "title": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the \u2018tip of the iceberg\u2019",
    "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "url": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
    "published": "2026-12-30",
    "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "BE Semiconductor Industries N.V. (BESI.AS) Seasonal returns chart - Yahoo Finance Australia",
-   "source": "Yahoo Finance Australia",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uX3VudHZPWHBFdGVoLU1sb29mbndWNjliUnNRZWlRc1JMaDFrZXMxZUJFZS1rdWw4SUotN01rU3BoSXB1RTY3SnBKXzlfVHlRbV9Iei1aaWFGM2VRSGdMWklOZE1Cdw?oc=5",
-   "published": "2026-12-29",
-   "trust": "C",
+   "title": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+   "published": "2026-12-30",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "Is the Semiconductor Run Now in Its Later Stage, and What Would a 2027 Pullback Mean for the iShares Semiconductor ETF (NASDAQ:SOXX)? - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVzloN1RmdXZIUEUyMWZidlZ0Y0p2blVEMHl5Q2trNWRGdGg5OTczRWFKYWNDaUNPclVuQ3c3YkRsUnBUUkFsX3RhWlYyWUFGVGloODNTRnJ4eGRwb2RmWkVPTEhNNGN2ZnRXM3RUSHM3b2d4eWhUd1Rta3NPSHQ0S3g0NDBIRmZlZ1hZUTd0aV9mN0dZTkppZGdEREI0QWxQTFA5cW5nR056N3V4aEpLR3dOQVpORFlZWEVHWmN4TEx0eC1HR242TFNER181eExHa0x6WFVvOGlnRjZRRFBhVHJabmtjUUpCV2NoNTVGUzViSmxkNkFCOTNBX2I3bHFwMTVNMg?oc=5",
-   "published": "2026-12-29",
-   "trust": "C",
+   "title": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+   "published": "2026-12-30",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14? - Nasdaq",
-   "source": "Nasdaq",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdTZaeVhTYTM5X3BCbG1YVGNMamtlZXpJbWtSLVVoLUlGbDcwTXk4M3hScjZ1S2lHaDhIcjcyT29xOUJBeXc5NTdTUGdXbXhFZmVIeER2bHUwZXh6QXM1aFh3aHBZZHZqMVhXbjlvNVJTaUdjQ0xYUzJzOFJPVHJwRmkxN2dlRnc?oc=5",
-   "published": "2026-12-29",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "Will There Be a Major Recession in the Semiconductor Industry During 2028-2029? - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzUHR1NzAzTm1xZXNjZFRPVGp6THBvWGVqU2pGQnl5YlVkNXd0Ym8yUXpmQ2FlYkp2UTVGSEtzQVAtUzM2X3lORWFfcmVIRDN4Yk9j?oc=5",
-   "published": "2026-12-29",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "GCT Semiconductor Explores Post-Quantum Security for 5G Chips - grafa.com",
-   "source": "grafa.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLURwVmx5cldxTGE0S0Z0UDB5S25kWTdCMjlOMmNkQkM5R3J3STRwXzRGOHdobjUtSnlPd0haVWp1MzkzYXBnR3BUUUZ1VDNWTDRSWHgtV21RUUZJWGtyVTN5THVpQnVCRnNINEwzSFk1Yi1zS29EVFVUSDMtcTBOSXZJVmt0Njd1UEdwQ2dDNVhkb0l5UFpB?oc=5",
-   "published": "2026-12-29",
-   "trust": "C",
+   "title": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+   "published": "2026-12-30",
+   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -132,78 +247,6 @@
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
    "published": "2026-12-29",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Guidance: GloBE Information Return Filing and Exchange: Transitional approach",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/global-information-return-filing-and-exchange-transitional-approach",
-   "published": "2026-12-29",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "UK tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "Corporate report: HMRC's engagement forums",
-   "source": "gov.uk HMRC",
-   "url": "https://www.gov.uk/government/publications/hmrcs-engagement-forums",
-   "published": "2026-12-29",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "published": "2026-12-29",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "published": "2026-12-29",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "AI\u2019s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "published": "2026-12-29",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "published": "2026-12-29",
-   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -321,21 +364,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Major Economic Indicators Latest Numbers",
-   "source": "BLS",
-   "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -370,21 +398,6 @@
    "source": "EIA Today in Energy",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
    "published": "2026-12-17",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
-   "source": "Fed speeches",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-   "published": "2026-12-16",
    "trust": "A",
    "flag": "context-only"
   }

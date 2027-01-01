@@ -1,4 +1,4 @@
-# News that moves the book — 2026-12-31
+# News that moves the book — 2027-01-01
 *CONTEXT ONLY — not a buy/sell/timing signal. Default: HOLD + keep contributing; any sale adviser-gated. Trust: A=official/primary · B=major wire · C=aggregator.*
 
 ## US rates / Fed  → IVV, VGS, NDQ, GGUS
@@ -7,14 +7,11 @@
 - [A] Bowman, Opening Remarks *(Fed speeches, 2026-12-18)* — https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm
 
 ## Semis / Taiwan  → ASIA, EMKT, NDQ
-- [C] Adisyn (ASX:AI1) Advances European Semiconductor Project Towards Grant Agreement - Kalkine *(Kalkine, 2026-12-30)* — https://news.google.com/rss/articles/CBMixAFBVV95cUxQSjFkYnZuVG1IaUkwcU1KaWNpTDAyd0p4NzZaSG11NnZMSWhTejZ4SXVtVzZ4ZnlHQWtRNmwzeWx4UUpoU2g2M3pvSDJLMmRBNmhHUlAwM3YyLXlHWkxWejZvTG1JQnVOejdJRlBsczFpYXJGUEpLWlBUQVZLdnAydWFVV0RKOGhzNmo0MU16YmZCWW43V3NKVGhZdEJJMEdCMFRERDRmU1VXTmhvd2dLZEUtR2lvYzM0WTdvMmY3Q2ozcmNp?oc=5
+- [C] Form 4 iShares Semiconductor ETF For: 31 December By Investing.com - Investing.com Australia *(Investing.com Australia, 2026-12-31)* — https://news.google.com/rss/articles/CBMirgFBVV95cUxNTm5hTEdUa1lKLW1fY0lrdUJYZjJQSlVaUFE1WE1ZbDEybjlVcFpEYjNOMW9NbkxhRl9JQmZtejRhTGszSWtQRWJxeURtQTdaUHdRblhyb2ZVbFJCZVFObktMTEVYcGhQQ0dYaXQ2dDRFMHVUVkYzNnlTa1BGRG9aaTcxRHhkZ1RrOEtNN1kyWWxTSUtLbE45VVJrX2RCQ0toLTlOREtpZDlqT0JhY0E?oc=5
+- [C] Audinate Group (ASX:AD8): Dante Ecosystem Expansion Meets Semiconductor Supply Chain Challenges - Kalkine *(Kalkine, 2026-12-31)* — https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3RtM1YxN3ZucWRESDNqX0VEaUYzalY1QVE1SW1HS1V2dVU5YnVWS0dYMDRKSkk4OE1pR0Y4YW5ueHlDSy13MTd5alJzLTNpaGJLenBRQkY5XzRJM2lGeXpzNTN0d2ZjRUxuelQyMHF0NU83Wl8zRW1LWnNaRVRpaHZaTTQ0dGRNc3NNS2ltLWxaOUIzZlJpblowMnRJUnhCTXJWR1NhVlNDSUlBY0hDbE1UbC03NFpncWRzRnZpWERRTHQyX1pUX01LMzEzOUdTSHNXWWt6bw?oc=5
+- [C] Former Eugene Hynix plant purchased by semiconductor company - Oregon Public Broadcasting - OPB *(OPB, 2026-12-31)* — https://news.google.com/rss/articles/CBMingFBVV95cUxOc3Blc3hsRDUyR1NVRDhpaW1WdGdOSVg3VlA1eE1XcEloXzF2d194WV9PY3NlSEN2LXVBZEdSNzlKVGdIR0ROVUs2RVg5Q3daSkxXY09helg1RDRYN19PZ3FyaDh3TGZwOVBxU0o4YmNpbW9sVldQSVBQWGszRGhqaExBbFdsdHRsNExmc2F3TW9QNFRKbU5DNF9YN3JCZw?oc=5
+- [C] US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares "The Blockade Line Is the Starting Line" for Self-Reliance - BigGo Finance *(BigGo Finance, 2026-12-31)* — https://news.google.com/rss/articles/CBMidkFVX3lxTE40cHM2by01ZExWaW9ma3R3MjNZUDVTeGU2a2xyZXh6ZVhadlF2R2lMV0VDNFJmVW1hUEdobzA1dFRxVU1TcURxZ29jS2pCSng5Y01VVEE3cEpYaFNiczM0ZkhqYUh0eVItaXRjSUl0UlYtMktuYUE?oc=5
 - [C] South Korean exports tipped to surge 88% as global semiconductor boom continues - Proactive Investors Australia *(Proactive Investors Australia, 2026-12-30)* — https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1FJdlFsZEl4ZmhqU1c4WGFCSlpfZUFlRzhKOTNrUjdRelFNVlM0aDBPbWVCRnhseVFjYlpyby05YUNrYTJMRkdsQmlZWGpoNlFWWWhYNXVpZkZVYTk2UkVjQld4ckhWOHdkaXc1NWVYYURZcnV5bWItQUNrVGd6cWhabUhjaDhmaDJMRTBDQlBKanEzTU1nQUs0UUJkMTJjaC1MekFscG9TazEzQWxkZ3ZWRlZJMlRwYk5ZUnJB?oc=5
-- [C] Scientists create dense 16-state memory using tiny four-bit semiconductor pillars - The Brighter Side of News *(The Brighter Side of News, 2026-12-30)* — https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQxS05wR016TWt5UnhLdEN1VFdsd2o2aVY5bXcyZXcyZlZXZ2s1bDlUTGhDS3JmVFVvU01hSXNod1l5RGl1dno1d2xsM2FUS2E4MHkxZ1l3MDJYVkJsZk5heVhtdkJLcVZ1SGlsanYxTkQ3ZEU2NnZoRDdGa2FacHlIMjZnNjJ6WGo2QUVOUFFNdkk1ZXVwdUZuZ1dmeU5oY3c3OVVIaVJUZTVrdklnUFRLdFFjQmJKQXQ0eQ?oc=5
-- [C] Nasdaq futures rise 0.49% as semiconductor stocks recover - grafa.com *(grafa.com, 2026-12-30)* — https://news.google.com/rss/articles/CBMilgFBVV95cUxOOEdZSms2MTNkVWJWaDQ0NlJaeFJueTlSTXBmT19XZHg2bFVtVjJSRy1FY0Nob3E1UllGMjVWNEs4MThfV19xdi1jVnFpcHFvM2dRYWxHY3UxWnNpZHd0dk4zZjRTUlNCb0MyU24wQS1reHpCTjJVU215cHhsdmh0RWVKX0lEU1dvQjhMbkk1dGhTUlNVLVE?oc=5
-- [C] What Is Taiwan Semiconductor Manufacturing (TSM) Signaling With $80 Billion Capex And Higher Chip Prices? - Yahoo Finance Singapore *(Yahoo Finance Singapore, 2026-12-30)* — https://news.google.com/rss/articles/CBMingFBVV95cUxPaUg0Rko5TEVBZ25sT2VuOEdtRmFRQmZGb2MyeXlpZExRVHdzc1dPYlBuZF9HVmFxcU12clYzZHhTZ2xCTXl6bElFTTc2Z0dKblQ2WHlMOWgtRlFlS19RTHVQRHByMm9XUkxISWVYTGs0a0ZrZXh2OWJ4WGNIN3VXY0Z5TzRGZUs3b1Z0UF96MlBKeVlnTmtac2ZoT3oyUQ?oc=5
-
-## China + iron ore  → VAS, VHY
-- [C] Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group *(CME Group, 2026-12-25)* — https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5
 
 ## Energy / oil  → VHY, VAS
 - [A] Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil *(EIA Today in Energy, 2026-12-30)* — https://www.eia.gov/todayinenergy/detail.php?id=68684
@@ -22,17 +19,19 @@
 - [C] Tulsa's Brent Moss released after ICE detention for overstaying visa - ESPN *(ESPN, 2026-12-24)* — https://news.google.com/rss/articles/CBMisgFBVV95cUxNSng5V0g4WFV1WjVyNUh1TktQSi1oZDdDQWJvZEQyUWQwc0VNYjFvV1cxM1ZhYjJDb3piZXVkVC1wWGIxRi1MNHpfLUY1OTV4aU51cENPTks1NUpiWXFZWkUzZGxJZzBPVmo5VGU5eEw1c3pwRVl0ZE5va25jMmprUmFpMnV2TlRzQWNmUXdvNm1BRWJBX0czSUkwTXVYcHhGWHVtR2NqOUJ5WnRtU29Qd3p3?oc=5
 - [A] EU natural gas storage levels are the lowest since 2012 *(EIA Today in Energy, 2026-12-21)* — https://www.eia.gov/todayinenergy/detail.php?id=68645
 - [A] Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates *(EIA Today in Energy, 2026-12-18)* — https://www.eia.gov/todayinenergy/detail.php?id=68644
-- [A] Global seaborne diesel exports recovered in October *(EIA Today in Energy, 2026-12-17)* — https://www.eia.gov/todayinenergy/detail.php?id=68624
 
 ## Gold  → QAU
 - [C] Ethiopia Voices Concern Over Border Fighting, Rejects Claims Linking It to Sudan’s RSF - Borkena *(Borkena, 2026-12-26)* — https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSVp4QW5ZWEFvdHpjQjR4OTFBQnVGUkRibHQ5NWRaSDhiSDV4dnhQN3A4QUxQWDhaQXQ0Z3JyLUw4cWFUcGxxZ2JCUXNQWlMwdXhuVjVJeXZhbmpOVXprZGpwckFFRjd4RDAwTDlHa3BBSkt6WGo2T0k1QUluVUZYQjUyeWFJRkdyTHJKQVhRaGZJMVF6QjVWOWx0SlJhWkItOXBmWkhnRVE?oc=5
 
+## AU tax / reg  → ALL (disposal gate)
+- [C] 12 finance experts warn Labor’s CGT changes will crush investment and economic growth - The Australian *(The Australian, 2026-12-24)* — https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVjd4QlA1VHlyNUlJbjNPT3U3NDA4NDUtdVR3TGtKM09idlcxUjV6endTSGZHVWxobjZUWnIzXzMxMzNBbUVYaE5qSEQ5RWk5UTg0TnNaUUZMZUxXMkNyM3BJS053WEp2M0huVS1wWkdsWHdlQlp3ZlphcVBDVjJieW8yZDYxZ00yT1FoRUVWbmxtTTFuSWVSdUJZLTM1WWd4WW9PS3lOcHItNXMycGdJSFZycmZTaElydkdPU1hMbTdkd2lxR3FZVGhOZHZVWlRlU0tZb3AxdUJXUm1WZE5zRzctUnJVbml4b1dv?oc=5
+
 ## UK tax / reg  → ALL (disposal gate)
-- [A] Guidance: Data Element 2/3: Documents and Other Reference Codes (Union) of the Customs Declaration Service (CDS) *(gov.uk HMRC, 2026-12-30)* — https://www.gov.uk/government/publications/data-element-23-documents-and-other-reference-codes-union-of-the-customs-declaration-service-cds
-- [A] Commission Implementing Regulation (EU) 2026/2646 — Various Amended and Repealed Regulations (Tariff notice 14) *(gov.uk HMRC, 2026-12-30)* — https://www.gov.uk/guidance/commission-implementing-regulation-eu-20262646-various-amended-and-repealed-regulations-tariff-notice-14
-- [A] Check if a business is registered for money laundering supervision *(gov.uk HMRC, 2026-12-30)* — https://www.gov.uk/guidance/money-laundering-regulations-supervised-business-register
-- [A] Guidance: Report Pillar 2 top-up taxes: service availability and issues *(gov.uk HMRC, 2026-12-30)* — https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues
-- [A] Multinational Top-up Tax and Domestic Top-up Tax *(gov.uk HMRC, 2026-12-30)* — https://www.gov.uk/hmrc-internal-manuals/multinational-top-up-tax-and-domestic-top-up-tax
+- [A] Corporate Intangibles Research and Development Manual *(gov.uk HMRC, 2027-01-01)* — https://www.gov.uk/hmrc-internal-manuals/corporate-intangibles-research-and-development-manual
+- [A] Appoint a trusted helper to manage your Valuation Office digital service *(gov.uk HMRC, 2026-12-31)* — https://www.gov.uk/guidance/appoint-a-trusted-helper-to-manage-your-voa-digital-service
+- [A] Investment gold coins (VAT Notice 701/21A) *(gov.uk HMRC, 2026-12-31)* — https://www.gov.uk/guidance/investment-gold-coins-and-vat-notice-70121a
+- [A] Reporting Class 1A National Insurance contributions *(gov.uk HMRC, 2026-12-31)* — https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time/reporting-class-1a-national-insurance-contributions
+- [A] Mandatory payrolling of benefits in kind and expenses — interim guidance and legislation *(gov.uk HMRC, 2026-12-31)* — https://www.gov.uk/guidance/draft-guidance-and-legislation-to-aid-preparation-for-reporting-benefits-in-kind-in-real-time
 
 ## Europe  → HEUR
 - [A] Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung *(ECB press, 2026-12-24)* — https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html
@@ -42,8 +41,8 @@
 - [A] Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates) *(ECB press, 2026-12-18)* — https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html
 
 ## Cross-market  → whole book
-- [B] Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories
-- [B] Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’ *(MarketWatch, 2026-12-30)* — https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories
-- [B] Stocks got cheaper in 2026 without falling. But don’t get too excited yet. *(MarketWatch, 2026-12-30)* — https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories
-- [B] ‘I have no financial safety net’: I’m 66, rely on Social Security and have just $500 in savings. What hope do I have? *(MarketWatch, 2026-12-30)* — https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories
-- [B] Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says *(MarketWatch, 2026-12-30)* — https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories
+- [B] Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite? *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories
+- [B] The year’s most popular Moneyist letter came from a Walmart worker in his 70s *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories
+- [B] My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious? *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories
+- [B] How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027. *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories
+- [B] Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026 *(MarketWatch, 2026-12-31)* — https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories

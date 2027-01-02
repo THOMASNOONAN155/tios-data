@@ -1,8 +1,20 @@
 {
- "generated": "2027-01-01T01:11Z",
+ "generated": "2027-01-02T01:03Z",
  "note": "CONTEXT ONLY \u2014 never a buy/sell/timing signal. Free keyless feeds. See ANALYST-SPEC.md.",
- "count": 30,
+ "count": 22,
  "items": [
+  {
+   "driver": "Cross-market",
+   "holdings": [
+    "whole book"
+   ],
+   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+   "published": "2027-01-02",
+   "trust": "B",
+   "flag": "context-only"
+  },
   {
    "driver": "UK tax / reg",
    "holdings": [
@@ -16,59 +28,51 @@
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "Form 4 iShares Semiconductor ETF For: 31 December By Investing.com - Investing.com Australia",
-   "source": "Investing.com Australia",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTm5hTEdUa1lKLW1fY0lrdUJYZjJQSlVaUFE1WE1ZbDEybjlVcFpEYjNOMW9NbkxhRl9JQmZtejRhTGszSWtQRWJxeURtQTdaUHdRblhyb2ZVbFJCZVFObktMTEVYcGhQQ0dYaXQ2dDRFMHVUVkYzNnlTa1BGRG9aaTcxRHhkZ1RrOEtNN1kyWWxTSUtLbE45VVJrX2RCQ0toLTlOREtpZDlqT0JhY0E?oc=5",
-   "published": "2026-12-31",
-   "trust": "C",
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "published": "2027-01-01",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "Audinate Group (ASX:AD8): Dante Ecosystem Expansion Meets Semiconductor Supply Chain Challenges - Kalkine",
-   "source": "Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQV3RtM1YxN3ZucWRESDNqX0VEaUYzalY1QVE1SW1HS1V2dVU5YnVWS0dYMDRKSkk4OE1pR0Y4YW5ueHlDSy13MTd5alJzLTNpaGJLenBRQkY5XzRJM2lGeXpzNTN0d2ZjRUxuelQyMHF0NU83Wl8zRW1LWnNaRVRpaHZaTTQ0dGRNc3NNS2ltLWxaOUIzZlJpblowMnRJUnhCTXJWR1NhVlNDSUlBY0hDbE1UbC03NFpncWRzRnZpWERRTHQyX1pUX01LMzEzOUdTSHNXWWt6bw?oc=5",
-   "published": "2026-12-31",
-   "trust": "C",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "published": "2027-01-01",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "Former Eugene Hynix plant purchased by semiconductor company - Oregon Public Broadcasting - OPB",
-   "source": "OPB",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc3Blc3hsRDUyR1NVRDhpaW1WdGdOSVg3VlA1eE1XcEloXzF2d194WV9PY3NlSEN2LXVBZEdSNzlKVGdIR0ROVUs2RVg5Q3daSkxXY09helg1RDRYN19PZ3FyaDh3TGZwOVBxU0o4YmNpbW9sVldQSVBQWGszRGhqaExBbFdsdHRsNExmc2F3TW9QNFRKbU5DNF9YN3JCZw?oc=5",
-   "published": "2026-12-31",
-   "trust": "C",
+   "title": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "published": "2027-01-01",
+   "trust": "B",
    "flag": "context-only"
   },
   {
-   "driver": "Semis / Taiwan",
+   "driver": "Cross-market",
    "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
+    "whole book"
    ],
-   "title": "US Semiconductor Restrictions Take Effect on the 1st... Chinese State Media Declares \"The Blockade Line Is the Starting Line\" for Self-Reliance - BigGo Finance",
-   "source": "BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40cHM2by01ZExWaW9ma3R3MjNZUDVTeGU2a2xyZXh6ZVhadlF2R2lMV0VDNFJmVW1hUEdobzA1dFRxVU1TcURxZ29jS2pCSng5Y01VVEE3cEpYaFNiczM0ZkhqYUh0eVItaXRjSUl0UlYtMktuYUE?oc=5",
-   "published": "2026-12-31",
-   "trust": "C",
+   "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "published": "2027-01-01",
+   "trust": "B",
    "flag": "context-only"
   },
   {
@@ -120,66 +124,6 @@
    "flag": "context-only"
   },
   {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "published": "2026-12-31",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "published": "2026-12-31",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "published": "2026-12-31",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "published": "2026-12-31",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Cross-market",
-   "holdings": [
-    "whole book"
-   ],
-   "title": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "source": "MarketWatch",
-   "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "published": "2026-12-31",
-   "trust": "B",
-   "flag": "context-only"
-  },
-  {
    "driver": "US rates / Fed",
    "holdings": [
     "IVV",
@@ -207,20 +151,6 @@
    "url": "https://www.bls.gov/bls/",
    "published": "2026-12-30",
    "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Semis / Taiwan",
-   "holdings": [
-    "ASIA",
-    "EMKT",
-    "NDQ"
-   ],
-   "title": "South Korean exports tipped to surge 88% as global semiconductor boom continues - Proactive Investors Australia",
-   "source": "Proactive Investors Australia",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM1FJdlFsZEl4ZmhqU1c4WGFCSlpfZUFlRzhKOTNrUjdRelFNVlM0aDBPbWVCRnhseVFjYlpyby05YUNrYTJMRkdsQmlZWGpoNlFWWWhYNXVpZkZVYTk2UkVjQld4ckhWOHdkaXc1NWVYYURZcnV5bWItQUNrVGd6cWhabUhjaDhmaDJMRTBDQlBKanEzTU1nQUs0UUJkMTJjaC1MekFscG9TazEzQWxkZ3ZWRlZJMlRwYk5ZUnJB?oc=5",
-   "published": "2026-12-30",
-   "trust": "C",
    "flag": "context-only"
   },
   {
@@ -262,6 +192,19 @@
    "flag": "context-only"
   },
   {
+   "driver": "China + iron ore",
+   "holdings": [
+    "VAS",
+    "VHY"
+   ],
+   "title": "Iron Ore 62% Fe, CFR China (TSI) Futures - CME Group",
+   "source": "CME Group",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ1B1NjhDdDVJT1IzWHVLOFZfNGZ6ZDRkckFmalVlZERrNUZ0UkJfakZGNWdrd0dXdWV1OXRlWnVmckZ2MUd0ckQza0dJd3pYSHFzaVl1TTZJV1NhVUdGOV9LTC10eU1ZbEVFYmlKLVU4OUNxeFJIRE5JY2t4WGhDN2dNbmZvSHpBUUtidmhxOFE3OTE2cWQw?oc=5",
+   "published": "2026-12-25",
+   "trust": "C",
+   "flag": "context-only"
+  },
+  {
    "driver": "Energy / oil",
    "holdings": [
     "VHY",
@@ -270,18 +213,6 @@
    "title": "Tulsa's Brent Moss released after ICE detention for overstaying visa - ESPN",
    "source": "ESPN",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSng5V0g4WFV1WjVyNUh1TktQSi1oZDdDQWJvZEQyUWQwc0VNYjFvV1cxM1ZhYjJDb3piZXVkVC1wWGIxRi1MNHpfLUY1OTV4aU51cENPTks1NUpiWXFZWkUzZGxJZzBPVmo5VGU5eEw1c3pwRVl0ZE5va25jMmprUmFpMnV2TlRzQWNmUXdvNm1BRWJBX0czSUkwTXVYcHhGWHVtR2NqOUJ5WnRtU29Qd3p3?oc=5",
-   "published": "2026-12-24",
-   "trust": "C",
-   "flag": "context-only"
-  },
-  {
-   "driver": "AU tax / reg",
-   "holdings": [
-    "ALL (disposal gate)"
-   ],
-   "title": "12 finance experts warn Labor\u2019s CGT changes will crush investment and economic growth - The Australian",
-   "source": "The Australian",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVjd4QlA1VHlyNUlJbjNPT3U3NDA4NDUtdVR3TGtKM09idlcxUjV6endTSGZHVWxobjZUWnIzXzMxMzNBbUVYaE5qSEQ5RWk5UTg0TnNaUUZMZUxXMkNyM3BJS053WEp2M0huVS1wWkdsWHdlQlp3ZlphcVBDVjJieW8yZDYxZ00yT1FoRUVWbmxtTTFuSWVSdUJZLTM1WWd4WW9PS3lOcHItNXMycGdJSFZycmZTaElydkdPU1hMbTdkd2lxR3FZVGhOZHZVWlRlU0tZb3AxdUJXUm1WZE5zRzctUnJVbml4b1dv?oc=5",
    "published": "2026-12-24",
    "trust": "C",
    "flag": "context-only"
@@ -344,46 +275,6 @@
    "source": "ECB press",
    "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
    "published": "2026-12-21",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "US rates / Fed",
-   "holdings": [
-    "IVV",
-    "VGS",
-    "NDQ",
-    "GGUS"
-   ],
-   "title": "Bowman, Opening Remarks",
-   "source": "Fed speeches",
-   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Energy / oil",
-   "holdings": [
-    "VHY",
-    "VAS"
-   ],
-   "title": "Operators plan to increase nuclear capacity by 1 gigawatt by 2034 from planned uprates",
-   "source": "EIA Today in Energy",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68644",
-   "published": "2026-12-18",
-   "trust": "A",
-   "flag": "context-only"
-  },
-  {
-   "driver": "Europe",
-   "holdings": [
-    "HEUR"
-   ],
-   "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-   "source": "ECB press",
-   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
-   "published": "2026-12-18",
    "trust": "A",
    "flag": "context-only"
   }
